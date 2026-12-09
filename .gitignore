@@ -123,3 +123,9 @@ WND/
 
 sdf yt/
 *.code-workspace
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# MyST build outputs
+_build

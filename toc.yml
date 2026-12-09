@@ -1,0 +1,190 @@
+version: 1
+project:
+  toc:
+    - file: intro.md 
+
+    - title: Introduction
+      children:
+      - file: Introduction/About.ipynb
+      - file: Introduction/Foreword.md
+      - file: Introduction/Preface2.md
+      - file: Introduction/Authors.md
+      - file: Introduction/NVON.md
+      - file: Introduction/Python summary.ipynb
+      - file: Introduction/tableOC.md
+    
+    - title: Pedagogy
+      children:  
+      - file: Pedagogy/Introduction.md
+      - file: Pedagogy/Nos.md
+      - file: Pedagogy/Argumentation.md
+      - file: Pedagogy/BackAndForthThinking.md
+      - file: Pedagogy/PoE.md
+            
+    - title: Demos on Nature of Science      
+      children:
+
+      - file: demos/NOSdemos.md
+        title: Demos on NoS
+        children:
+        - file: demos/demo40/demo40.md
+        - file: demos/demo01/demo01.md
+        - file: demos/demo59/demo59.md
+        - file: demos/demo70/demo70.md
+        - file: demos/demo71/demo71.md
+        - file: demos/demo72/demo72.md
+        - file: demos/demo91/demo91.md
+        - file: demos/demo08/demo08.md
+  
+    - title: Demos on scientific inquiry      
+      children:
+      - file: demos/Inquirydemos.md
+        title: Demos on scientific inquiry
+        children:
+        - file: demos/demo09/demo09.md
+        - file: demos/demo10/demo10.md
+        - file: demos/demo27/demo27.md
+        - file: demos/demo37/demo37.md
+        - file: demos/demo39/demo39.md
+        - file: demos/demo41/demo41.md
+        - file: demos/demo60/demo60.md
+        - file: demos/demo61/demo61.md
+        - file: demos/demo62/demo62.md
+        - file: demos/demo65/demo65.md
+        - file: demos/demo73/demo73.md
+        - file: demos/demo92/demo92.md
+
+    - title: Demos for conceptual development      
+      children:     
+      - file: demos/Conceptdemos1.md #Waves, optics, quantum
+        children:
+        - file: demos/demo03/demo03.md
+        - file: demos/demo20/demo20.md
+        - file: demos/demo21/demo21.md
+        - file: demos/demo22/demo22.md
+        - file: demos/demo23/demo23.md
+        - file: demos/demo24/demo24.md
+        - file: demos/demo33/demo33.md
+        - file: demos/demo74/demo74.md
+        - file: demos/demo77/demo77.md
+        - file: demos/demo79/demo79.md
+        - file: demos/demo80/demo80.md
+        - file: demos/demo81/demo81.md
+        - file: demos/demo83/demo83.md
+        - file: demos/demo87/demo87.md
+        - file: demos/demo49/demo49.md
+        - file: demos/demo50/demo50.md
+        - file: demos/demo51/demo51.md
+        - file: demos/demo53/demo53.md
+
+      - file: demos/Conceptdemos2.md #Electricity, magnetism
+        children:
+        - file: demos/demo19/demo19.md
+        - file: demos/demo31/demo31.md
+        - file: demos/demo47/demo47.md
+        - file: demos/demo48/demo48.md
+        - file: demos/demo84/demo84.md
+        - file: demos/demo85/demo85.md
+        - file: demos/demo86/demo86.md
+        - file: demos/demo94/demo94.md
+        
+      - file: demos/Conceptdemos3.md #mechanics
+        children:
+        - file: demos/demo05/demo05.md
+        - file: demos/demo11/demo11.md
+        - file: demos/demo12/demo12.md
+        - file: demos/demo13/demo13.md
+        - file: demos/demo14/demo14.md
+        - file: demos/demo15/demo15.md
+        - file: demos/demo16/demo16.md
+        - file: demos/demo17/demo17.md
+        - file: demos/demo18/demo18.md
+        - file: demos/demo25/demo25.md
+        - file: demos/demo26/demo26.md
+        - file: demos/demo45/demo45.md
+        - file: demos/demo46/demo46.md
+        - file: demos/demo66/demo66.md
+        - file: demos/demo78/demo78.md
+        - file: demos/demo68/demo68.md
+        - file: demos/demo69/demo69.md
+        - file: demos/demo58/demo58.md
+
+      - file: demos/Conceptdemos4.md #thermo
+        children:
+        - file: demos/demo02/demo02.md
+        - file: demos/demo34/demo34.md
+        - file: demos/demo28/demo28.md
+        - file: demos/demo36/demo36.md
+        - file: demos/demo64/demo64.md
+        - file: demos/demo38/demo38.md
+        - file: demos/demo42/demo42.md
+        - file: demos/demo63/demo63.md
+        - file: demos/demo75/demo75.md
+        - file: demos/demo99/demo99.md
+
+      - file: demos/Conceptdemos5.md #else
+        children:
+        - file: demos/demo29/demo29.md
+        - file: demos/demo30/demo30.md
+        - file: demos/demo32/demo32.md
+        - file: demos/demo43/demo43.md
+        - file: demos/demo44/demo44.md
+        - file: demos/demo57/demo57.md
+        - file: demos/demo67/demo67.md
+        - file: demos/demo76/demo76.md
+        - file: demos/demo82/demo82.md
+        - file: demos/demo52/demo52.md
+        - file: demos/demo93/demo93.md
+        - file: demos/demo95/demo95.md
+        - file: demos/demo96/demo96.md
+        - file: demos/demo97/demo97.md
+    
+    - title: Demos for special occasions      
+      children:
+      - file: demos/Specialdemos.md
+        title: Demos for special occasions
+        children:
+        - file: demos/demo06/demo06.md
+        - file: demos/demo04/demo04.md
+        - file: demos/demo07/demo07.md
+        - file: demos/demo35/demo35.md
+        - file: demos/demo54/demo54.md
+        - file: demos/demo55/demo55.md
+        - file: demos/demo88/demo88.md
+        - file: demos/demo89/demo89.md
+        - file: demos/demo90/demo90.md
+        - file: demos/demo56/demo56.md
+        - file: demos/demo98/demo98.md
+
+    # - title: Pocket demos
+    #   
+    #   children:
+    #     - file: external/content/demos.md
+    #     - file: external/content/Mechanics.md
+    #     - file: external/content/Electricity.md
+    #     - file: external/content/Light.md
+    #     - file: external/content/Oscillations.md
+    #     - file: external/content/Sound.md
+    #     - file: external/content/Liquids.md
+    #     - file: external/content/Magnetism.md
+    #     - file: external/content/Heat.md
+    #     - file: external/content/Earthscience.md    
+    #     - file: external/content/Modernphysics.md    
+      
+              
+        # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/demos.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Mechanics.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Electricity.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Magnetism.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Light.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Oscillations.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Sound.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Liquids.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Heat.md    
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Modernphysics.md
+      # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Earthscience.md
+
+    - title: References
+      children:
+      - file: references.md
+    

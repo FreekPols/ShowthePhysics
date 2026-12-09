@@ -1,0 +1,37 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: a2c52b9f-0d19-4a3f-adee-2af21cc99dc7
+  title: ShowingPhysics
+  # description:
+  # keywords: []
+  authors: 
+    - Freek Pols
+    - Peter Dekkers
+  github: https://github.com/FreekPols/ShowthePhysics
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  date: 2026-12-09
+
+  copyright: Delft University of Technology & NVON, CC BY NC 4.0
+
+
+  bibliography:
+    - references.bib
+
+  plugins:
+    - https://github.com/choldgraf/myst-iconify/releases/latest/download/index.mjs
+  # downloads:
+
+  # export:
+
+extends:
+  - toc.yml
+  
+site:
+  template: book-theme
+  options:
+    logo: figures/logo.png
+
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png

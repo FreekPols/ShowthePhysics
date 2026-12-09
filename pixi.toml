@@ -1,0 +1,15 @@
+[workspace]
+authors = ["FreekPols <c.f.j.pols@tudelft.nl>"]
+channels = ["conda-forge"]
+name = "ShowthePhysics"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+jupyterlab = ">=4.6.7,<5"
+jupyterlab-git = ">=0.55.0,<0.56"
+mystmd = ">=1.15.0,<2"
+imagemagick = ">=7.1.2_31,<8"
+jupytext = ">=1.19.7,<2"
