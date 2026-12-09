@@ -112,7 +112,7 @@ Some suggestions:
 When rolling down a slope, potential energy is converted into kinetic energy which is partly translational, partly rotational energy, and satisfies the equation: 
 
 $$
-    E_p = E_{k,r} + E_{k,t} <=> mgh = ½Iω^2 + ½mv^2
+    E_p = E_{k,r} + E_{k,t} <=> mgh = \frac{1}{2}Iω^2 + \frac{1}{2}mv^2
 $$ 
 
 Moment of inertia I is proportional to mass m and radius R squared for simple shapes (see table):

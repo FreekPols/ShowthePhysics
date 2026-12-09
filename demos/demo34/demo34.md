@@ -51,7 +51,7 @@ Various liquids stacked upon each other.
 * A coin
 * Possibly for supplement (see tip): three small measuring cylinders and a scale.
 * A plastic bottle cap. 
-```{Note} 
+```{note} 
 Not every cap is suitable. The density should lie between that of water and sunflower oil. In the example ({numref}`Figure {number} <demo34_fig2>`), a green cap from an AA bottle was used.
 ```
 
