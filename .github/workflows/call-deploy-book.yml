@@ -1,25 +1,21 @@
-name: call-deploy-book
+# Use this workflow to make use of the central workflows from https://freekpols.github.io/JB-workflows/.github/workflows/
+name: Deploy
 
 on:
   push:
-    branches:
-    - '**'
-    # If your git repository has the Jupyter Book within some-subfolder next to
-    # unrelated files, you can make this run only if a file within that specific
-    # folder (or the workflow file itself) has been modified.
-    #
-    # paths:
-    # - some-subfolder/**
-    # - .github/workflows/call-deploy-book.yml
-    #
-  workflow_dispatch:
-
-jobs: 
-  call-workflow:
-    uses: TeachBooks/deploy-book-workflow/.github/workflows/deploy-book.yml@main
-    secrets: inherit
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-
+    branches: [main]
+    
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  
+jobs:
+  deploy:
+    uses: FreekPols/JB-workflows/.github/workflows/menu.yml@main
+    with:
+      build_pdf: false
+      execute_python: false
+      run_nb_checks: false
+      run_fig_checks: false
+      run_code_checks: false

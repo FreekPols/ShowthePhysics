@@ -40,7 +40,7 @@ How can you experience force and motion in person without too much interference 
 * Broomstick 
 * Large empty space (hallway, gym)
 
-```{figure} demo43_fig2.png
+```{figure} demo43_fig2.PNG
 ---
 width: 50%
 align: center
