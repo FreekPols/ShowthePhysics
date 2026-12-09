@@ -20,6 +20,8 @@ project:
 
   plugins:
     - https://github.com/choldgraf/myst-iconify/releases/latest/download/index.mjs
+    - plugins/pyodide.mjs
+    - plugins/lightbox.mjs
   # downloads:
 
   # export:

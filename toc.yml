@@ -5,12 +5,12 @@ project:
 
     - title: Introduction
       children:
-      - file: Introduction/About.ipynb
+      - file: Introduction/About.md
       - file: Introduction/Foreword.md
       - file: Introduction/Preface2.md
       - file: Introduction/Authors.md
       - file: Introduction/NVON.md
-      - file: Introduction/Python summary.ipynb
+      - file: Introduction/Python summary.md
       - file: Introduction/tableOC.md
     
     - title: Pedagogy
