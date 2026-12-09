@@ -184,7 +184,3 @@ project:
       # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Modernphysics.md
       # - external: https://github.com/Natuurkunde/Broekzakdemos/blob/main/content/Earthscience.md
 
-    - title: References
-      children:
-      - file: references.md
-    
