@@ -1,10 +1,6 @@
 ---
-jupytext:
-  text_representation:
-    extension: .md
-    format_name: myst
-    format_version: 0.13
-    jupytext_version: 1.19.7
+author:
+  - Freek Pols
 ---
 
 # Show the Physics
@@ -20,18 +16,17 @@ alt: three cans with olive oil and a green laser that turns red in the middle ca
 One of the updated demonstrations: [Fluorescent olive oil](../demos/demo87/demo87.md)
 ```
 
-
 The demonstrations are structured using the four categories:
-* Demonstrations on [nature of science](../demos/NOSdemos.md)
-* Demonstrations on [scientific inquiry](../demos/Inquirydemos.md)
-* Demonstrations for [conceptual development](../demos/Conceptdemos1.md)
-* Demonstrations for [special occasions](../demos/Specialdemos.md)
+* Demonstrations on nature of science
+* Demonstrations on scientific inquiry
+* Demonstrations for conceptual development
+* Demonstrations for special occasions
 
 So, whether you want to deepen students' understanding of a specific topic, want to engage them in thorough thinking, or if you were asked to demonstrate physics on a festive occasion, you can find demonstrations and inspiration in this book. 
 
 ```{tip}
 :class: dropdown
-Your name can be amongst the list of contributors. If you have suggestions, you can open an issue using the git button <i class="fa-brands fa-github"></i> at the top right of this page.
+Your name can be amongst the list of contributors. If you have suggestions, you can open an issue using the git button `{icon}akar-icons:github-fill` at the top right of this page.
 ```
 
 ## About this book
@@ -44,7 +39,7 @@ name: fig:metalballs
 width: 60%
 alt: two metal balls of different size and an infra red camera
 ---
-The cooling of [two heated metal balls](../demos/demo75/demo75.md). Which one cools down fastest, the big or the small ball?
+The cooling of [two heated metal balls](#demo75). Which one cools down fastest, the big or the small ball?
 ```
 
 Are our demonstrations original? Don't expect them to be so. Most demonstrations were inspired by earlier versions of the experiments - where possible referenced to earlier descriptions - and edited by the [authors](Authors). For several demonstration we included questions to check students' understanding of the phenomenon at hand! 
@@ -78,9 +73,9 @@ We have carefully conceived, developed, described and tested each of the experim
 ```
 
 ## Python
-In this online book you will find Python coding cells that you can run in your browser without the need for any additional materials. Our colleagues from <a href="http://teachbooks.tudelft.nl/" target="_blank">Teachbooks</a> contributed to this feature.
+In this online book you will find Python coding cells that you can run in your browser without the need for any additional materials. 
 
-Even on this page we have made a code-cell that you can run and play with. The start of running a code-cell is always to click the {icon}`rocket` at the top of the page. After loading the packages (![](Figures/pythonready.JPG)) you are good to go. Go to the cell and click run!
+Even on this page we have made a code-cell that you can run and play with. 
 
 ```{pyodide}
 print('Hello World')
@@ -115,7 +110,7 @@ Do you need more explanation? See our chapter on [Python](./Python%20summary.ipy
 +++
 
 ## Your contribution?
-An absolute advantages of Jupyter Online Books is the ability to have readers contribute. If you see a typo, if something is not clear, or anything needs to be adjusted, click the <i class="fa-brands fa-github"></i> button at the top of the screen and open an issue ({fa}`lightbulb`) (you need to have a github account though). 
+An absolute advantages of Jupyter Online Books is the ability to have readers contribute. If you see a typo, if something is not clear, or anything needs to be adjusted, click the {icon}`akar-icons:github-fill` button at the top of the screen and open an issue ({fa}`lightbulb`) (you need to have a github account though). 
 
 ## Two hundred backpocket demos
 

@@ -12,7 +12,7 @@ authors:
 | Author | Rutger Ockhorst |
 | Time | 15 minutes |
 | Age group | 12 - 18 |
-| Concepts | Quantum, lumoniscence, fluoresces |
+| Concepts | Quantum, luminescence, fluorescence |
 
 
 

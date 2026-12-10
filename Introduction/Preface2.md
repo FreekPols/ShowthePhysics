@@ -1,3 +1,8 @@
+---
+author: 
+  - Freek Pols
+---
+
 # Preface from the editor
 
 ## Preface to the second edition
