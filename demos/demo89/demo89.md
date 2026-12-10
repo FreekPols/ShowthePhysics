@@ -1,25 +1,23 @@
+---
+authors:
+  - Norbert van Veen
+title: Optics with LEDs
+subtitle: LEDs Provide Fun and Insight
+---
+(demo89)=
 # Optics with LEDs
-<span style="font-size: 25px; color: gray;">LEDs Provide Fun and Insight</span>
 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 to 15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">LEDs, Optics</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 10 to 15 minutes |
+| Age group | 14 - 18 |
+| Concepts | LEDs, Optics |
+
+
 
 ```{figure} demo89_figure1.jpg
 ---
@@ -30,9 +28,11 @@ alt: various led lights
 The monochromatic LEDs used.
 ```
 
+(demo89_subsec_introduction)=
 ## Introduction
 Monochromatic LEDs are suitable for fun and educational demonstrations. They are also excellent for small student investigation. The bright colors in a darkened classroom create an atmosphere that students will surely remember. 
 
+(demo89_subsec_equipment)=
 ## Equipment
 Monochromatic LEDs in red, green, and blue are required for all the experiments. The following components are required per experiment: 
 
@@ -49,6 +49,7 @@ Monochromatic LEDs in red, green, and blue are required for all the experiments.
 - The inexpensive soccer ball can be replaced with ping pong balls.
 ```
 
+(demo89_subsec_preparation)=
 ## Preparation
 Determine which demonstration you want to do and prepare these materials. 
 1. Start the software with the spectrometer connected. 
@@ -57,6 +58,7 @@ Determine which demonstration you want to do and prepare these materials.
 4. Place the LED lamp under the ball and ensure the ball cannot roll away. 
 5. Disassemble the LED lamp and remove the lens.
 
+(demo89_subsec_procedure)=
 ## Procedure
 ```{figure} demo89_figure2.jpg
 ---
@@ -108,6 +110,7 @@ name: demo89_fig6
 Determination of the strength of a lens. The lens is placed in a holder. This holds the lens at a fixed distance from the paper. On the paper, a measurement of 0.5 cm is marked. When looking through the lens, it is now enlarged to 1.0 cm. The magnification here is therefore -2.0.
 ```
 
+(demo89_subsec_physics-background)=
 ## Physics background
 1. The spectrum of the lamps is reasonably monochromatic. 
 2. The physics of mixed colors of light are well known. 

@@ -63,7 +63,3 @@ With a different approach and through other TBF activities, further concepts may
 >
 > See [Force and motion with a bowling ball](../demos/demo43/demo43.md) and [Lorentz force on charged particles](../demos/demo84/demo84.md) for worked out examples of the stepwise plan.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

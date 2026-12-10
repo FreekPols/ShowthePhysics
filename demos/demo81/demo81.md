@@ -12,27 +12,20 @@ jupyter:
     name: python3
 ---
 
+(demo81)=
 # Singing rod
 <span style="font-size: 25px; color: gray;">Tones, overtones, waves and vibrations</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">Ad Mooldijk & Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color">Sound, fundamental frequency, overtones, Young's modulus</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ad Mooldijk & Norbert van Veen |
+| Time | 10 minutes |
+| Age group | 14 - 18 |
+| Concepts | Sound, fundamental frequency, overtones, Young's modulus |
+
+
 	
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -46,11 +39,13 @@ jupyter:
     </div>
 </div>
 
+(demo81_subsec_introduction)=
 ## Introduction
 This demonstration consists of two parts. In both parts you demonstrate the eigenfrequency of a system and, by choosing the correct positions on the rod, you can demonstrate overtones. Frequency measurements are straightforward, and the link to the physics of musical instruments is quickly established.
 
 In the second part, if executed properly, a lot of noise at an irritating pitch is generated; it is a demonstration that students will certainly not forget. 
 
+(demo81_subsec_equipment)=
 ## Equipment
 - Measuring tape
 - Aluminum or brass rod(s) (various lengths)
@@ -58,12 +53,15 @@ In the second part, if executed properly, a lot of noise at an irritating pitch 
 - Felt-tip pen or pencil
 - Sound sensor with appropriate software or phyphox app (Audio spectrum)
 
+(demo81_subsec_preparation)=
 ## Preparation
 For the first part of the demonstration, test beforehand where to tap the rod and hold it in various places to get an idea of how it sounds. Optionally, try another rod made of different material.
 
 For the second part: mark the middle and a quarter length from the top of the rod with a dash. Ensure you can measure for a short time with a high measurement frequency. Practice beforehand how to achieve a higher sound level. Find the right pace to rub the rod with sandpaper, do not press it down too hard to obtain resonance.
 
+(demo81_subsec_procedure)=
 ## Procedure
+(demo81_subsec_part-1)=
 ### Part 1
 1. Hold the rod in the middle and let it resonate by tapping it sideways against a table as in {numref}`Figure {number}<fig:demo81_2_figure1>`
 
@@ -85,6 +83,7 @@ The frequency produced depends on the point where you hold the rod.\
 6. Choose other places to hold the rod. 
 7. To check students' understanding, you can ask: *What will you hear if you hold the rod at one of the ends and let it resonate?*
 
+(demo81_subsec_part-2)=
 ### Part 2
 Hold the rod loosely in the middle. Rub the fine sandpaper along the rod until the rod starts to 'sing'. By rubbing at the right pace, you can achieve a reasonable sound level. A short tap with a hammer on one end of the rod (lengthwise) also produces a nice tone.
 
@@ -109,6 +108,7 @@ Measure for the various tubes the frequency of the tones and determine the speed
 An experienced demonstrator can even produce a second overtone. *Where should you hold the rod then? Which tone do you dampen?*
 ```
 
+(demo81_subsec_physics-background)=
 ## Physics background
 By striking the rod at one end (for example, against the table), vibrations with many different wavelengths are created in the rod. By holding the rod in the middle, a node is created there, allowing only waves with a node in the middle. Moreover, vibrations with a higher frequency dampen faster. Therefore, you clearly hear the fundamental frequency the best (Sometimes you have to wait for the overtones to die out).
 
@@ -155,6 +155,7 @@ Results of audio spectrum measurement with phyphox and Fourier analysis in Coach
 - Phyphox (Audio spectrum) quickly provides a measured frequency. The higher overtones are visible, but the corresponding peak values cannot be read. Export the measurement from phyphox to Excel.
 ```
 
+(demo81_subsec_python)=
 ## Python
 Freek Pols is using this experiment in his firstyear physics lab course. Rather than gently rubbing the rod, he uses a hammer to knock at one end of the rods.
 

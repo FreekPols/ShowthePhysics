@@ -1,5 +1,11 @@
+---
+author: 
+  - Ann-Marie Pendrill
+title: Foreword
+subtitle: Demonstrations - creating excitement and memorable experiences
+---
+
 # Foreword
-<span style="font-size: 25px; color: gray;">Demonstrations - creating excitement and memorable experiences</span>
  
 From my own undergraduate studies, I recall several spectacular demonstrations, including gyros, van der Graaf experiments and Tesla coils. As a new lecturer, after many years as a computational atomic physicist, I asked to be shown the equipment - after all, I knew it was there. I also learned about smaller demonstrations that could be used for station labs with small groups or for a mini science-center for visiting classes. Sometimes I created assignments for small groups to perform a couple of demonstrations for the rest of the class. When suitable, I brought equipment to problem-solving classes to let students experience it hands-on, when they needed a short break from the math.
 

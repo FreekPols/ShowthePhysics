@@ -1,27 +1,26 @@
+---
+authors:
+  - Freek Pols & Maarten van Woerkom
+---
+(demo50)=
 # Strange shadows
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Freek Pols & Maarten van Woerkom</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 8</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">straight-line propagation, shadow, similar triangles, light, additive mixing of light, primary color, complementary color</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Freek Pols & Maarten van Woerkom |
+| Time | 30 minutes |
+| Age group | Grade 8 |
+| Concepts | straight-line propagation, shadow, similar triangles, light, additive mixing of light, primary color, complementary color |
+
+
+
+(demo50_subsec_introduction)=
 ## Introduction
 When introducing students to the concepts of light, you can conduct increasingly challenging and interesting light demonstrations with simple tools. Here, we first introduce students to the idea of shadow and half-shadow. Then they are introduced to the ideas of mixing colors which can be done in two different ways: subtractive and additive. When you illuminate an object with colored lights, it is called additive mixing.
 
+(demo50_subsec_equipment)=
 ## Equipment
 * A piece of cardboard the size of an A4 sheet with a hole in it
 * Three lamps on a board.
@@ -31,8 +30,10 @@ When introducing students to the concepts of light, you can conduct increasingly
 * The light that passes through the mask hits a screen. The screen is covered with tracing paper, which is translucent white paper.
 
 
+(demo50_subsec_part-1)=
 ## Part 1
 
+(demo50_subsec_preparation)=
 ## Preparation
 Connect three lamps in parallel. For convenience, you can use a switch to turn each lamp on/off individually. Ensure there is a 5 to 10 cm space between the lamps.
 
@@ -44,6 +45,7 @@ name: demo50_fig5
 A schematic of the setup clearly showing the similar triangle.
 ```
 
+(demo50_subsec_procedure)=
 ## Procedure
 You start by showing shadows. Hold a piece of cardboard with a (square) hole above a lamp. On the ceiling, you will see a bright area and a dark area. Shadow is there where light rays can not reach.
 
@@ -60,6 +62,7 @@ Core and penumbra of three lamps. Made visible by three lamps, one cardboard wit
 
 Then turn on a second lamp, creating multiple areas on the ceiling, each with a different shade of gray (penumbra). Let students explain how these different areas form. You can link the phenomenon to a stadium where a single person can have multiple shadows at the same time. Let the students predict what will happen if you turn on a third lamp, as shown in {numref}`Figure {number} <demo50_fig1>`. Now, turn on the third lamp. There will be areas that are completely dark and an area that is very bright. But there will also be intermediate areas that seem gray. These are the penumbra regions.
 
+(demo50_subsec_part-2)=
 ## Part 2
 
 ```{figure} demo50_figure2.jpg
@@ -71,6 +74,7 @@ name: demo50_fig2
 A schematic of the setup. 
 ```
 
+(demo50_subsec_preparation)=
 ## Preparation
 The demonstration should be conducted in a well-darkened room. The better the room is darkened, the more vivid the colors will be. The distance between the panel and the holder, as well as the distance between the holder and the screen, should be determined experimentally. Here are some guidelines:
 
@@ -87,6 +91,7 @@ name: demo50_fig3
 The setup.
 ```
 
+(demo50_subsec_procedure)=
 ## Procedure
 This setup can reveal a large number of surprising effects from color mixing. When you place an opaque figure in the mask, it will cause a shadow. 
 
@@ -104,7 +109,9 @@ name: demo50_fig4
 An example to make students think about the additive qualities of light. 
 ```
 
+(demo50_subsec_physics-background)=
 ## Physics background
+(demo50_subsec_part-1)=
 ### Part 1
 Calculating magnification or the size of a shadow with a point light source is difficult for students. In this demonstration, you develop the formula:
 
@@ -112,6 +119,7 @@ $$N=\frac{L_B}{L_V} = \frac{b}{v} $$
 
 You make it clear that the mentioned variables play a role. You show that the magnification depends on these variables. The formula is also covered in math in the second class, but this often does not coincide with the time it is discussed in physics. Coordination is therefore advisable!
 
+(demo50_subsec_part-2)=
 ### Part 2
 The primary colors in additive mixing are Red, Blue, and Green.
 These three names are written with a capital letter each.
@@ -175,6 +183,7 @@ name: demo50_fig6
 In this series of figures, various masks are shown.
 ```
 
+(demo50_subsec_follow-up)=
 ## Follow-up
 The demo [Optics with LEDs](../demo89/demo89.md) provides plenty of follow ups.
 

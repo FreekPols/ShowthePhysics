@@ -1,27 +1,26 @@
+---
+authors:
+  - Wouter Spaan
+---
+(demo93)=
 # DNA
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 11 & 12</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Diffraction, interference, DNA-structure</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 10 minutes |
+| Age group | Grade 11 & 12 |
+| Concepts | Diffraction, interference, DNA-structure |
+
+
+
+(demo93_subsec_introduction)=
 ## Introduction
 This demonstration allows you to bridge the gap between biology and physics. The demonstration optically duplicates (using a laser and a ballpoint pen spring) a photo of the X-ray diffraction pattern of DNA that has been used in unravelling DNA structure. As a pure physics demonstration, it is valuable to show the use of diffraction to unravel patterns. In addition, this diffraction pattern is more complex than that of a lattice, but still simple enough to calculate.
 
+(demo93_subsec_equipment)=
 ## Equipment
 * Laser (a laser pointer in a tripod can be done, but does not work as well)
 * Beam extender of at least two lenses
@@ -42,6 +41,7 @@ alt: laser - lens - lens - spring. Close up of laser shining on the spring
 The setup consists of a laser, a beam widener of two positive lenses and a spring. The inset below right shows the exposed spring in more detail. The screen is about 6.5 metres to the right of the feather.
 ```
 
+(demo93_subsec_preparation)=
 ## Preparation
 Look for a ballpoint pen spring with a fairly small pitch. The spring in this example has a pitch of about 3 mm. It is advisable to prepare the whole setup in advance.
 
@@ -51,6 +51,7 @@ The beam widener used here consists of two positive lenses, slightly further apa
 This demonstration needs to be prepared properly. Pay attention to didactics and scope. It takes some effort, but it is well worth it.
 ```
 
+(demo93_subsec_procedure)=
 ## Procedure
 It is possible to demonstrate and question quite a few physical concepts with students. In any case, you can link it to unravelling the structure of DNA. That immediately shows a broader and interesting application of diffraction than accurately determining wavelengths.
 
@@ -77,6 +78,7 @@ align: center
 Photo of the X-ray diffraction pattern of DNA. This picture, taken by Wilkins and Franklin, was used by Watson and Crick to confirm the double-helix structure of DNA. Find the similarities with the interference pattern of the ballpoint pen spring!
 ```
 
+(demo93_subsec_physics-background)=
 ## Physics background
 When radiation falls through an aperture, a diffraction pattern will be created. See further {cite:t}`Braun2011`.
 
@@ -84,7 +86,3 @@ When radiation falls through an aperture, a diffraction pattern will be created.
 A <a href="https://nvon.nl/examen/examen-2013-2-vwo-natuurkunde" target="_blank">Dutch national physics exam</a> question discusses this setup. They use a slightly different beam expander.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

@@ -1,23 +1,20 @@
+---
+authors:
+  - Oda Warringa
+---
+(demo34)=
 # Playing with density
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Oda Warringa</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 - 15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">13</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">density, floating, sinking, suspension</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Oda Warringa |
+| Time | 10 - 15 minutes |
+| Age group | 13 |
+| Concepts | density, floating, sinking, suspension |
+
+
 
 ```{figure} demo34_figure4.png
 ---
@@ -29,6 +26,7 @@ alt: various liquids stacked in a measuring cilinder. On top olive oil, below su
 Various liquids stacked upon each other. Sunflower and olive oil have slightly different densities.
 ```
 
+(demo34_subsec_introduction)=
 ## Introduction
 This demonstration can be performed as an introduction to or as practice with the concept of density. Students will observe that liquids can float on other liquids and that the mass/quantity of the liquid does not play a role. Students will also see that liquids do not automatically mix (when poured slowly). The materials used are familiar to students. Additionally, there is a good color contrast, so even students at the back of the class can see it well.
 
@@ -42,6 +40,7 @@ alt: Various liquids stacked upon each other.
 Various liquids stacked upon each other.
 ```
 
+(demo34_subsec_equipment)=
 ## Equipment
 * Transparent sealable bottle of approximately 1 L with a large opening
 * 250 g honey
@@ -55,9 +54,11 @@ Various liquids stacked upon each other.
 Not every cap is suitable. The density should lie between that of water and sunflower oil. In the example ({numref}`Figure {number} <demo34_fig2>`), a green cap from an AA bottle was used.
 ```
 
+(demo34_subsec_preparation)=
 ## Preparation
 Ensure that all materials are within reach. Fill three small measuring cylinders with the three liquids (see tip).
 
+(demo34_subsec_procedure)=
 ## Procedure
 Below are step-by-step instructions with tasks and questions that can be adjusted according to your own insights.
 
@@ -98,6 +99,7 @@ alt: a teacher preparing the demo
 An example of the demo
 ```
 
+(demo34_subsec_physics-background)=
 ## Physics background
 Due to the difference in density, the substances will arrange themselves in the bottle ({numref}`Figure {number} <demo34_fig2>`) as schematically indicated in {numref}`Figure {number} <demo34_fig3>`.
 
@@ -121,6 +123,7 @@ A schematic of the various liquids and 'objects'
 * A beautiful follow-up demonstration on density is described [here](../demo28/demo28.md).
 ```
 
+(demo34_subsec_follow-up)=
 ## Follow-up
 It is possible to make sugar solutions in water with different densities. When using cold water (from the refrigerator), you can neatly layer them on top of each other. This offers many possibilities for experimenting with density.
 

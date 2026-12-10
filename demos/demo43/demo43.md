@@ -1,3 +1,4 @@
+(demo43)=
 # Force and motion with a bowling ball
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
@@ -31,10 +32,12 @@
     </div>
 </div>
 
+(demo43_subsec_introduction)=
 ## Introduction
 How can you experience force and motion in person without too much interference from that annoying, always present friction? With a bowling ball! During this demonstration in the hallway or gymnasium, some students try to influence the direction of a bowling ball with brooms and feel the essence of Newton's first and second law.
 
 
+(demo43_subsec_equipment)=
 ## Equipment
 * Heavy bowling ball
 * Broomstick 
@@ -50,6 +53,7 @@ alt: a bowling ball near a cone, teacher with broom in hand
 A track including a pole to experience how 'easy' it is to make turns.
 ```
 
+(demo43_subsec_preparation)=
 ## Preparation
 Be careful to remove any objects that are of value and can break! A rolling bowling ball can cause damage!
 
@@ -69,6 +73,7 @@ alt: large bowling ball
 As the ball is heavy, friction hardly plays a role allowing to investigate Newton's laws of motion.
 ```
 
+(demo43_subsec_procedure)=
 ## Procedure
 During the demonstration, we follow various steps.
 
@@ -111,5 +116,6 @@ some caption
 
 A question to check students' understanding: Memphis is standing 10 meters in front of the center of an open goal. He receives a hard cross from Bergwijn's left and hits it exactly at right angles, perpendicular to the direction of travel. Explain with a drawing and reasoning why the ball might not go into the goal.
 
+(demo43_subsec_physics-background)=
 ## Physics background
 Newton's first and second laws are key here: The heavy bowling ball continues straight at a constant speed unless a net force is applied. With the broom you can change both the size and direction and speed of the ball.

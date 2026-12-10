@@ -1,23 +1,20 @@
+---
+authors:
+  - Maarten van Woerkom
+---
+(demo96)=
 # Falling spring
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Maarten van Woerkom</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 11</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Force, gravity, acceleration</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Maarten van Woerkom |
+| Time | 15 minutes |
+| Age group | Grade 11 |
+| Concepts | Force, gravity, acceleration |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,17 +28,21 @@
     </div>
 </div>
 
+(demo96_subsec_introduction)=
 ## Introduction
 Everyone is familiar with the falling motion of an object. When you drop an object, all parts of the object undergo the same movement. Then we are talking about so-called rigid objects. But what about an object where the parts can move relative to each other? A so-called large slinky, for sale in toy shops, shows an unexpected effect.
 
+(demo96_subsec_equipment)=
 ## Equipment
 * A large slinky 
 * Ball
 * Camera
 
+(demo96_subsec_preparation)=
 ## Preparation
 Use a large (blank) wall ensuring that the large slinky is clearly distinguishable. Put a horizontal stripe on the background near the bottom of the slinky.
 
+(demo96_subsec_procedure)=
 ## Procedure
 Hold a large slinky at one end and let it hang down. Wait until it hangs still. Let the lower end coincide with the line on the wall.
 Above all, do not drop the spring yet. Ask to predict what will happen to the bottom end of the spring when you release it. There will be a number of elements to the discussion. In upper secondary education, the acceleration is central in the discussion. The spring will contract. If so, not each of the parts of the spring will undergo the same acceleration immediately. 
@@ -74,6 +75,7 @@ As it happens so fast, not everyone is immediately convinced what the correct an
 
 The answer turns out to be **B**: the bottom of the spring will stay in place for a while. There are few, students, physicists, or engineers who choose B however.
 
+(demo96_subsec_physics-background)=
 ## Physics background
 The non-rigid body behaves very differently from the rigid body. The shape has changed: windings at the bottom of the spring have a much smaller distance between them than those at the top. The topmost winding is number 1; the next one is number 2. The second-bottom one is N-1, the bottom one is N.
 
@@ -88,6 +90,7 @@ Make sets of about four colored cards. For example, a green card with the letter
 You can take another photo of the class when everyone has raised their cards.
 ``` 
 
+(demo96_subsec_follow-up)=
 ## Follow-up
 There are several opportunities for follow-ups, for instance using an acceleration meter at various points attached to the slinky. Or have you noticed how the distance between each winding changes with height? See, for instance <a href="https://doi.org/10.1119/1.2343983" target="_blank">The suspended Slinky—A problem in static equilibrium</a> for an explanation.
 

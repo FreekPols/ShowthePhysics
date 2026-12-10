@@ -1,23 +1,20 @@
+---
+authors:
+  - Peter Dekkers
+---
+(demo30)=
 # Air is not nothing: weighing air
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-12</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">properties of matter, weight, buoyant force, gravity</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 15-30 minutes |
+| Age group | 10-12 |
+| Concepts | properties of matter, weight, buoyant force, gravity |
+
+
 
 ```{figure} demo30_figure2.JPG
 ---
@@ -28,18 +25,22 @@ alt: inflated and empty balloon on balanced rod indicating air has weight.
 The inflated balloon moves downward.
 ```
 
+(demo30_subsec_introduction)=
 ## Introduction
 For young children, 'air' is not really a concept they can grasp. After all, an empty glass contains: nothing. By comparing the weight of air to that of matchsticks, air becomes more tangible. In higher grades, you can involve the effect of buoyant force. The setup is deceptively simple; making a correct prediction and explanation is not trivial.
 
+(demo30_subsec_equipment)=
 ## Equipment
 * Two drinking straws
 * Several identical balloons
 * A needle 
 * A piece of fishing line (or string)
 
+(demo30_subsec_preparation)=
 ## Preparation
 Construct a sensitive weighing device by threading the needle through the straws, attach loops of fishing line to the ends of the horizontal straw in such a way that there is balance when you attach empty balloons to them. See {numref}`Figure {number} <demo30_fig1>`.
 
+(demo30_subsec_procedure)=
 ## Procedure
 **Predict**
 1. Show that the balance can rotate with the balloons. Announce that one of the balloons will be inflated and rehung.\
@@ -76,6 +77,7 @@ Explanation for lower grades: *A balance is a clever device for determining how 
 
 Explanation for upper grades: *When inflating the balloon, gravity increases (more mass), but so does the buoyant force (more volume). Because the air in the balloon is compressed compared to the surrounding air, the density has increased. Therefore, gravity has increased more than the buoyant force, causing the inflated balloon to descend.*
 
+(demo30_subsec_physics-background)=
 ## Physics background
 A balance compares the force of gravity acting on two objects. This works well if there is only a single homogeneous gravitational field, as in an accelerating elevator, but not necessarily in a medium with high density and a second, buoyant force. In scales that compare gravity with a spring force, often the exact opposite is the case.
 The buoyant force on the inflated balloon is equal to the gravity that would act on that volume if ordinary air were there: $F_{\mathrm{buoyant}} = F_{\mathrm{g, ordinary air}}$. For the whole balance, the right side can be written as:

@@ -1,25 +1,24 @@
+---
+authors:
+  - Norbert van Veen
+title: A balloon that can do everything
+subtitle: "Sinking, floating, and hovering balloon"
+---
+(demo76)=
 # A balloon that can do everything
-<span style="font-size: 25px; color: gray;">Sinking, floating, and hovering balloon</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 min</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 8</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Sinking, hovering, floating</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 10 min |
+| Age group | Grade 8 |
+| Concepts | Sinking, hovering, floating |
+
+
+
+(demo76_subsec_introduction)=
 ## Introduction
 Dutch students learn about density in the eighth grade. Sinking and floating are phenomena they have experienced. Hovering is something they have often not consciously observed. This demonstration illustrates all three phenomena.
 
@@ -35,14 +34,17 @@ Dutch students learn about density in the eighth grade. Sinking and floating are
     </div>
 </div>
 
+(demo76_subsec_equipment)=
 ## Equipment
 - Aquarium tank (large)
 - Balloons
 - Warm (approximately 35 °C) and cold water.
 
+(demo76_subsec_preparation)=
 ## Preparation
 Pour warm water into the aquarium. Fill a balloon with cold water and a little air, then tie it closed. For better results, you can also cut off the nozzle.
 
+(demo76_subsec_procedure)=
 ## Procedure
 You can start this demonstration with a discussion about sinking and floating. What causes something to float or sink? Then the concept of density comes up. What happens when an object has the same density as the liquid? Hovering.
 So, three possibilities. Students can usually come up with these themselves. Then move on to the demonstration.
@@ -66,6 +68,7 @@ align: center
 The balloon is on its way up and hovers for a while in the warm water.
 ```
 
+(demo76_subsec_physics-background)=
 ## Physics background
 The balloon filled with cold water has an average density greater than that of warm water and will therefore sink. The water inside the balloon gradually heats up. The water balloon will have precisely the average density of the warm water for a while. Then the balloon hovers. If the water inside the balloon continues to increase in temperature, the average density decreases and the balloon floats.
 

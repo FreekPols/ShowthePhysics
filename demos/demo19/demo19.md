@@ -1,25 +1,24 @@
+---
+authors:
+  - Onne Slooten
+  - Ed van den Berg
+title: "Merry-go-around of floating candles"
+subtitle: Lorentz force in liquids
+---
+(demo19)=
 # Merry-go-around of floating candles 
-<span style="font-size: 25px; color: gray;">Lorentz force in liquids</span>
 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Onne Slooten and Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">electromagnetism, Lorentz force, ions, current, magnetic field</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Onne Slooten and Ed van den Berg |
+| Time | 10 minutes |
+| Age group | 15 - 18 |
+| Concepts | electromagnetism, Lorentz force, ions, current, magnetic field |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -35,6 +34,7 @@
 
 Original idea by {cite:t}`Biezeveld`.
 
+(demo19_subsec_introduction)=
 ## Introduction
 What is more romantic than a darkened physics classroom with all students lined up around the demonstration table with candles which move like boats in the water, powered by an invisible force? 
 
@@ -48,6 +48,7 @@ alt: left a copper ring in water, two candles floating on it. At right the pictu
 The setup with the magnets beneath the bath, the copper ring in the water, the copper button in the middle and two connection wires.
 ```
 
+(demo19_subsec_equipment)=
 ## Equipment
 * A transparent container or basin;
 * A flat copper ring of about 1 cm wide and a diameter of about 15 cm;
@@ -58,6 +59,7 @@ The setup with the magnets beneath the bath, the copper ring in the water, the c
 * Matches or a lighter;
 * A bit of salt to dissolve in the water and make the water conductive.
 
+(demo19_subsec_preparation)=
 ## Preparation
 1. Make a hole in the middle of the block of copper which would make a tight fit with a standard electric cable. The ring and the block constitute the electrodes in the water. One is connected with the + and the other with the - of the power source.
 2. Use a strong magnet with a large flat surface ({numref}`Figure {number} <demo19_fig2>`) which generates a vertical magnetic field in the container or basin which is put on top of the magnet. The surface area of the magnet should be at least as big as the area of the ring. Strong and reasonably priced magnets are available from [www.supermagnete.com](http://www.supermagnete.com) One could also combine several smaller flat magnets and place them on an iron base.
@@ -73,6 +75,7 @@ alt: a schematic showing the current, the magnetic field and the resulting Loren
 Schematic of the setup with copper ring attached to the +, the copper button in the center connected to the ground, and a 'homogenous' magnetic field. Hence, the candles will move clockwise.
 ```
 
+(demo19_subsec_procedure)=
 ## Procedure
 1.  Invite the students to line up around the demonstration table. Point out the different components of the set-up without telling them what they are going to see. Then light the candles, ask a student to switch off the lights, power the set-up and see .....!
 2.  Now explain the set-up using the diagram on the board.
@@ -89,13 +92,12 @@ Schematic of the setup with copper ring attached to the +, the copper button in 
 ```
 4.  Repeat the demonstration to check the answers to questions **C** and **D**.
 
+(demo19_subsec_physics-background)=
 ## Physics background
 As soon as the circuit is powered there will be a current of positive sodium ions from anode to cathode and negative chloride ions from cathode to anode. The Lorentz force acts on both in the same direction perpendicular to the radius of the ring. The water starts rotating and takes along the burning candles. The current density is greatest near the center, hence the water will move faster there.
 
+(demo19_subsec_follow-up)=
 ## Follow-up
 The demonstration can be followed by other classical demonstrations of electro-magnetism such as those in {cite:p}`Biezeveld` or by discussion of conceptual questions on electromagnetism like in *Conceptual Physics* {cite:p}`Hewitt`.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

@@ -1,24 +1,22 @@
+---
+authors:
+  - Wim Sonneveld
+title: Dropping balls and bottles
+subtitle: Elasticity versus gravity
+---
+(demo18)=
 # Dropping balls and bottles 
-<span style="font-size: 25px; color: gray;">Elasticity versus gravity</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wim Sonneveld</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">gravity and elastic force, acceleration of gravity</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Wim Sonneveld |
+| Time | 10 minutes |
+| Age group | 15 - 18 |
+| Concepts | gravity and elastic force, acceleration of gravity |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -32,9 +30,11 @@
     </div>
 </div>
 
+(demo18_subsec_introduction)=
 ## Introduction
 When a rigid body is dropped, all parts have the same acceleration. However, when you drop a body where the parts can move with respect to each other you get unexpected results!
 
+(demo18_subsec_equipment)=
 ## Equipment
 * Two tennis balls
 * Elastic band that stretches easily about 25 cm long
@@ -51,6 +51,7 @@ alt: two balls connected with an elastic band
 Two balls connected with an elastic band.
 ``` 
 
+(demo18_subsec_preparation)=
 ## Preparation
 Connect the balls with the elastic band. Use the awl or a pin/nail to make a hole in the bottom of the bottle; diameter about two to three millimeters. 
 
@@ -63,7 +64,9 @@ alt: a food can with a whole
 A can with a hole.
 ``` 
 
+(demo18_subsec_procedure)=
 ## Procedure
+(demo18_subsec_procedure-dropping-balls)=
 ### Procedure dropping balls
 1.	Hold one of the balls in your hand such that the other ball is suspended under it. 
 2.	Ask your students to predict what will happen with movement of the bottom ball immediately after you let the top one go. 
@@ -74,6 +77,7 @@ A can with a hole.
 
 <iframe src="https://tudelft.h5p.com/content/1292319738939214407/embed" width="1088" height="308" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay *; geolocation *; microphone *; camera *; midi *; encrypted-media *" aria-label="Demo18 Q1"></iframe><script src="https://tudelft.h5p.com/js/h5p-resizer.js" charset="UTF-8"></script>
 
+(demo18_subsec_procedure-dropping-bottle)=
 ### Procedure dropping bottle
 1.	Close the hole with your finger and fill the bottle with (colored) water. 
 2.	Ask to predict what happens to the water when you drop the bottle. (The water will stay in the bottle.)
@@ -103,6 +107,7 @@ An interesting variation on this demonstration occurs when you extend the elasti
 You may use the same four alternatives. But maybe you get a different answer…. 
 ```
 
+(demo18_subsec_physics-background)=
 ## Physics background
 The top ball experiences two forces: Gravitation and the pull of the elastic band. Both are downward. This ball will then get an acceleration greater than $g$. 
 
@@ -110,6 +115,7 @@ The bottom ball also experiences two forces: gravitational pull and the upwards 
 
 The dropped bottle that already had a started water flow seems to empty out. But that is impossible! It would mean that the water experienced a greater acceleration than the bottle. 
 
+(demo18_subsec_follow-up)=
 ## Follow-up 
 A colleague testing the dropping balls replaced the bottom tennis ball with a basketball. He expected and got something extra: an oscillation.
 

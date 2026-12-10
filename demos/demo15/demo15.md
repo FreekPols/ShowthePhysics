@@ -1,24 +1,22 @@
+---
+authors:
+  - Leo te Brinke
+title: "Self-propelling car"
+subtitle: "Violating conservation of momentum?"
+---
+(demo15)=
 # Self-propelling car 
-<span style="font-size: 25px; color: gray;">Violating conservation of momentum?</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Leo te Brinke</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)"> (conservation of) linear momentum, Newtons third law, rolling resistance</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Leo te Brinke |
+| Time | 15 minutes |
+| Age group | 15 - 18 |
+| Concepts | (conservation of) linear momentum, Newtons third law, rolling resistance |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -33,6 +31,7 @@
 </div>
 
 
+(demo15_subsec_introduction)=
 ## Introduction
 Conservation of linear momentum can be shown by mounting a pendulum on an easy-rolling cart. Pendulum and cart will always move in opposite directions. At the moment the pendulum is released the total linear momentum is zero, and of course it will stay that way.
 If the cart turns out to ride away, even if it is in a jerky way, something must be wrong with a fundamental conservation law, isn’t it?
@@ -40,6 +39,7 @@ Most of us know from our childhood that if you’re sitting in a cart, you can m
 
 This experiment will only succeed if the cart is not running too smoothly, so friction is part of the secret. Although it is not the most spectacular experiment, it is one that gets you thinking about physics.
 
+(demo15_subsec_equipment)=
 ## Equipment
 A suitable cart with a specially-prepared asymmetric pendulum, with a suitable mass on a suitable surface.
 ```{figure} demo15_figure1.jpg
@@ -51,6 +51,7 @@ alt: the setup of the self-propelling car
 The self-propelling car
 ```
 
+(demo15_subsec_preparation)=
 ## Preparation
 The cart should run with a small amount of friction, and it is important that this rolling resistance force is constant. Our cart isn’t much more than a block of wood with three ball-bearings as wheels.
 * Mount a pendulum on the cart, make sure the whole construction, including the pendulum plus weights, is stable.
@@ -69,6 +70,7 @@ After all the cart should jerkily ride into one direction, after releasing the p
 
 Our cart has a total mass of about one kilogram (including the pendulum), the mass of the pendulum is 0.10 kg, the pendulum has a length of 65 cm and the crossbar is about 45 cm underneath the point of suspension.
 
+(demo15_subsec_procedure)=
 ## Procedure
 First, show the cart without cross-bar and ask for predictions what will happen after the pendulum has been released. Verify the predictions and discuss the outcome; this can be done considering conservation of momentum or Newtons third law.
 
@@ -99,6 +101,7 @@ The demonstration could be expanded by using two different surfaces. On a very s
 This experiment can be used as a design assignment too. In that case the cart must be built with hardly any instructions and then be optimized for the experiment. That is only feasible when all the variables are being changed one-by-one in a very systematic way.
 ```
 
+(demo15_subsec_physics-background)=
 ## Physics background
 The pendulum bob is alternatingly accelerated and decelerated to the left and to the right.  So there must be an alternating force from the suspension point on the pendulum bob and - according to Newtons third law - also from the pendulum bob on the suspension point. It is important to realize that a force on the suspension point also means a force on the cart. 
 
@@ -111,6 +114,7 @@ The phenomenon can also be explained with Newtons laws: if the forces in both di
 This experiment could work with a sleigh (sliding resistance) as well, but not with a boat or a flying vehicle, because air-resistance and resistance in liquids are velocity-dependent and don’t have a maximum value. 
 
 
+(demo15_subsec_follow-up)=
 ## Follow-up
 The phenomenon can be visualized by making graphs of the forces vs. time. You might sketch graphs of:
 -	The force on the suspension point

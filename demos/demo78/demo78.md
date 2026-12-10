@@ -1,23 +1,20 @@
+---
+authors:
+  - Karel Langendonck
+---
+(demo78)=
 # Rotating balloon
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Karel Langendonck</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">16 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Rotation, centrifugal force</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Karel Langendonck |
+| Time | 10-20 minutes |
+| Age group | 16 - 18 |
+| Concepts | Rotation, centrifugal force |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,9 +28,11 @@
     </div>
 </div>
 
+(demo78_subsec_introduction)=
 ## Introduction
 For many students the centripetal force is difficult to grasp. The misconception of a 'centrifugal force' is constantly looming. This experiment challenges students to seek an explanation for the displayed situation. By using the correct scientific terminology, encourage students to move away from the possible misconception of centrifugal force. 
 
+(demo78_subsec_equipment)=
 ## Equipment
 * Balloon
 * Unwound cord
@@ -41,6 +40,7 @@ For many students the centripetal force is difficult to grasp. The misconception
 * Hanging point
 * Optional a drill
 
+(demo78_subsec_preparation)=
 ## Preparation
 Fill a balloon with dark-colored liquid. Inflate the balloon partially and tie it closed. Attach a cord to the balloon to hang it up freely. An example of a setup is shown in {numref}`Figure {number} <demo78_fig1>`.
 
@@ -53,6 +53,7 @@ name: demo78_fig1
 The setup.
 ```
 
+(demo78_subsec_procedure)=
 ## Procedure
 1. Rotate the balloon several times so that the cord winds around itself.
 2. Release the balloon. The cord will now unwind, and the balloon will start rotating at a considerable angular velocity.
@@ -60,6 +61,7 @@ The setup.
 4. *What is the explanation for the phenomenon?* The expectation is that many students will come up with an incorrect explanation, but that is not initially a problem. Present the physically correct explanation yourself and have the students compare it with their own (possibly) incorrect or incomplete explanation. If the student accepts that their own explanation is inadequate and accepts the correct explanation, 'conceptual change' can occur.
 5. You can check whether students understood the content by *providing students a schematic diagram or photo of the situation where the balloon is rotating and ask them to determine the rotation speed of the balloon from the photo or diagram.*
 
+(demo78_subsec_physics-background)=
 ## Physics background
 If the liquid in the balloon is considered as one object, you can state that there is a normal force from the balloon on the liquid. When the balloon rotates, a certain centripetal force is required to also rotate the liquid. Due to the rotation, a greater normal force is required, which is available higher up in the balloon. This results in an optimal relationship between the velocity of the liquid and the radius of the circular path of the liquid.
 
@@ -69,5 +71,6 @@ If the liquid in the balloon is considered as one object, you can state that the
 *  It takes some trial and error to get the optimal amount of liquid in the balloon. If the mass of the liquid is too large, the moment of inertia of the balloon is too large, and the effect does not occur or is too small. If the amount of liquid is too small, the phenomenon is not clearly visible. A quantity of about 200 mL works well.
 ```
 
+(demo78_subsec_follow-up)=
 ## Follow-up
 The variables in this experiment are the size of the balloon, the amount of liquid in the balloon, and the rotation speed. You can vary these parameters extensively, with particular emphasis on varying the rotation speed (by winding the wire more or less), providing many possibilities.

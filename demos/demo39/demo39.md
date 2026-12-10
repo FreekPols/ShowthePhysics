@@ -1,23 +1,20 @@
+---
+authors:
+  - Wouter Spaan
+---
+(demo39)=
 # Investigating a devastating Flame
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15+ minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Combustion, angular momentum, testing explanations, designing experiments, drawing conclusions</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 15+ minutes |
+| Age group | 14 - 18 |
+| Concepts | Combustion, angular momentum, testing explanations, designing experiments, drawing conclusions |
+
+
 
 ```{figure} demo39_figure1.jpg
 ---
@@ -28,9 +25,11 @@ alt: a fire tornado in a rotating trash can
 The fire tornado in a rotating trash can.
 ```
 
+(demo39_subsec_introduction)=
 ## Introduction
 A rare and devastating phenomenon in forest fires in warm, dry areas is a fire tornado: A flame begins to rotate and becomes significantly higher. In miniature, it's a spectacular demonstration, very suitable for qualitative investigation. By inviting suggestions for investigations from your students, you can explore what is important in the formation of a fire tornado. The ultimate explanation is quite complex and goes beyond high school physics. However, understanding the physics that is involved is not really necessary: Investigating the possible influences is interesting enough.
 
+(demo39_subsec_equipment)=
 ## Equipment
 * Rotating platform (e.g., for a cheese board); 
 * Fireproof container or ashtray; 
@@ -50,6 +49,7 @@ alt: various items next to the trash bin
 Some items that can be useful if you want to investigate suggestions from students.
 ```
 
+(demo39_subsec_preparation)=
 ## Preparation
 * Assemble the large setup.
 * Soak the cotton balls well with alcohol, to which a little salt may be added to make the flame more visible.
@@ -62,6 +62,7 @@ Provide adequate extinguishing agents (fire extinguishers, lid, blanket, etc.), 
 Try out various experiments calmly and resist the temptation to do something in class that you haven't prepared.
 ```
 
+(demo39_subsec_procedure)=
 ## Procedure
 There are many ways to perform this demonstration. In the described execution, the emphasis is on research skills, particularly investigating a phenomenon and testing explanations.
 
@@ -100,6 +101,7 @@ The flame is very sensitive to drafts (for example, due to central extraction), 
 The students quickly become very enthusiastic about this demonstration. Make sure you have prepared as many experiments and variations as possible. Then you get the most out of this experiment.
 ```
 
+(demo39_subsec_physics-background)=
 ## Physics background
 There are two observations we want to explain:
 1. The flame gets higher;

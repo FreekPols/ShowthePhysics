@@ -23,10 +23,6 @@ project:
             
     - title: Demos on Nature of Science      
       children:
-
-      - file: demos/NOSdemos.md
-        title: Demos on NoS
-        children:
         - file: demos/demo40/demo40.md
         - file: demos/demo01/demo01.md
         - file: demos/demo59/demo59.md
@@ -38,9 +34,6 @@ project:
   
     - title: Demos on scientific inquiry      
       children:
-      - file: demos/Inquirydemos.md
-        title: Demos on scientific inquiry
-        children:
         - file: demos/demo09/demo09.md
         - file: demos/demo10/demo10.md
         - file: demos/demo27/demo27.md
@@ -56,7 +49,7 @@ project:
 
     - title: Demos for conceptual development      
       children:     
-      - file: demos/Conceptdemos1.md #Waves, optics, quantum
+      - title: Waves, optics, quantum
         children:
         - file: demos/demo03/demo03.md
         - file: demos/demo20/demo20.md
@@ -77,7 +70,7 @@ project:
         - file: demos/demo51/demo51.md
         - file: demos/demo53/demo53.md
 
-      - file: demos/Conceptdemos2.md #Electricity, magnetism
+      - title: Electricity, magnetism
         children:
         - file: demos/demo19/demo19.md
         - file: demos/demo31/demo31.md
@@ -88,7 +81,7 @@ project:
         - file: demos/demo86/demo86.md
         - file: demos/demo94/demo94.md
         
-      - file: demos/Conceptdemos3.md #mechanics
+      - title: Mechanics
         children:
         - file: demos/demo05/demo05.md
         - file: demos/demo11/demo11.md
@@ -109,7 +102,7 @@ project:
         - file: demos/demo69/demo69.md
         - file: demos/demo58/demo58.md
 
-      - file: demos/Conceptdemos4.md #thermo
+      - title: Thermodynamics
         children:
         - file: demos/demo02/demo02.md
         - file: demos/demo34/demo34.md
@@ -122,7 +115,7 @@ project:
         - file: demos/demo75/demo75.md
         - file: demos/demo99/demo99.md
 
-      - file: demos/Conceptdemos5.md #else
+      - title: Miscellaneous
         children:
         - file: demos/demo29/demo29.md
         - file: demos/demo30/demo30.md
@@ -141,9 +134,6 @@ project:
     
     - title: Demos for special occasions      
       children:
-      - file: demos/Specialdemos.md
-        title: Demos for special occasions
-        children:
         - file: demos/demo06/demo06.md
         - file: demos/demo04/demo04.md
         - file: demos/demo07/demo07.md

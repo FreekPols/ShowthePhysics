@@ -1,24 +1,22 @@
+---
+authors:
+  - Norbert van Veen
+---
+(demo75)=
 # Cooling metal spheres
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">20-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Cooling, specific heat, FLIR, IR</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 20-30 minutes |
+| Age group | 15 - 18 |
+| Concepts | Cooling, specific heat, FLIR, IR |
+
+
+
+(demo75_subsec_introduction)=
 ## Introduction
 To let students experience the process of cooling solid objects, we observe the cooling of iron spheres with different diameters using a FLIR camera (C5). It is clearly visible that the smallest sphere cools down faster than the larger spheres. The approach was used in an experiment conducted in the 18$^{th}$ century by George-Louis Leclerc with the objective of determining the age of the Earth.
 
@@ -31,6 +29,7 @@ name: fig:demo75_setup1
 The setup with a plastic test tube rack to place the spheres on.
 ```
 
+(demo75_subsec_equipment)=
 ## Equipment
 - Setup with tripod and clamp or a camera tripod
 - IR camera
@@ -42,6 +41,7 @@ The setup with a plastic test tube rack to place the spheres on.
 
 This description uses [Coach 7](https://cma-science.nl/coach7_desktop_downloads_en) as measurement software. The [measurement file](./demo75coach.cma7) using this software is.
 
+(demo75_subsec_preparation)=
 ## Preparation
 1. Set up a measurement setup as shown in Figures {numref}`{number}<fig:demo75_setup1>` and {numref}`{number}<fig:demo75_setup2>`.
 
@@ -56,6 +56,7 @@ Another view of the setup looking at the test tube rack to place the balls on an
 2. Set the IR camera to the correct IR distance and visual distance. Set up a measurement with a measuring spot or, if desired, a measurement with a 'hottest spot rectangle' (drag it to the desired size on the touchscreen). Set the emissivity to around 0.95 (for iron), look up the value of this emissivity for other metals if spheres of other materials are used.
 3. When using Coach 7, set up 'measurement with synchronized display'. You can also film the setup with any camera app on your device, then select the FLIR C5 as the camera.
 
+(demo75_subsec_procedure)=
 ## Procedure
 1. Show the spheres to the students and provide them with the diameters of the spheres. Let them calculate the mass using the material density.
 2. Let the students calculate how much thermal energy a sphere possesses when it heats up from room temperature to a certain temperature (for example, 60°C). Dutch students can find the specific heat of the material in BINAS.
@@ -89,6 +90,7 @@ Screenshot of the FLIR C5 measurement. The temperature range is set manually.
 ```
 
 
+(demo75_subsec_physics-background)=
 ## Physics background
 A smaller sphere has a relatively larger ratio of surface area to volume, allowing the sphere to more quickly release energy to the surroundings ($\frac{A}{V} = \frac{3}{r}$ for a sphere). A smaller radius will result in faster energy loss to the surroundings. For more detailed explanation, see the note below.
 
@@ -130,6 +132,7 @@ $ \frac{\mathrm{small}}{\mathrm{large}} = \frac{\frac{k}{\rho \cdot c} \cdot \fr
 Since $ \frac{R}{r} $ is greater than 1, the energy loss of the small sphere is faster.
 ```
 
+(demo75_subsec_follow-up)=
 ## Follow-up
 Use a temperature sensor attached to a large and a slightly smaller sphere, perform the measurement using appropriate software. Ask questions like:
 * *How meaningful is the measurement this way?*

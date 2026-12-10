@@ -1,24 +1,22 @@
+---
+authors:
+  - Norbert van Veen
+---
+(demo63)=
 # Condensation heat in infrared
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14-18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Condensation, evaporation</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 10-30 minutes |
+| Age group | 14-18 |
+| Concepts | Condensation, evaporation |
+
+
+
+(demo63_subsec_introduction)=
 ## Introduction
 In this demonstration, you make a nanoscale process visible in a simple way. Due to continuous evaporation, water in a cup has a lower temperature than the room its in, even after hours of being in that room. We monitor the temperature of a sheet of paper as evaporated water condenses on it. With the measured temperature rise, we estimate the number (layers) of water molecules needed for this increase. This demonstration is described in detail by {cite}`Xie2011`. 
 
@@ -29,12 +27,14 @@ align: center
 ---
 Setup for this experiment: FLIR C5 camera connected to a computer. Clamped in a stand clamp perpendicular to the dish under the paper.
 ```
+(demo63_subsec_materials-needed)=
 ## Materials Needed
 - Infrared camera (Flir C5)
 - Round dish (e.g. a petri dish)
 - A few sheets of (printer) paper
 - Stand clamp
 
+(demo63_subsec_preparation)=
 ## Preparation
 1. Place the infrared camera in a stand so that it is directed from above onto the setup. 
 2. Place the dish with water under the camera. 
@@ -52,6 +52,7 @@ name: demo63_fig2
 *b.* Cooling of the paper due to evaporation.
 ```
 
+(demo63_subsec_procedure)=
 ## Procedure
 Students already have knowledge of molecular theory and phase transitions.
 1. Set up the apparatus and explain to the students what they see. Tell them you are going to place the sheet of paper on the dish of water. The infrared camera measures the temperature.
@@ -77,6 +78,7 @@ This heating mechanism can be confirmed by holding the paper above the cup for a
 
 The water molecules condensed on the paper apparently cannot penetrate through the paper, otherwise, you would have observed evaporation cooling on the other side of the paper with the infrared camera.
 
+(demo63_subsec_how-thick-was-the-condensed-water-layer-approximately?)=
 ### How thick was the condensed water layer approximately?
 For our experiment with a dish with a diameter of 10.5 cm, we measured and looked up the following:
 - $ΔΤ ≈ 1.0$ ºC
@@ -118,7 +120,4 @@ Considering that not all the heat is released at once, the rate of water vapor d
 - Hold the paper vertically above the dish as well to show condensation vertically. 
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

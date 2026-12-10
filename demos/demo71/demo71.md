@@ -1,24 +1,22 @@
+---
+authors:
+  - Peter Dekkers
+title: "Magic, trick or physics?"
+subtitle: Nature of Science with a siphon
+---
+(demo71)=
 # Magic, trick or physics? 
-<span style="font-size: 25px; color: gray;">Nature of Science with a siphon</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Nature of Science, siphon</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 30 minutes |
+| Age group | 14 - 18 |
+| Concepts | Nature of Science, siphon |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -36,6 +34,7 @@
 The video is a little different from the performance described below. In the actual demonstration pouring the fluid collected on the right in the funnel on the left should start the water flow. Moreover, the larger the bottle inside, the longer the water keeps coming and the more surprising the phenomenon!
 ```
 
+(demo71_subsec_introduction)=
 ## Introduction
 Demonstrate a surprising phenomenon and use it to develop understanding of the Nature of Science. It's about the journey, not the destination. 
 
@@ -49,6 +48,7 @@ align: center
 The Magic box.
 ```
 
+(demo71_subsec_equipment)=
 ## Equipment
 -	2 large beakers
 -	1 small beaker
@@ -62,6 +62,7 @@ The Magic box.
 -	Empty bottle
 -	Overflow vessel
 
+(demo71_subsec_preparation)=
 ## Preparation
 Place the box on a short side, lid at the back. Drill two holes on top, place the funnels in them. Drill a hole on each side of the box. Attach a tube to the first funnel (on the right), feed it into the overflow vessel, and lead the overflow tube to the outside through a hole on the side. Place the overflow vessel so that the overflow point is above the lowest point of the outflow tube. Place a large beaker underneath.
 
@@ -83,6 +84,7 @@ Fill the overflow vessel entirely with tap water.
 
 Fill the siphon with water and some food coloring up to a point just below the point where the tube turns back down. The amount of water in the small beaker must be enough to make the level in the siphon rise and the water to go ‘over the top’ in the tube, and start the siphoning process.
  
+(demo71_subsec_procedure)=
 ## Procedure
 Ask students to pay close attention so they can later describe exactly what they saw. Then pour the water from the small beaker carefully into the first funnel. Collect the outflow in the large beaker and pour it back into the small one. Have students write down their observations.
 
@@ -104,6 +106,7 @@ Select questions for the follow-up discussion:
 5.	Are we sure that our best explanation describes what is actually in the box? Can scientists be sure that their best explanations describe the world as it really is? Why do you think so?
 
    
+(demo71_subsec_on-the-side)=
 ### On the side
 The following aspects of Nature of Science can be clarified based on discussing these questions. See also the [introduction on NoS](../../Pedagogy/Nos.md).
 1.	Curiosity is a key driving force for scientists. If they don’t understand something, they don’t become disappointed but interested and excited.
@@ -114,6 +117,7 @@ The following aspects of Nature of Science can be clarified based on discussing 
 6.	Scientific theories and models allow scientists to make incredibly many predictions that are enormously precise and accurate. In very many cases their knowledge is trustworthy and useful. But not always, it is in principle always possible that reality turns out to be different. But when that happens that is also an opportunity to improve the theories and models, and learn new things.
 
 
+(demo71_subsec_physics-background)=
 ## Physics background
 Looking at {numref}`Figure {number} <demo71_fig2>`, initially, the siphon is almost filled to the top (left). With the little extra liquid from the small beaker, the liquid at A turns the corner. The upward and downward parts of the tube remains completely filled throughout the process. The force that drives the water out of the siphon and into the tube is due to the pressure difference between A (1 bar) and B (liquid pressure at depth AB). This becomes smaller as it empties, but is zero only when the siphon is completely empty (if the set-up accords with the diagram).
 
@@ -130,7 +134,4 @@ Diagram of the siphon, connected to one of the funnels. At the start, the siphon
 Completely emptying a siphon remains peculiar, of course. Feel free to turn the box around, show the inside after the discussion and show how it works. Perhaps searching for good explanations is just as important as having them.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

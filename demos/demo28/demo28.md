@@ -1,26 +1,25 @@
+---
+authors:
+  - Ed van den Berg
+  - Liliane Bouma 
+  - Maria Antonia Jiminez Ruiz
+title: Ocean currents
+subtitle: "Warm & cold, salty & fresh"
+---
+(demo28)=
 # Ocean currents
-<span style="font-size: 25px; color: gray;">Warm & cold, salty & fresh</span>
 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ed van den Berg, Liliane Bouma and Maria
-Antonia Jiminez Ruiz</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">temperature, density, convection, salt concentration</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ed van den Berg, Liliane Bouma and Maria Antonia Jiminez Ruiz |
+| Time | 15 minutes |
+| Age group | 14 - 18 |
+| Concepts | temperature, density, convection, salt concentration |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -34,6 +33,7 @@ Antonia Jiminez Ruiz</td>
     </div>
 </div>
 
+(demo28_subsec_introduction)=
 ## Introduction
 The Gulf Stream flows like a 100 - 200 km wide river across the Atlantic Ocean from the Caribbean to Europe, see {numref}`Figure {number} <demo28_figure4>`. In the far north of the Atlantic Ocean, the water becomes so cold at the surface that it has a greater density than the slightly warmer underlying water. As a result, it sinks and is carried back to the tropics at depths of several kilometers. This Atlantic conveyor belt is maintained by differences in temperature and salinity, wind, and the rotation of the earth (Coriolis force). 
 
@@ -49,6 +49,7 @@ alt: schematic of the gulfstream
 Gulfstream, figure obtained from <a href="https://www.flickr.com/photos/gridarendal/31551868273" target="_blank">https://www.flickr.com/photos/gridarendal/31551868273</a> (CC BY-NC-SA 2.0)
 ```
 
+(demo28_subsec_equipment)=
 ## Equipment
 * 8 glasses or jam jars 
 * Plastic card
@@ -57,6 +58,7 @@ Gulfstream, figure obtained from <a href="https://www.flickr.com/photos/gridaren
 * Warm (red) and cold water (blue), each 2 glasses
 * Ice cubes colored blue, saltwater and tap water both colored (each 2 glasses)
 
+(demo28_subsec_preparation)=
 ## Preparation
 Watch the videos how to put the two jars on top of each other, and practice a few times.
 
@@ -72,6 +74,7 @@ Watch the videos how to put the two jars on top of each other, and practice a fe
     </div>
 </div>
 
+(demo28_subsec_procedure)=
 ## Procedure
 1. Teacher: *In the oceans, there are cold and warm ocean currents. The Gulf Stream brings so much warmth from the Caribbean to Europe that Northern Europe is habitable. In contrast, while corresponding parts of Eastern Canada are barely inhabited. Today we study how such a current arises.*
 2. Take the glass of warm water, cover it with the plastic card, turn it over and place it carefully on the glass of cold water (see {numref}`Figure {number} <demo28_figure1>` at the left).
@@ -111,6 +114,7 @@ In the demo, warm and cold water are 'mixed'.\
     </div>
 </div>
 
+(demo28_subsec_physics-background)=
 ## Physics background
 Water expands when heated, except between 0 and 4 degrees (anomaly of water). So, cold water has a greater density than warm water and will sink while warm water will rise. The same applies to salty versus fresh water. These mechanisms play a role in ocean currents, alongside the influence of wind and the rotation of the earth. Ponce de Leon, a successor of Columbus, had already noticed the Gulf Stream. As head of the American postal service, <a href="https://blog.scistarter.org/2022/04/ben-franklin-founding-father-citizen-scientist/" target="_blank">Benjamin Franklin became interested in the time differences between postal ships taking different routes</a>, and through interviews with captains, he mapped out the Gulf Stream ({cite:t}`winchester2010qualitative`). Because of the large specific heat capacity of water and the huge amount, the effect of the Gulf Stream on the climate in Western Europe is significant.
 
@@ -124,6 +128,7 @@ alt: aquarium with blue and green water showing the flow of heat / cold spots.
 The aquarium after cooling with blue ice and warming with red hot water.
 ```
 
+(demo28_subsec_follow-up)=
 ## Follow-up
 If you the warm water is at the top and you heat the cold water, you may see a thermal column: convection due to temperature difference. In the video below (play it twice the normal speed) you can see what happens. However, the water at the top is still warm, thus the thermal column stops there. That is also what happens when clouds reach the so-called <a href="https://en.wikipedia.org/wiki/Inversion_(meteorology)" target="_blank">inversion</a>.
 
@@ -139,7 +144,3 @@ If you the warm water is at the top and you heat the cold water, you may see a t
     </div>
 </div>
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

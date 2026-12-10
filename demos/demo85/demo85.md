@@ -12,27 +12,20 @@ jupyter:
     name: python3
 ---
 
+(demo85)=
 # Slow bulbs
 <span style="font-size: 25px; color: gray;">PTC behavior of filament made visible</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: white;"> 
-        <td style="text-align: left; padding: 3px; border: none;">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none;"> Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: white;">
-        <td style="text-align: left; padding: 3px; border: none;">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none;">10 - 20 minutes</td>
-    </tr>
-    <tr style="background-color: white;">
-        <td style="text-align: left; padding: 3px; border: none;">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none;">12 - 18</td>
-    </tr>
-    <tr style="background-color: white;">
-        <td style="text-align: left; padding: 3px; border: none;">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none;">Electricity, PTC, series circuit, IR, FLIR</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 10 - 20 minutes |
+| Age group | 12 - 18 |
+| Concepts | Electricity, PTC, series circuit, IR, FLIR |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -46,14 +39,17 @@ jupyter:
     </div>
 </div>
 
+(demo85_subsec_introduction)=
 ## Introduction
 This surprising demonstration makes the PTC (Positive Temperature Coefficient) behavior of light bulbs visible. Explaining the observations requires a lot of [thinking-back-and-forth](../../Pedagogy/BackAndForthThinking.md). The demonstration can be inspire students at various levels. It is especially suitable for checking students' understanding of resistance, current and voltage in series circuits.
 
+(demo85_subsec_equipment)=
 ## Equipment
 - Power source
 - 4 or 5 identical light bulbs including connection materials.
 - optional FLIR camera
 
+(demo85_subsec_preparation)=
 ## Preparation
 Set up and already connect the links between the light bulbs, showing clearly that the light bulbs are in series. Draw the circuit on the board. 
 
@@ -69,6 +65,7 @@ During the demonstration, you continuously move the connection of the negative t
 As in the movie, you can short circuit parts of the circuit. The short wired lamp will not light.
 ```
 
+(demo85_subsec_procedure)=
 ## Procedure
 To start, perform the demo by step-by-step connecting more light bulbs to the power source, with the voltage remaining constant. The students record their observations. Then briefly summarize the observations. Possible observations include:
 - Only bulbs between the connections light up.
@@ -91,6 +88,7 @@ Then, start a discussion about possible explanations of what was observed. The t
 For explaining the third observation is to ask about what happens to the resistance of a light bulb when the bulb lights up. If the fourth observation hasn't been made yet, it offers an opportunity for a prediction. Students can also predict what happens to the current during the slow brightening of the last connected bulb. It will decrease; visible with a current meter.
 ```
 
+(demo85_subsec_physics-background)=
 ## Physics background
 The explanation is best linked to the third and fourth observations in the situation of {numref}`Figure {number} <demo85_2>` where the third light bulb has just been connected: the temperature of bulb 1 and 2 is higher than that of bulb 3 because bulbs 1 and 2 have already been lit up and bulb 3 has not. Hence, their resistance is higher than that of bulb 3, and thus bulbs 1 and 2 receive a larger share of the voltage. 
 
@@ -109,6 +107,7 @@ The following video shows how the temperature changes. You might want to play th
     </div>
 </div>
 
+(demo85_subsec_follow-up)=
 ## Follow-up
 The demonstration is suitable for further investigations, especially when senors (or an oscilloscope) are available. In the picture below one can observe [hysteresis](https://en.wikipedia.org/wiki/Hysteresis) when applying a AC signal to a series circuit with an Ohmic resistor and a light bulb. Using the description by {cite:t}`mooldijk2005`, we made a simulation of this below. Click the {icon}`rocket` at the top right corner. 
 

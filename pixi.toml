@@ -6,6 +6,7 @@ platforms = ["win-64"]
 version = "0.1.0"
 
 [tasks]
+editor = "jupyter lab"
 
 [dependencies]
 jupyterlab = ">=4.6.7,<5"
@@ -13,3 +14,6 @@ jupyterlab-git = ">=0.55.0,<0.56"
 mystmd = ">=1.15.0,<2"
 imagemagick = ">=7.1.2_31,<8"
 jupytext = ">=1.19.7,<2"
+
+[pypi-dependencies]
+jupyterlab-myst = ">=2.7.0, <3"

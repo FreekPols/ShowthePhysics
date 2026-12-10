@@ -1,24 +1,22 @@
+---
+authors:
+  - Wouter Spaan
+title: "Does Van de Graaff not like a shower?"
+subtitle: Testing statements about electrostatics with a Van de Graaff generator and soap bubbles
+---
+(demo10)=
 # Does Van de Graaff not like a shower? 
-<span style="font-size: 25px; color: gray;">Testing statements about electrostatics with a Van de Graaff generator and soap bubbles</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Charge, electrostatic induction, Coulomb force</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 15 minutes |
+| Age group | 15 - 18 |
+| Concepts | Charge, electrostatic induction, Coulomb force |
+
+
 
 ```{figure} demo10_figure1.jpg
 ---
@@ -29,17 +27,21 @@ alt: soap bubbles above a Van de Graaff generator
 The soap bubble gun and the Van de Graaff generator. In this picture, most bubbles move away from the generator. 
 ```
 
+(demo10_subsec_introduction)=
 ## Introduction
 The demonstration of the interaction of Van de Graaff generator with soap bubbles is well-known. In the version described below, our focus is on the development of reasoning skills. 
 
+(demo10_subsec_equipment)=
 ## Equipment
 * Van de Graaff generator
 * Soap bubble gun
 * Camera
 
+(demo10_subsec_preparation)=
 ## Preparation
 For the best visibility, the bubbles should be blown from above to the Van de Graaf generator. Try this out.
 
+(demo10_subsec_procedure)=
 ## Procedure
 Blow the bubbles from above to the Van de Graaff generator (or let a student do this). Ask the students to write down their observations. You will probably get remarks such as 'the bubbles move away from the generator'. A good observer may have seen that initially the bubbles are moving towards the generator.
 
@@ -78,6 +80,7 @@ There are more ways to work on research skills using this demonstration:
 * You can discuss the difference between a hypothesis and a prediction. A hypothesis is independent of the experiment, the prediction is dependent on the set-up of the experiment. One possible hypothesis is ‘the bubbles are negatively charged from the start’, a potential corresponding prediction is 'the bubbles will move away from the negatively charged Van de Graaff generator’.
 ```
 
+(demo10_subsec_physics-background)=
 ## Physics background
 Initially, the bubbles are attracted by the Van de Graaff generator through electrostatic induction: the dipolar water molecules align with the electric field of the generator. Because the field is inhomogeneous, there is an attracting force towards the charged sphere of the generator. The bubbles have no net charge yet! 
 

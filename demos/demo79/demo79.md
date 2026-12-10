@@ -12,28 +12,22 @@ jupyter:
     name: python3
 ---
 
+(demo79)=
 # Physics of the panflute
 <span style="font-size: 25px; color: gray;">Determination of the speed of sound</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Freek Pols</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">16 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Standing waves, sound, frequency</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Freek Pols |
+| Time | 15-20 minutes |
+| Age group | 16 - 18 |
+| Concepts | Standing waves, sound, frequency |
+
+
+
+(demo79_subsec_introduction)=
 ## Introduction
 In this demonstration, we use a homemade panflute and take measurements of the lengths of the tubes and the corresponding frequency using the Phyphox app. The theory of standing waves in an open and closed tube then provides an accurate determination of the speed of sound.
 
@@ -45,13 +39,16 @@ align: center
 The demonstration requires minimal equipment: a few PVC tubes of different lengths and your phone.
 ```
 
+(demo79_subsec_equipment)=
 ## Equipment
 - 5 PVC tubes of different lengths but with the same diameter
 - Phone with Phyphox app
 
+(demo79_subsec_preparation)=
 ## Preparation
 Start the Phyphox app and load the Python in browser tool by clicking the rocket ({icon}`rocket`) at the top of this page. You can now use the [code-cell](#code-cell-79) at the bottom of this page.
 
+(demo79_subsec_procedure)=
 ## Procedure
 1. Blow over the top end of a long tube with your thumb on the bottom end of the tube.
 
@@ -78,6 +75,7 @@ align: center
 The data presented with coordinate transformation. Based on the function fit, the speed of sound in air is determined.
 ```
 
+(demo79_subsec_physics-background)=
 ## Physics background
 In the open-closed tube, the fundamental frequency is equal to:
 $f=\frac{v}{\lambda}=\frac{v}{4 l^{\prime}}$
@@ -94,10 +92,7 @@ Where $\Delta l$ is a systematic deviation. It is because of this deviation that
 * {cite:t}`kok2021acoustic` have described this experiment in <a href="https://doi.org/10.1119/10.0003659" target="_blank">The Physics Teacher</a>.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+
 
 (code-cell-79)=
 ## Code-cells

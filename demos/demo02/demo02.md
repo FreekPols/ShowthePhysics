@@ -1,27 +1,29 @@
+---
+authors:
+  - Frits Hidden
+  - Jorn Boomsma
+  - Anton Schins
+  - Ed van den Berg
+title: Making a perfect cappuccino
+subtitle: Specific heat versus heat of vaporization
+---
+(demo02)=
 # Making a perfect cappuccino
-<span style="font-size: 25px; color: gray;">Specific heat versus heat of vaporization</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Frits Hidden, Jorn Boomsma, Anton Schins, Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 - 15 minutes, more if student computation work is integrated in the demo</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Heat of vaporization and condensation, specific heat</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Frits Hidden, Jorn Boomsma, Anton Schins, Ed van den Berg |
+| Time | 10 - 15 minutes, more if student computation work is integrated in the demo |
+| Age group | 14 - 18 |
+| Concepts | Heat of vaporization and condensation, specific heat |
+
+
 
 This demonstration has been published by the authors in {cite:t}`hidden2012`.
 
+(demo02_subsec_introduction)=
 ## Introduction
 A cup of cappuccino is prepared by adding about 50 mL frothing, foaming milk to a cup of espresso. Whole milk is best for foaming and the ideal milk temperature when adding it to the espresso is 65°C. The espresso itself may be warmer than that. Moreover, during the heating, the milk should not burn as that would spoil the taste. The best way is to heat the milk slowly while stirring the milk to froth and create foam. However, in restaurants they do not have time for slow heating. Could we heat the milk by just adding hot water?
 
@@ -58,6 +60,7 @@ With the assumption the specific heat is the same, $m_w$ can be calculated:
 $$ m_w = \frac{m_m \Delta T_m}{\Delta T_W} = \frac{50·61}{25} = 122 \mathrm{g}$$
 ```
 
+(demo02_subsec_equipment)=
 ## Equipment
 * A large erlenmeyer flask
 * Measurement cylinder of van 100 mL
@@ -82,9 +85,11 @@ alt: a bunsenburner heating the water in a flask, a connected tube to heat the m
 The experimental setup
 ```
 
+(demo02_subsec_preparation)=
 ## Preparation
 Fill the Erlenmeyer with water, preferably boiling water to prevent waiting by students. Connect the rubber tube with the stopper. Fill the measuring cylinder with about 50 ml water from the refrigerator (5 ml). This water functions as “milk”. Using real milk is fine too. 
 
+(demo02_subsec_procedure)=
 ## Procedure
 The first part of the execution consists of calculations. 
 
@@ -107,6 +112,7 @@ Start the experiment. Light the burner. First get the pre-heated water in the Er
 
 > *The milk is now 65°C and we only needed about 7 g of steam! Not 86 g!  And we did not heat up to 665°C either. How is that possible, where did the energy come from?*
 
+(demo02_subsec_physics-background)=
 ## Physics background
 The experiment clearly shows that much less steam of 100°C is needed than water of 100°C. When steam condenses to water an enormous amount of energy is released: 2256 Joules per gram steam. This energy is used to heat up the milk.  This is comparable to the heat released bij cooling 665°C water to 65°C if the water would still be liquid rather than steam. A cappuccino machine uses this heat of vaporization to heat up the milk, a clever trick. That lots of energy is released is also clear from the noise. Furthermore, the machine simultaneously froths the milk. Have a nice cappuccino!
 
@@ -153,7 +159,4 @@ Calculate how much gram steam with a temperature of 100°C we need to add to 50 
 Answer: ...
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

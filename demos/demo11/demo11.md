@@ -1,24 +1,22 @@
+---
+authors:
+  - Ed van den Berg
+title: Falling faster than g
+subtitle: Free fall with rotation
+---
+(demo11)=
 # Falling faster than g
-<span style="font-size: 25px; color: gray;">Free fall with rotation</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 and up</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Acceleration of gravity <i>g</i> (=9.81 m/s²), free fall, rotation</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ed van den Berg |
+| Time | 5 minutes |
+| Age group | 15 and up |
+| Concepts | Acceleration of gravity g (=9.81 m/s²), free fall, rotation |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -32,14 +30,17 @@
     </div>
 </div>
 
+(demo11_subsec_introduction)=
 ## Introduction
 Everything that falls freely should experience an acceleration $g$? Or not? Are there exceptions? This demonstration was inspired by {cite:t}`ehrlich1990`.
 
+(demo11_subsec_equipment)=
 ## Equipment
 * Meter stick or equivalent
 * About 30 coins, dices or hex nuts 
 * If possible a high-speed camera. Most phones can do 120 or 240 frames per second. Cheap action cameras can do 120 frames/second as well.
 
+(demo11_subsec_preparation)=
 ## Preparation
 Think how the visibility of observations can be maximized. For example, put a chair on top of a table and use that as one of the endpoints of the meter stick. Distribute the coins more or less equally across the length of the stick. 
 
@@ -53,6 +54,7 @@ alt: a turning rod with dices on it at the right but at the left dices are above
 Are some of the dices falling faster than $g$?
 ```
 
+(demo11_subsec_procedure)=
 ## Procedure
 You can start this demo with some simple illustrations:
 * *Can I accelerate my hand faster than $g$? How can we investigate that?*  (Coin or stone on the hand, then pull down the hand as quick as you can). 
@@ -72,11 +74,8 @@ You then turn to the actual demo.
 Using the coins as indicator one can investigate shorter and longer sticks. You can move the center of mass of the stick by taping on pieces of wood in different positions. You can also conduct video measurement using your mobile phone or a high-speed camera. Students could do projects and could then study rotational physics first, for example from well known physics texts such as {cite:t}`young2014`.
 ```
 
+(demo11_subsec_physics-background)=
 ## Physics background
 The moment of force (torque) on a meter stick with length $L$ is $\tau = \frac{mgL}{2}$. Dividing this by the rotational inertia $(1/3)mL^2$ we obtain $\alpha = \frac{\tau}{I} = \frac{3g}{2L}$ for the angular acceleration ($\alpha$) (analog to $\frac{ma}{m}$ for linear movement). 
 The linear acceleration at a point on the stick is the product of distance from point to the rotation * angular acceleration ($a=r\alpha$). This will be greater than $g$ for points farther than $\frac{2L}{3}$.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

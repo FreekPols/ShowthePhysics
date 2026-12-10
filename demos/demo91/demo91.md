@@ -1,23 +1,20 @@
+---
+authors:
+  - Peter Dekkers
+---
+(demo91)=
 # Mysterious fountain
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12+</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Siphon, gravitational energy, conservation of energy</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 10-15 minutes |
+| Age group | 12+ |
+| Concepts | Siphon, gravitational energy, conservation of energy |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,9 +28,11 @@
     </div>
 </div>
 
+(demo91_subsec_introduction)=
 ## Introduction
 In this 'black box' demonstration, the 'tap' starts to flow once you pour some liquid into the funnel. It then continues to flow unassisted for a long time. What is going on? The challenge is: use your imagination and together think of a description of what might be hidden inside. Students practice developing, comparing, and testing explanations for phenomena and reflect on the role of creativity and personal input in scientific research.
 
+(demo91_subsec_equipment)=
 ## Equipment
 * Two bottles or Erlenmeyer flasks, one filled with water
 * (Optional) food coloring, two colors
@@ -54,6 +53,7 @@ alt: A laboratory setup featuring two large cylindrical containers wrapped in co
 The mysterious fountain.
 ```
 
+(demo91_subsec_preparation)=
 ## Preparation
 Construct the setup according to {numref}`Figure {number}<demo91_fig2>`. Place the bottles in the large paper tubes, which cover the bottles up to the stoppers, so that the contents of the bottles remain invisible. Note: both bottles and all tubes must be sealed airtight by the stoppers, the connection between the bottles as well. The connecting tube should protrude into these bottles as little as possible. The end of the tube below the funnel as well as that of the tube on the right in {numref}`Figure {number}<demo91_fig2>` should be placed as deep as possible, close to the bottom of each bottle. The 'tap' should extend as little as possible above the bottle on the right, the funnel should extend as much as possible above the one on the left.
 
@@ -68,6 +68,7 @@ Sketch of the setup
 ```
 
 
+(demo91_subsec_procedure)=
 ## Procedure
 Pour the liquid from the cup into the funnel. Then, liquid will rise in the tap tube on the right: as soon as it 'rounds the corner,' the tap starts to run and keeps running (as long as the liquid flows into the funnel and the liquid level in the container on the left is high enough). Yet, 'nothing' (visible) goes through the connecting hose between the bottles.
 
@@ -79,13 +80,17 @@ The discussion during the experiment is more interesting than the execution and 
 If food coloring is used the experiment becomes more visible and more interesting. *Could the explanation involve chemical processes?*
 
 
+(demo91_subsec_physics-background)=
 ## Physics background
+(demo91_subsec_lower-grades)=
 ### Lower grades
 Use {numref}`Figure {number}<demo91_fig2>`, when you pour a little water into the funnel, the level in the bottle on the left rises. Air is pushed through the hose into the bottle on the right. The water level there is pushed down so that water comes up inside the 'tap' tube on the right. The tube of the 'tap' is narrow, and soon the water rounds the bend and falls into the funnel. After that, the water flowing from the tap ensures that the process continues. The water stops running when the difference in water level (from the top of the water column in a tube to the liquid level in its bottle) is the same in both bottles, or when the bottle on the right is empty.
 
+(demo91_subsec_more-precisely)=
 ### More precisely
 Once the column of liquid below the funnel is built up, and the flow is stable, the gas pressure above the liquids inside both bottles is the same. The gas pressure above the liquid in the funnel is also always equal to the atmospheric pressure prevailing at the end of the tap. Thus, the water continues to flow from the tap as long as the liquid column on the left is taller than the one on the right. According to Bernoulli, the potential energy of the excess water in the column on the left is then converted into the kinetic energy of the water flowing from the tap. It is a siphon effect: the water keeps flowing until there is no more excess potential energy available, either when the bottle on the right is empty or the liquid columns are of equal height.
 
+(demo91_subsec_follow-up)=
 ## Follow-up
 {cite:t}`lederman1998avoiding` describe how various characteristics of scientific research can be clarified to students based on their own experiences.
 
@@ -93,10 +98,7 @@ Once the column of liquid below the funnel is built up, and the flow is stable, 
 If it does not 'work,' check if the stoppers are securely fastened and the long tubes reach the liquid level in both bottles. Afterward, you can pull out the stoppers from the bottles, refill one, and start over. Be careful of overflow as some liquid has been added.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+
 
 ```{admonition} Worksheet
 :name: worksheet

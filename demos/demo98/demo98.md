@@ -1,23 +1,20 @@
+---
+authors:
+  - Ineke Frederik
+---
+(demo98)=
 # Implosion
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ineke Frederik</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">From grade 8 onwards</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Pressure, vapour pressure, forces</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ineke Frederik |
+| Time | 15 minutes |
+| Age group | From grade 8 onwards |
+| Concepts | Pressure, vapour pressure, forces |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,6 +28,7 @@
     </div>
 </div>
 
+(demo98_subsec_introduction)=
 ## Introduction
 Here you demonstrate the force that can be exerted by the outside air. As a bit of water just is evaporated in a vessel and is then cooled down, an enormous force acts on the outside resulting in a spectacular implosion. A classic and spectacular demonstration! 
 
@@ -43,6 +41,7 @@ alt: a soda can is heated using a bunzenburner
 Heating a can with a layer of water.
 ```
 
+(demo98_subsec_equipment)=
 ## Equipment
 * Sealable metal container (slightly cleaned oil drum, a large paint can, an empty soft drink can)
 * Gas burner or electric stove 
@@ -60,9 +59,11 @@ alt: a sodacan heated with an electric stove
 Heating a can with a layer of water, without the need for gas.
 ```
 
+(demo98_subsec_preparation)=
 ## Preparation
 Test the demonstration so that you know approximately how long it takes for the can to implode. 
 
+(demo98_subsec_procedure)=
 ## Procedure
 Put a bit of water in the can and heat it. *What happens to the air in the can?* Let the water boil for some time, so that the water vapour can displace the air present. Close the - now hot - container with the cap tightly. Don't burn your hands! Turn off the gas. *What is now in the sealed vessel? What happens when the contents cool down?* Now bring a wet cloth over the vessel. Wet the cloth liberally with cold (ice) water. 
 
@@ -80,6 +81,7 @@ The living room version of this experiment uses a soda can. Now you need a conta
 The teacher can give a bonus to students who can show a video of their own imploding soda can.
 ```
 
+(demo98_subsec_physics-background)=
 ## Physics background
 The vessel is filled with air and a bit of liquid water. Heating the water creates water vapour. If the stopper is open, the vessel is filled with water vapour and the air is 'pushed' out. You close the vessel and cool it down. Now the water vapour condenses. Now, at lower temperatures, air can contain much less water vapour per litre of air - the water vapour thus condensates with the result that the pressure in the sealed vessel drops. The pressure is much lower than the pressure of the outside air and the vessel will be compressed from the outside. With a robust vessel like an oil drum, it can take several minutes for something to happen!
 

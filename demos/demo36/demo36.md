@@ -1,23 +1,20 @@
+---
+authors:
+  - Ron Vonk
+---
+(demo36)=
 # Rich boiling phenomena
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ron Vonk</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Heating, expansion, boiling, condensation, pressure</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ron Vonk |
+| Time | 15 minutes |
+| Age group | 14 - 18 |
+| Concepts | Heating, expansion, boiling, condensation, pressure |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,11 +28,13 @@
     </div>
 </div>
 
+(demo36_subsec_introduction)=
 ## Introduction
 Boiling might seem ordinary at first glance, but there's a lot to observe and explain physically in this seemingly mundane situation.
 
 This demonstration is earlier described in {cite:t}`Vonk2015`.
 
+(demo36_subsec_equipment)=
 ## Equipment
 - Thick-walled Erlenmeyer flask
 - 500 mL beaker or water basin
@@ -58,6 +57,7 @@ alt: the setup consisting of a heater with a flask on it, an aquarium filled wit
 The setup of the experiment.
 ```
 
+(demo36_subsec_preparation)=
 ## Preparation
 Prepare the setup:
 1. Fill the 500 mL beaker with water and color it slightly.
@@ -68,6 +68,7 @@ Prepare the setup:
 There is a risk that the Erlenmeyer flask will burst due to contact with the cold water. That is why we recommend safety glasses.
 ```
 
+(demo36_subsec_procedure)=
 ## Procedure
 1. Teacher: *We are going to heat the water in the Erlenmeyer flask until it boils. What will you see in the beaker or water container while the water is heated and not yet boiling and why?* Students write their individual predictions in the table (see below).
 2. Teacher: *What will you see in the beaker when the water in the Erlenmeyer flask boils and why?*
@@ -87,6 +88,7 @@ Phase| Predict                                | Explain                         
 | 2. What is to be seen in the beaker or the water bath when the water in the Erlenmeyer flask boils? |                 |                        |                                        |                                        |
 | 3. What will be seen in the Erlenmeyer flask after the burner is turned off? |                  |                       |                                        |                                        |
 
+(demo36_subsec_physics-background)=
 ## Physics background
 When the Erlenmeyer flask is heated, the air inside it expands. This means you see large bubbles in the beaker. As the water becomes hot, proportionately more water vapor enters the air at the top of the Erlenmeyer flask. The air bubbles in the beaker become smaller because the water vapor part condenses as soon as it arrives in the beaker. When the water in the Erlenmeyer flask boils, the last air is pushed  through the tube (small bubbles) and replaced by water vapor. This condenses along the way through the tube. There are now much smaller bubbles or no bubbles anymore.
 
@@ -105,7 +107,3 @@ After the burner is turned off, the boiling stops; the water vapor in the Erlenm
 A complete description (Dutch) can be found <a href="https://www.natuurkunde.nl/artikelen/3007/water-koken-bij-30-c" target="_blank">here</a>.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

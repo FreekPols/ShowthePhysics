@@ -1,24 +1,22 @@
+---
+authors:
+  - Rutger Ockhorst
+---
+(demo87)=
 # Fluorescent olive oil
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Rutger Ockhorst</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Quantum, lumoniscence, fluoresces</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Rutger Ockhorst |
+| Time | 15 minutes |
+| Age group | 12 - 18 |
+| Concepts | Quantum, lumoniscence, fluoresces |
+
+
+
+(demo87_subsec_introduction)=
 ## Introduction
 
 Extra virgin olive oil comes from the first pressing of olives and is more expensive than later pressings. This oil contains chlorophyll that fluoresces, aiding in determining whether olive oil is truly extra virgin. You can describe this phenomenon with a simple energy level diagram and explain the surprising observations.
@@ -33,6 +31,7 @@ alt: three jars, straight laser beam going from green to red to green again.
 The green laser beam appears to turn orange in olive oil. 
 ```
 
+(demo87_subsec_equipment)=
 ## Equipment
 
 - Bottle of extra virgin olive oil
@@ -56,10 +55,12 @@ alt: the setup with lights on.
 The materials used in this demonstration.
 ```
 
+(demo87_subsec_preparation)=
 ## Preparation
 
 A darkened room is not required but works better, and a digital camera is also helpful.
 
+(demo87_subsec_procedure)=
 ## Procedure
 
 Related to the demonstration [Light in darkness](../demo03/demo03.md), you start the demonstration whether you can see light when not directly looking at its source. After an inventory of students' thoughts, you shine the red laser pointer on the wall. You'll only see a spot until you spray water mist into the light beam. What you actually see is the scattering of light on the water droplets. 
@@ -99,6 +100,7 @@ Looking up in a reference manual, students can then determine that the red photo
 
 Help students describe and draw the process themselves as much as possible, where a green beam of light was seen before and after the bottle and a green spot on the wall, but an orange beam of light inside.
 
+(demo87_subsec_physics-background)=
 ## Physics background
 
 The energy of photons follows from $E_f = hf$. For the frequencies, it holds true: $f_{red} < f_{orange} < f_{green}$. During fluorescence, a (here green) photon is absorbed by the system, and part of the energy is released (how is unimportant) as the system returns to the ground state, see {numref}`Figure {number}<demo87_fig2>`. The emitted photon, in the case of chlorophyll, orange, has at most the energy of the original photon. An orange photon cannot be replaced by a green photon later on, as the additional energy required is lacking. The red beam of light remained red for another reason. Apparently, a red photon has too little energy to be absorbed; it can at most be scattered without a change in energy.
@@ -107,6 +109,7 @@ A question to assess students' understanding: *Some photons were created by scat
 
 Find out what the term 'fluorescence' has to do with the element fluor.
 
+(demo87_subsec_follow-up)=
 ## Follow-up
 
 Additionally, you can measure the fluorescence spectrum.

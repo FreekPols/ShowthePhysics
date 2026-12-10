@@ -13,28 +13,21 @@ jupyter:
 ---
 
 <!-- #region -->
+(demo73)=
 # Determination of g
 <span style="font-size: 25px; color: gray;">But with precision!</span>
 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: white;"> 
-        <td style="text-align: left; padding: 3px; border: none;">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none;">Freek Pols</td>
-    </tr>
-    <tr style="background-color: white;">
-        <td style="text-align: left; padding: 3px; border: none;">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none;">20 minutes</td>
-    </tr>
-    <tr style="background-color: white;">
-        <td style="text-align: left; padding: 3px; border: none;">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none;">14 - 18</td>
-    </tr>
-    <tr style="background-color: white;">
-        <td style="text-align: left; padding: 3px; border: none;">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none;">Measurement, accuracy, gravitational acceleration, uncertainty</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Freek Pols |
+| Time | 20 minutes |
+| Age group | 14 - 18 |
+| Concepts | Measurement, accuracy, gravitational acceleration, uncertainty |
+
+
 
 ```{figure} demo73_figure1.jpg
 ---
@@ -45,10 +38,12 @@ figclass: margin
 The hammer is suspended at a great height with a string attached to a balloon.
 ```
 
+(demo73_subsec_introduction)=
 ## Introduction
 In many ways you can experimentally determine the acceleration due to gravity. But how good is the result? What should you pay attention to if you want to make a very accurate determination? How do you quantify the accuracy with which you have determined the gravitational acceleration? This demonstration evolves around the question how we can setup an accurate experiment. The most important learning goal here is that it usually takes more time to set up the experiment than it takes to acquire the data.
 
 
+(demo73_subsec_equipment)=
 ## Equipment
 * Fully inflated balloon
 * Hammer
@@ -59,6 +54,7 @@ In many ways you can experimentally determine the acceleration due to gravity. B
 * Needle
 * Measuring tape
 
+(demo73_subsec_preparation)=
 ## Preparation
 Inflate the balloon and hang the hammer with a string from the balloon. Hang the whole setup on the framework and ensure the wooden plank is directly beneath the hammer. Use the acoustic chronometer in the Phyphox app with a threshold value of 0.35 and a delay of ~0.3 s.
 
@@ -70,6 +66,7 @@ align: center
 The experimental setup.
 ```
 
+(demo73_subsec_procedure)=
 ## Procedure
 Start the demonstration by discussing what an accurate measurement entails and why an accurate value of $g$ can be <a href="https://science.howstuffworks.com/environmental/energy/oil-drilling2.htm" target="_blank">important</a>. Explain the experiment: With a single measurement and using the equation $H= \frac{1}{2}gt^2$ , we will determine $g$ as accurately as possible. Popping the balloon starts the acoustic chronometer, and the hammer's BANG on the ground stops the timer.
 * *Is it necessary for a good measurement to have the largest or smallest possible falling height? Are there any conditions on the extreme values you choose?*
@@ -84,6 +81,7 @@ Normally, you determine the uncertainty in time by repeating the experiment, but
 
 By using the code provided below, you can calculate the final value of *g* with its associated uncertainty. Click the rocket at the top of the page to make the Python code cell active.
 
+(demo73_subsec_physics-background)=
 ## Physics background
 Every measurement can only be done with a certain precision. Sometimes the precision is determined by the equipment, and sometimes by the property you are measuring. In science, the answer is always given with the associated uncertainty, where the chance that a repeated measurement falls within the value with its associated uncertainty is equal to 68% ($P(\bar{x}-\mu_x<x<\bar{x}+\mu_x)=0.68$). When multiple quantities play a role, as in the determination of the acceleration due to gravity, each measurement contributes. The final value of the uncertainty in this equation is given by:
 
@@ -93,6 +91,7 @@ $$
 
 The uncertainty is always given with only one significant figure. The final answer is given with the same decimal digit (e.g., 9.8 ± 0.3 m/s²).
 
+(demo73_subsec_follow-up)=
 ## Follow-up
 A nice follow-up is to have students work with one of the various methods to determine g (e.g. with a pendulum, ball with magnetic switch, Ehrlig's drop method, acceleration along a slope with an air-cushioned track) and present the method (with its pros and cons). The University of Aachen has a video demonstrating this experiment: <a href="https://youtu.be/zRGh9_a1J7s" target="_blank">https://youtu.be/zRGh9_a1J7s</a>.
 

@@ -1,23 +1,20 @@
+---
+authors:
+  - Norbert van Veen
+---
+(demo88)=
 # Cloud formation
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Clouds, evaporation, condensation</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 10 minutes |
+| Age group | 12 - 18 |
+| Concepts | Clouds, evaporation, condensation |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,15 +28,18 @@
     </div>
 </div>
 
+(demo88_subsec_introduction)=
 ## Introduction
 Clouds captivate children's imagination. On a beautiful day, or when looking down from an airplane they resemble cushions. Often, students do not know how they form. This demonstration quickly and clearly illustrates aspects of cloud formation. The demonstration is well-linked to the topic meteorology.
 
+(demo88_subsec_equipment)=
 ## Equipment
 - Vacuum pump connected to bell jar
 - Beaker with hot water
 - Box of matches
 - Towel (to remove condensation from the bell jar after the demonstration)
 
+(demo88_subsec_preparation)=
 ## Preparation
 Set the bell jar and vacuum pump on a table clearly visible to all students. Heat some water in a beaker or use hot tap water, ensuring it's not too hot (between 50°C and 70°C).
 
@@ -51,6 +51,7 @@ align: center
 Vacuum bell jar, pump, match, and beaker with hot water
 ```
 
+(demo88_subsec_procedure)=
 ## Procedure
 1. Place a beaker of hot water under the bell jar. Strike a match and when it goes out, ensure that the smoke ends up under the bell jar by placing the jar over the match.
 2. Start the vacuum pump. The water will start to evaporate. Optionally, you can place a thermometer or temperature sensor under the jar to demonstrate that evaporation extracts energy from the liquid, thus lowering the water temperature.
@@ -62,6 +63,7 @@ Vacuum bell jar, pump, match, and beaker with hot water
    - It makes no difference
 5. A question to assess students' understanding: *In what practical situations does this type of cloud formation occur?*
 
+(demo88_subsec_physics-background)=
 ## Physics background
 Due to the low pressure, the water in the beaker evaporates faster, causing the temperature in the beaker to drop. A lot of water vapor enters the bell jar. At a certain air pressure, water vapor condenses on the present smoke particles.
 

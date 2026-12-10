@@ -1,26 +1,25 @@
+---
+authors:
+  - Jelmer van Diepen
+title: Colliding balls
+subtitle: Conversion of kinetic energy to heat
+---
+(demo67)=
 # Colliding balls
-<span style="font-size: 25px; color: gray;">Conversion of kinetic energy to heat</span>
 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Jelmer van Diepen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12-14</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Heat, kinetic energy, energy conversion, shockwave</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Jelmer van Diepen |
+| Time | 5 minutes |
+| Age group | 12-14 |
+| Concepts | Heat, kinetic energy, energy conversion, shockwave |
+
+
+
+(demo67_subsec_introduction)=
 ## Introduction
 The conversion of kinetic energy to heat is common. In this demonstration, you will see that the heat released when two metal balls strike each other leads to a sufficiently high temperature that can burn paper and deform aluminum foil.
 
@@ -33,14 +32,17 @@ name: fig:preimpact
 Situation just before impact.
 ```
 
+(demo67_subsec_materials-needed)=
 ## Materials Needed
 - Two 500g steel balls with a diameter of 5 cm
 - A4 paper
 - Aluminum foil
 
+(demo67_subsec_preparation)=
 ## Preparation
 None
 
+(demo67_subsec_procedure)=
 ## Procedure
 1. As an introduction, strike the balls against each other without anything in between, at a speed similar to clapping. *Where does the energy go that I constantly put in by moving back and forth?* Students will likely mention sound; some may say that the energy disappears. Some students might also suggest that heat is generated. *How could you prove that?* There may be suggestions to measure the temperature of the steel balls, but that is very difficult. There is another way to plausibly demonstrate that heat is generated.
 2. Ask someone to assist and hold the A4 paper vertically between the balls and strike the balls against each other (see {numref}`Figure {number}<fig:preimpact>`). You can choose to do this once or repeatedly in different spots on the paper. You will see small holes in the paper (see {numref}`Figure {number}<fig:deformation>` top). Ask the assistant to smell the paper. They will clearly perceive a burnt smell.
@@ -55,6 +57,7 @@ name: fig:deformation
 Top: the resulting hole in the paper with a singed edge. Bottom: the wave pattern in aluminum foil.
 ```
 
+(demo67_subsec_physics-background)=
 ## Physics background
 Kinetic energy is converted into heat. This often occurs in inelastic collisions, e.g. when a meteorite crashes onto the Earth's surface. In the demonstration with paper, the heat is sufficient to reach the ignition temperature of paper and thus burn it. This combustion is only brief because the heat transfer to the surroundings is too small, due to the short duration of the collision.
 
@@ -66,5 +69,6 @@ The mass of the balls and the contact surface are of great importance here. If t
 To show that the small contact surface is essential, you can strike a hammer on a steel surface. This will not cause burning or a shockwave.
 ```
 
+(demo67_subsec_follow-up)=
 ## Follow-up
 It would be interesting to investigate whether the explanation for the observed wave pattern in the aluminum is indeed correct. Who can come up with an experiment and carry it out?

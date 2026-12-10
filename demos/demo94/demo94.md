@@ -1,23 +1,20 @@
+---
+authors:
+  - Leo te Brinke
+---
+(demo94)=
 # High voltage
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Leo te Brinke</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">30-50 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 10 and up</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Transformer, electrical power, voltage division, replacement resistance</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Leo te Brinke |
+| Time | 30-50 minutes |
+| Age group | Grade 10 and up |
+| Concepts | Transformer, electrical power, voltage division, replacement resistance |
+
+
 
 ```{figure} demo94_figure1.jpg
 ---
@@ -28,6 +25,7 @@ alt: the setup with a voltage source. Light bulb is off.
 No light without transformer
 ```
 
+(demo94_subsec_introduction)=
 ## Introduction
 A complicated but thorough demonstration showing that electrical energy transport is more efficient at high voltage. Besides the transformer, almost all basic concepts of electricity are discussed.
 
@@ -37,6 +35,7 @@ In simple form, this experiment can also be used in junior school, without too m
 Know that this demonstration is carried out in the Netherlands (230V, DC)!
 ```
 
+(demo94_subsec_equipment)=
 ## Equipment
 * Two demonstration transformers with, if possible, the same transformation ratio (e.g. 50 : 600), or two (preferably equal) mains adapters or bell transformers
 * AC power supply (0-30 V)
@@ -47,6 +46,7 @@ Know that this demonstration is carried out in the Netherlands (230V, DC)!
 * Plug pins and switching or tripod material to build the 'high-voltage line'
 * Various cords, including some very long ones
 
+(demo94_subsec_preparation)=
 ## Preparation
 1.	Build a 'high voltage line' from the two thin wires, 1.5-2 m long (if the demonstration table allows).
 2.	Connect the power supply at one end (AC voltage!) and the light bulb at the other.
@@ -74,6 +74,7 @@ alt: the same setup but with power lines
 Possible in this way as well
 ```
 
+(demo94_subsec_procedure)=
 ## Procedure
 Turn this demonstration into a story (a detailed example below); .
 
@@ -132,6 +133,7 @@ alt: powerlines and transformer house as seen near cities.
 In the Netherlands you often can see the power lines and the transformers near a city (left). There are smaller transformers in each district (right).
 ```
 
+(demo94_subsec_physics-background)=
 ## Physics background
 Obviously, the operation of the transformer must be known here, but almost all the basic concepts of electricity automatically come into play. These of course need to be known; the 'new' thing about this experiment is mainly the application. As such, the experiment can be a good repetition and integration exercise, especially if it is also calculated through, or if a good calculation example follows. 
 
@@ -142,6 +144,7 @@ Obviously, the operation of the transformer must be known here, but almost all t
 Then you don't have to measure anything at all to still show the principle.
 
 ```
+(demo94_subsec_follow-up)=
 ## Follow-up
 There can be plenty of further experimentation, e.g. with different loads, different transformation ratios, different lines. Test this prior to the demonstration.
 

@@ -1,4 +1,7 @@
 ---
+authors:
+  - Freek Pols
+
 jupyter:
   jupytext:
     text_representation:
@@ -12,30 +15,25 @@ jupyter:
     name: python3
 ---
 
+(demo13)=
 # Tug-of-War
 <span style="font-size: 25px; color: gray;">Can one girl be stronger than four boys?</span>
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Freek Pols</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Forces, components of forces, analyzing forces</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Freek Pols |
+| Time | 5 minutes |
+| Age group | 15 - 18 |
+| Concepts | Forces, components of forces, analyzing forces |
+
+
+
+(demo13_subsec_introduction)=
 ## Introduction
 Can one girl be stronger than four boys? Sure! if she is clever…
 
+(demo13_subsec_equipment)=
 ## Equipment
 * 4 boys 
 * 1 girl
@@ -51,9 +49,11 @@ alt: two person pulling a string horizontal, one girl in middle using one finger
 The young lady will always be stronger
 ```
 
+(demo13_subsec_preparation)=
 ## Preparation
 Ask four strong boys and one girl as volunteers.
 
+(demo13_subsec_procedure)=
 ## Procedure
 Ask the four boys whether they are, together, stronger than the girl. Let the four boys take up the rope, two on each end and encourage them to pull hard and keep the rope stretched horizontal. Then ask the young lady to use her finger to push the rope downward in the middle (see {numref}`Figure {number}<demo13_fig1>`). The boys will not succeed in keeping the rope tight and horizontal. 
 
@@ -89,6 +89,7 @@ from matplotlib.transforms import Affine2D
 from ipywidgets import interact
 import ipywidgets as widgets
 
+(demo13_subsec_constants)=
 # Constants
 def update(theta,F_girl):
     # Compute arrow end coordinates
@@ -125,6 +126,7 @@ def update(theta,F_girl):
     
     plt.show()
 
+(demo13_subsec_use-floatslider-for-smooth-interaction)=
 # Use FloatSlider for smooth interaction
 interact(update, theta=widgets.FloatSlider(min=0.1, max=np.pi/2, step=np.pi/16, value=np.pi/4),
          F_girl=widgets.FloatSlider(min=3, max=10, step=1, value=3))

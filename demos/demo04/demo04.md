@@ -1,23 +1,20 @@
+---
+authors:
+  - Maarten van Woerkom
+---
+(demo04)=
 # Making a slanting tower stacking blocks
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Maarten van Woerkom</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12 and up</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Center of mass, stable equilibrium</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Maarten van Woerkom |
+| Time | 20 minutes |
+| Age group | 12 and up |
+| Concepts | Center of mass, stable equilibrium |
+
+
 
 ```{figure} demo04_figure6.jpg
 ---
@@ -28,11 +25,13 @@ alt: stacked blocks
 A challenge: Building a slanting tower where the top block is not above the bottom block.
 ```
 
+(demo04_subsec_introduction)=
 ## Introduction
 If you put two blocks on top of each other, then the upper one remains stable if the center of mass is above the lower block. So the upper block cannot stick out more than ½ x the length of the block.
 
 *Would it be possible to pile up blocks such that the upper one sticks out farther?*
 
+(demo04_subsec_equipment)=
 ## Equipment
 * A number of equal blocks.
 ```{figure} demo04_figure1.jpg
@@ -45,6 +44,7 @@ alt: stacked blocks, evenly spaced.
 The demo requires only some blocks.
 ```
 
+(demo04_subsec_procedure)=
 ## Procedure
 Pile some blocks on top of each other with the instruction: *how can you make the end of the top block stick out as much as possible?* In other words, *how can you achieve the maximum distance between the front of the top block and the front of the bottom block?* You can use as many blocks as you want.
 Is it possible that the back of the top block passes the front of the bottom block?
@@ -75,6 +75,7 @@ alt: finger used to balance two block
 Building the pile in reversed order requires to find the center of mass each time.
 ```
 
+(demo04_subsec_physics-background)=
 ## Physics background
 When you use the reverse piling method, starting from the top, then very quickly you reach a point where the overhang is greater than the block length. 
 * Center of mass of block 1 is above the front of block 2;

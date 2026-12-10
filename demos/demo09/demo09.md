@@ -1,25 +1,24 @@
+---
+authors:
+  - Peter Dekkers
+title: "Can it be air?"
+subtitle: Reasoning about flames and vapor
+---
+(demo09)=
 # Can it be air?
-<span style="font-size: 25px; color: gray;">Reasoning about flames and vapor</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5-10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12 - 14</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Phases of water, evaporation, condensation, combustion, air, oxygen</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 5-10 minutes |
+| Age group | 12 - 14 |
+| Concepts | Phases of water, evaporation, condensation, combustion, air, oxygen |
+
+
+
+(demo09_subsec_introduction)=
 ## Introduction
 Just above the bubbling surface of boiling water, nothing unusual seems to be happening. Slightly higher, however, a kind of fog is visible, and rising. An object placed in that fog gets wet: the fog consists of water droplets. But then, what fills the space between the bubbling water and the fog? Is that hot air, or not? How could we find out?
 
@@ -32,6 +31,7 @@ alt: boiling water and a small tealight which is lit
 The required materials
 ```
 
+(demo09_subsec_equipment)=
 ## Equipment
 * Electric boiler
 * Water
@@ -40,6 +40,7 @@ The required materials
 * Matches 
 * Webcam and screen to make the candle in the spoon visible to the whole class
 
+(demo09_subsec_preparation)=
 ## Preparation
 * Pour some water in the kettle and let it come to a boil.
 * Leave the lid open so that the kettle does not automatically switch off.
@@ -49,6 +50,7 @@ The required materials
 Working with boiling water has risks. Do not let students come too close; if possible, use a camera and projector to give everyone a good view.
 ```
 
+(demo09_subsec_procedure)=
 ## Procedure
 Discuss the questions in the introduction with the students. Between the bubbling liquid in the kettle and the rising fog above it, you see 'nothing'. What is actually there? Most students will probably say '(hot) air'. That idea can be tested, because if it is 'just' air, like the air we breathe, there must be oxygen in it. So if we hold a burning candle in the kettle, it would then just keep on burning.
  
@@ -75,5 +77,6 @@ Draw a conclusion together. It may well be that the conclusion is not: *there is
  
 The substance concerned has a name: <a href="https://en.wikipedia.org/wiki/Steam" target="_blank">steam</a>. Often the fog is said to be made of steam, but that is not scientifically correct. You could conclude the demonstration together through establishing a proper name for the droplets hanging above the kettle. ‘Cloud’, ‘mist’ and ‘fog’ are acceptable names, but your students may think of more imaginative ones. 
 
+(demo09_subsec_physics-background)=
 ## Physics background
 The air that is above the liquid before the water boils is quickly pushed away when the liquid starts to boil. The temperature inside the kettle remains at 100°C. Water vapor or steam fills the space immediately above the boiling surface, it condenses only a bit higher up above the kettle, where the temperature is lower. Due to lack of oxygen, the flame dies in the steam (some prior knowledge about burning is prerequisite).

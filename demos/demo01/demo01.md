@@ -1,27 +1,28 @@
+---
+authors:
+  - Peter Dekkers
+---
+
+
+(demo01)=
 # Introducing a particle model to explain the coloring of eggs 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">30 + 30 + 30 min</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12-14</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Particle model, membranes</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 30 + 30 + 30 min |
+| Age group | 12-14 |
+| Concepts | Particle model, membranes |
+
+
+
+(demo01_subsec_introduction)=
 ## Introduction
 In this activity the shell of a raw egg is removed without boiling it. Next, students observe that some substances do penetrate the remaining membrane (without damaging it) while others do not. Students are challenged to explain these observations giving rise to the introduction of a simple particle model as a potentially viable explanation. The demonstration presents an example of how models in science arise, and of their function, value and status. One difficulty with particle models is: the particles explain the properties of materials (such as temperature, shape, pressure, color), while these are properties that the particles themselves do not possess. The particles themselves (are imagined to) consist of, for example, bouncing pointlike objects that have mass and velocity, whose average kinetic energy ‘explains’ the temperature of the gas. The demonstration attempts to show that the power of a model is that it helps us to describe, explain and predict (a part of) the real world better than we could otherwise.
 
+(demo01_subsec_equipment)=
 ## Equipment
 * 10 eggs or more
 * 10 jam jars (or beakers)
@@ -42,10 +43,13 @@ In this activity the shell of a raw egg is removed without boiling it. Next, stu
 Use only safe, harmless substances. Boil the shell-less eggs in a fuming cupboard, if possible.
 ```
 
+(demo01_subsec_preparation)=
 ## Preparation
 Photograph the 10 eggs. Preserve one egg with its shell, place the rest in organic vinegar for about 3-4 days, to remove the shells. Replace the vinegar halfway if no more bubbles are formed, in case some of the shell of the eggs remain attached. Wash off the last bits of shell under the tap (carefully!). Place each shell-less egg in its own jar.
 
+(demo01_subsec_procedure)=
 ## Procedure
+(demo01_subsec_1.-orientation-(30-min))=
 ### 1. Orientation (30 min)
 This first step takes about 15 min.
 
@@ -88,6 +92,7 @@ alt: unboiled egg without its shell in hands of experimenter
 Unboiled egg without its shell.
 ```
 
+(demo01_subsec_2.-collecting-and-presenting-observations-(30-min))=
 ### 2. Collecting and presenting observations (30 min)
 The second session continues after the plan has been carried out, and the eggs with test substances have been boiled. The observations of the contents by watching and tasting should lead to the following conclusions, among others:
 - the egg contains a second membrane that surrounds the yolk;
@@ -107,6 +112,7 @@ Produce a systematic overview of the observations, for example in an observation
 |     Red food coloring      |     Yes                                       |     No                                        |                 |
 
 
+(demo01_subsec_3.-interpretations-and-conclusions,-answering-the-research-question-(30-min))=
 ### 3. Interpretations and conclusions, answering the research question (30 min)
 What causes some substances to pass through both membranes, others to pass through the outer one only, and yet others to pass through neither? Challenge the students to answer this question. Acknowledge and appreciate all of the ideas the students offer, but critically assess with the whole class whether each of the explanations is indeed able to explain all of the observations.
 
@@ -134,6 +140,7 @@ Answer the questions below by trying to use the ideas about particles presented 
 * Can you show in column 4 of the observations table which substances have large particles, which have medium size, and which have small particles?
 * Can you explain the observations with these ideas? 
 
+(demo01_subsec_modelling-in-science)=
 ### Modelling in science
 By further discussion of the questions below, the teacher may clarify, e.g., what the nature is of scientific models, how they are used, and that there are always limits to their validity.
 
@@ -151,12 +158,9 @@ We have carried out a kind of investigation into the properties of substances an
 
 We used a model to explain the observations. The model consists of ideas about the composition of substances and materials. We do not know for certain whether our model is entirely correct, but it does help us to figure out what is happening. People often use a model to make it easier to do or understand something. Examples: Google Maps, temperature graphs in the weather forecast, map of the school, X-ray photo at the dentist, sheet music, etc.
 
+(demo01_subsec_physics-background)=
 ## Physics background
 The shell of an egg is removed by placing it in vinegar for a few days. Bubbles (of carbon dioxide) and water start forming immediately, as calcium ions go into solution, because the calciumcarbonate of the shells slowly disintegrates due to the acid (CaCO$_3$ + 2H$^+$ &rarr; Ca$_2^+$(aq) + CO$_2$ (gas) + H$_2$O).
 
 Ernst Mach (1838-1916) aspired to found all scientific theory in concrete observations, and to allow only concepts in scientific theory that can be linked or reduced to empirical observations. These, he thought, would provide a secure and solid base for science, and in fact nothing else could. As a consequence he rejected, amongst others, both the concept of force (because mass and acceleration suffice) and particle theories (since the particles are not directly observable). His approach made Mach one of the founders of a philosophy called ‘logical positivism’, adhered to by many scientists even today, although they do accept the existence of particles. Albert Einstein (1879-1955) had great admiration for Mach, regarding some of his ideas as the starting point for Einstein’s general theory of relativity. But when the young Einstein demonstrated how Brownian motion can be understood on the basis of statistical properties of randomly moving, invisible tiny particles, this was a serious attack on Mach’s approach. Mach rejected Einstein's theories, but Mach’s approach did not survive. The famous physics teacher and Nobel Prize winner Richard Feynman (1918-1988) considered the idea that matter is made up of particles as perhaps the most important idea that scientists have ever come up with {cite:p}`feynman1963feynman`.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

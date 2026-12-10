@@ -1,23 +1,20 @@
+---
+authors:
+  - Peter Dekkers
+---
+(demo27)=
 # Why does the water rise?
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 10 and up</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Heating and expansion of air, pressure, combustion</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 15-30 minutes |
+| Age group | Grade 10 and up |
+| Concepts | Heating and expansion of air, pressure, combustion |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,6 +28,7 @@
     </div>
 </div>
 
+(demo27_subsec_introduction)=
 ## Introduction
 Everyone knows that, when placing a glass over a burning candle, the candle extinguishes when oxygen in the glass runs out. If the candle is standing in a container with some liquid, the liquid is partially pulled up into the glass in the process. But is that the whole story? What exactly are you observing in this demonstration? Even when we're all looking at the same event, we often see very different things.
 
@@ -39,6 +37,7 @@ What causes the liquid level in the glass to rise? People tend to come up with d
 Mere observation do not suffice to develop scientific insight, even less so when more than one explanation seems plausible. The result of research is often the conclusion that more research is needed. Sometimes even for an old and stale problem like this one...
 The teacher performs the experiment but is meant to mainly direct the discussion aimed at generating these insights about the nature of science.
 
+(demo27_subsec_equipment)=
 ## Equipment
 * Candle
 * Plate or saucer
@@ -56,9 +55,11 @@ alt: a candle in a bowl with water, a jar at the side.
 Place the glass or jar over the burning candle.
 ```
 
+(demo27_subsec_preparation)=
 ## Preparation
 Pour some water, if possible with coloring, into the plate, place the candle in the middle and light it. Have the glass ready. It must be large enough for it not to touch the candle or flame when placed over it.
 
+(demo27_subsec_procedure)=
 ## Procedure
 A detailed scenario for a Predict-Observe-Explain approach for this demo can be found below. You will find there an outlined, hypothetical lesson plan, with suggestions for questions and assignments. 
 
@@ -78,6 +79,7 @@ alt: the jar on top of the candle, water in the jar has risen.
 The candle is extinguished. What made the liquid level rise?
 ```
 
+(demo27_subsec_physics-background)=
 ## Physics background
 **For explanation 3:** With complete combustion of candle wax (mainly paraffin or stearin), roughly speaking, for every two molecules of O$_2$, one molecule of CO$_2$ and two molecules of H$_2$O are formed. When the flame extinguishes, the temperature drops sharply in that area, and H$_2$O precipitates there. The pressure in the glass quickly drops, the atmosphere pushes water inward until equilibrium is reached.
 
@@ -102,6 +104,7 @@ Illustration of explanation 2: place an empty balloon over the opening of a bott
 
 Illustration of explanation 3: bring some water in an empty soda can to a boil, then quickly invert it and place it in a bowl of cold water, with the opening below the water surface. The can collapses with a bang because the water vapor condenses.
 
+(demo27_subsec_follow-up)=
 ## Follow-up
 With three candles instead of one, the final water level is higher {cite:p}`liem1991invitations`. Which of the explanations does this observation correspond to?
 
@@ -110,11 +113,9 @@ With three candles instead of one, the final water level is higher {cite:p}`liem
 Hold the can in the illustration of explanation 3 with tongs or oven mitts.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
 
+
+(demo27_subsec_worksheet)=
 ## Worksheet
 
 ``` {admonition} Why Does the Water Rise?

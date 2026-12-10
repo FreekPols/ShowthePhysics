@@ -224,9 +224,6 @@ We believe that the chance of students understanding why you plot $T^2$ against 
 
 The described examples concern orientation on the problem and determining measurable quantities, choosing the range and interval between measurements, representing and interpreting measurements, and drawing conclusions. However, argumentation is equally important in formulating expectations, choosing measurement instruments and procedures, connecting practice with theory, and formulating questions for further research, to name a few. The challenge to the reader is to come up with and try out these generalizations themselves, for example in the demonstrations described in this book, but preferably also in other educational activities.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+
 
 +++

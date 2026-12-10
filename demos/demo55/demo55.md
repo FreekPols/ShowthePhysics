@@ -1,24 +1,22 @@
+---
+authors:
+  - Ed van den Berg
+---
+(demo55)=
 # Stick on wine glass
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12-18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Forces, inertia</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Ed van den Berg |
+| Time | 10 minutes |
+| Age group | 12-18 |
+| Concepts | Forces, inertia |
+
+
+
+(demo55_subsec_introduction)=
 ## Introduction
 Imagine a stick with headless nails or needles in each end, resting on fragile wine glasses. Then a hard hit with a club. The stick breaks, but the wine glasses do not. How is that possible?
 
@@ -30,6 +28,7 @@ align: center
 The demonstration as drawn in a publication from 1881. It was already known in 1532 {cite:t}`mamola1993breaking`. Figure taken from  https://commons.wikimedia.org/wiki/File:Scientific_amusements(1890)_Experiment_to_illustrate_inertia.jpg (public domain).
 ```
 
+(demo55_subsec_equipment)=
 ## Equipment
 - Several sticks of about 1 meter that easily break with a good hit and do not bend endlessly
 - 2 headless nails or better, needles, each inserted into one end of the stick
@@ -38,11 +37,13 @@ The demonstration as drawn in a publication from 1881. It was already known in 1
 - Safety glasses
 - Safety zone of approximately 2 meters
 
+(demo55_subsec_preparation)=
 ## Preparation
 Place the glasses on the edges of two tables that are opposite each other, making the setup as visible as possible. Alternatively, set up the whole setup on an elevated surface, place the glasses on stools on the table for example. Then stand on a chair yourself, as it is easier to hit from there. Place the stick with the needles on the edge of the glass so that only the needles are touching the glass. Make sure that even if the stick does not break, it will not touch the glasses. In that case, only the needles bend, and the glasses remain intact.
 
 If you do this demonstration for the first time, it is necessary to experiment with different sticks until you find a type that consistently and predictably breaks as intended. Once you have a stock of those sticks, little preparation is needed. In the US, broomsticks of about 2.5 cm diameter made of pine wood are used. Other broomsticks might be too hard and too thick. Spruce wood works well.
 
+(demo55_subsec_procedure)=
 ## Procedure
 Make an exaggerated preparation, as if everything could go wrong and as if the demonstrator is unsure if it will all work. For example, move the front students again, just to be safe! *If I raise the club and then hit the stick, what will happen to the wine glasses?* It is not necessary to have a whole discussion about that question. Then raise the club, lower it a bit, will it work? And then suddenly the hit. Always repeat the experiment with a second stick for those who blinked at the crucial moment or did not believe their eyes.
 
@@ -50,11 +51,13 @@ At an event, you can simply give an explanation (see below). In class, you can s
 
 Alternative setup: hang the stick in two paper rings that are in turn supported by razor blades on their edge. This also works well, the paper does not tear.
 
+(demo55_subsec_physics-background)=
 ## Physics background
 When using the right sticks, the glasses will never break (or the paper rings will not be cut). In dozens of demonstrations I have done in the Philippines, the only broken wine glass was due to it falling, not because of the force of the nail. Due to the hit in the middle, the ends of the stick immediately snap upward and apparently exert little to no force on the glasses or paper rings. Mamola and Pollock {cite:t}`mamola1993breaking` found in high-speed camera recordings that the ends move upward immediately as soon as the club hits the stick. An extensive study was conducted by {cite:t}`vandegrift1997transverse`, who, through extensive mathematical analysis and subsequent modeling and experiments with force sensors, found that transverse waves generated by the hit do not reach the ends in time. According to him, the ends move at most 1 mm downward before snapping upward.
 
 Explanation (simple): The shock in the middle does not reach the ends before the stick is broken. The particles in the middle separate (the stick breaks) before they can transmit the impulse to the ends {cite:t}`mamola1993breaking`.
 
+(demo55_subsec_follow-up)=
 ## Follow-up
 Students can investigate this phenomenon further, for example, using an iPhone 6 as a high-speed camera. You can also experiment with slow hits, which will likely go wrong, and with thicker and thinner sticks. {cite:t}`vandegrift1997transverse` article has a lot of math, but it contains literature references to the analysis of karate chops; these will undoubtedly provide interesting ideas for research.
 
@@ -62,7 +65,3 @@ Students can investigate this phenomenon further, for example, using an iPhone 6
 For several years, this demo was a staple at school visits and events at our center in the Philippines. It was usually the highlight of the show, which may have shown that physics is very spectacular, but not always understandable.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

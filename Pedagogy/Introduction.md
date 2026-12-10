@@ -100,7 +100,4 @@ But what do we find convincing in science, and why? Demonstrations can develop s
 Questions such as question 3. deal with the [nature of science](../Pedagogy/Nos.md). In successful research the researcher is looking for something that was not yet known. 
 But what exactly does it mean when that researcher says, "I have scientifically established this"? Are the findings definitely and definitely true then? Would another researcher always and everywhere come to the same conclusion then? Demonstrations contribute to an understanding of the nature and quality of the product of physical research: scientific knowledge. 
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

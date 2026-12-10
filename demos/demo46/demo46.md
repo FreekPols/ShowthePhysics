@@ -1,3 +1,8 @@
+---
+authors:
+  - Peter Dekkers
+---
+(demo46)=
 # Floating pearls
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
@@ -29,9 +34,11 @@ alt: parabolic orbit illustrated by water dropplets
 Ticker (height 2.4 cm, frequency 100 drops/s) and parabola of drops.
 ```
 
+(demo46_subsec_introduction)=
 ## Introduction
 This demonstration beautifully shows the independence of motion in mutually perpendicular directions. In this demonstration, the example of horizontal projectile motion is used where water droplets are the projectiles. The principle is clarified almost entirely conceptually, without quadratic equations but with stunning visuals.
 
+(demo46_subsec_equipment)=
 ## Equipment
 * Dark room that can preferably be fully darkened
 * Overflow vessel (see {numref}`Figure {number} <demo46_fig1>`)
@@ -49,6 +56,7 @@ This demonstration beautifully shows the independence of motion in mutually perp
 Stroboscopic lighting can trigger seizures in people with certain kinds of epilepsy; this demonstration is not suitable for them.
 ```
 
+(demo46_subsec_preparation)=
 ## Preparation
 * Place a stand on the table next to the faucet by the sink.
 * Attach a hose to the faucet.
@@ -76,6 +84,7 @@ Next, some fine-tuning is required:
 4. Darken the room, and illuminate the falling water with the stroboscope from the side. Adjust the frequency so that the droplets appear to hang motionless in the air, forming a parabola.
 5. Adjust the flow rate by changing the height of the table with the overflow vessel.
 
+(demo46_subsec_procedure)=
 ## Procedure
 Your demonstration might proceed as follows, starting from when the audience sees the droplet parabola.
 
@@ -126,6 +135,7 @@ Also nice: zoom in on the part where the stream breaks into individual droplets,
 If you can't use your own photos, you can use those from this article: the originals can be found on the website and enlarged. The scale of the photos is based on the height of the ticker: it is 2.4 cm in reality.
 ```
 
+(demo46_subsec_physics-background)=
 ## Physics background
 Each droplet undergoes identical horizontal projectile motion. The droplets are launched at fixed time intervals. When illuminated briefly at the end of each time interval, each droplet precisely occupies the position of its predecessor at each subsequent flash. Thus, the parabola of droplets appears to be hanging still in the air (if the stroboscope and ticker time are at the same frequency).
 

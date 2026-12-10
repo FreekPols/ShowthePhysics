@@ -1,23 +1,20 @@
+---
+authors:
+  - Norbert van Veen
+---
+(demo42)=
 # Cool cans
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">13+</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Heat flow, insulation, evaporation, thermodynamics, Newton's cooling law</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 10-20 minutes |
+| Age group | 13+ |
+| Concepts | Heat flow, insulation, evaporation, thermodynamics, Newton's cooling law |
+
+
 
 ```{figure} demo42_figure1.JPG
 ---
@@ -29,9 +26,11 @@ alt: the setup, left a soda can wrapped in water paper, right without. In both c
 The two cans contain hot water (same initial temperature) and a temperature sensor. The temperature measurements are displayed on a digital board. Which one cools faster? 
 ```
 
+(demo42_subsec_introduction)=
 ## Introduction
 This very simple experiment shows students that the cooling of objects is influenced by the environment. The two cans filled with warm water cool down. Although the initial temperature is the same, the rate of cooling differs. Does the wet  handkerchief serve as insulation?
 
+(demo42_subsec_equipment)=
 ## Equipment
 * Two cans filled with hot water at the same initial temperature
 * Two temperature sensors or thermometers
@@ -40,6 +39,7 @@ This very simple experiment shows students that the cooling of objects is influe
 * Hot and cold water
 * A handkerchief
 
+(demo42_subsec_preparation)=
 ## Preparation
 Set up the apparatus as shown in {numref}`Figure {number} <demo42_fig1>`. Connect the two temperature sensors to your device (if possible) and show the output on the digital schoolboard. 
 
@@ -50,6 +50,7 @@ Ensure that hot water is available, as well as a handkerchief that can be soaked
 * Since there isn't much to see during the experiment, it is important for students to be able to follow the temperature changes closely. A projection screen is a useful aid for this experiment.  
 * Have some exercises or questions ready for students to work on while the measurements are running.
 ```
+(demo42_subsec_procedure)=
 ## Procedure
 1.	Ask the students how to keep a hot liquid at a high temperature for as long as possible. What insulation methods do they know? Which form of heat transfer does the insulation method "reduce"?
 2.	Explain that you are going to conduct an experiment that demonstrates the difference in insulation between two heat sources.
@@ -69,9 +70,11 @@ alt: two graphs of temperature in single diagram clearly showing the wrapped can
 We immediately see the difference in cooling between the two cans. The can with the wet handkerchief (green) cools much faster than the can without.
 ```
 
+(demo42_subsec_physics-background)=
 ## Physics background
 The can with the handkerchief cools down faster, especially at the beginning. The reason for this is that, due to the lower temperature of the water in the handkerchief, the temperature difference is larger and thus the heat flow ($ \frac{\Delta Q} {\Delta t} = \frac{\lambda \cdot A \cdot \Delta T}{d} $). Once the temperature of the water in the handkerchief is roughly similar to the temperature of the water inside the can, the cooling can be attributed to the evaporation of water from the handkerchief.
 
+(demo42_subsec_follow-up)=
 ## Follow-up
 Isolation contests are often held to keep hot water warm for as long as possible. Following this demonstration, ask students how they would cool down a hot liquid as quickly as possible. How would you design such a cooler, and what requirements would it need to meet?
 

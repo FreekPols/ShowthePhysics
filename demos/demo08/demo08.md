@@ -1,24 +1,22 @@
+---
+authors:
+  - Bart van Dalen
+title: Magic Memory Balls
+subtitle: Density of solids and floating and sinking
+---
+(demo08)=
 # Magic Memory Balls
-<span style="font-size: 25px; color: gray;">Density of solids and floating and sinking</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Bart van Dalen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">11-18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Density, floating, sinking, buoyant force (Archimedes Law)</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Bart van Dalen |
+| Time | 10 minutes |
+| Age group | 11-18 |
+| Concepts | Density, floating, sinking, buoyant force (Archimedes Law) |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -32,9 +30,11 @@
     </div>
 </div>
 
+(demo08_subsec_introduction)=
 ## Introduction
 In this demonstration metal balls change into ping-pong balls. Of course that is impossible, but the initial explanation of the presenter also does not make sense. So how does it work? A very simple demonstration that where the observations challenge the students to find explanations and engage them in reasoning with concepts as density, floating, and sinking.
 
+(demo08_subsec_equipment)=
 ## Equipment
 * Three metal balls
 * Three pingpong balls
@@ -51,9 +51,11 @@ alt: three iron balls on top of box with corn
 Balls before the transformation
 ```
 
+(demo08_subsec_preparation)=
 ## Preparation
 Fill the container with the corn. Push the pingpong balls to the bottom of the container. They should not be visible. Keep the metal balls separate. 
 
+(demo08_subsec_procedure)=
 ## Procedure
 Show the metal balls to the audience, pass them along. Meanwhile tell them that they look like normal metal balls, but that they are made of a special memory metal. Put the balls on top of the corn and tell the audience they should assume these balls have similar properties as corn. Let the audience tell you what happens to corn when you make popcorn. *Seduce* the audience to use the terms “greater” and “white”. 
 
@@ -81,6 +83,7 @@ Everyone can see with their own eyes that the steel balls 'pop' into ping-pong b
 
 So science is producing more and more knowledge, but also more and more questions that haven’t been answered yet.
 
+(demo08_subsec_physics-background)=
 ## Physics background
 You will only understand the experiment when you become aware that there are two forces (neglecting friction!) acting on a metal ball and on a Ping-Pong ball. You have to compare these forces before you can predict what will happen. The corn exerts a buoyant force upward which for the metal ball is smaller than gravity but for the Ping-Pong ball greater than gravity. So the metal balls sink while the Ping-Pong balls will float on the corn.
 

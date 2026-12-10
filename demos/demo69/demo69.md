@@ -1,25 +1,23 @@
+---
+authors:
+  - Freek Pols
+title: Up and down the hill
+subtitle: Accelerating along a slope
+---
+(demo69)=
 # Up and down the hill
-<span style="font-size: 25px; color: gray;">Accelerating along a slope</span>
 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Freek Pols</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">20-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">16 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Newton's first law; acceleration, IOLab, mechanics</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Freek Pols |
+| Time | 20-30 minutes |
+| Age group | 16 - 18 |
+| Concepts | Newton's first law; acceleration, IOLab, mechanics |
+
+
 
 ```{figure} demo69_figure1.jpg
 ---
@@ -29,6 +27,7 @@ align: center
 The setup consists of the IOlab and a slope.
 ```
 
+(demo69_subsec_introduction)=
 ## Introduction
 Students often find interpreting and connecting position, velocity, and acceleration in diagrams challenging. In this demonstration, we create a ($v,t$) graph during the motion, making it clear that the cart at the highest point does not have an acceleration of 0 m/s²! We use the type of educational activity called *'think-pair-share'*. 
 
@@ -40,6 +39,7 @@ align: center
 Position, velocity, and acceleration
 ```
 
+(demo69_subsec_equipment)=
 ## Equipment
 - IOlab
 - Slope ~15 cm wide, 50 cm long
@@ -59,9 +59,11 @@ Information about using the IOLab can be found <a href="https://www.iolab.scienc
     </div>
 </div>
 
+(demo69_subsec_preparation)=
 ## Preparation
 Familiarize yourself with the IOlab, find out hot to read out sensors and start and stop a measurement. Set up the apparatus, distribute graph paper, and connect the IOlab to the computer. Choose the "Wheel 100 Hz" option.
 
+(demo69_subsec_procedure)=
 ## Procedure
 1. Explain what will happen in this demonstration. You will give a cart a push, providing it with enough speed to travel up the slope and then roll back down. You will decelerate the cart again so it doesn't collide. During the movement, you will measure the velocity of the cart and represent it in the ($v,t$) graph.
 2. What ($v,t$) graph will emerge? Ask students to include specific points in the diagram they anticipate (e.g. will the intercept with the y-axis be below, at or above zero? Which point of the graph shows the highest point reached by the cart? Etc.) (*think*)
@@ -81,6 +83,7 @@ align: center
 Shooting a ball
 ```
 
+(demo69_subsec_physics-background)=
 ## Physics background
 The kink in the ($v,t$)-graph at $v$=0m/s (see {numref}`Figure {number} <demo69_fig4>` occurs because the friction force changes direction at the highest point reached.
 

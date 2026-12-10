@@ -1,3 +1,8 @@
+---
+authors:
+  - Norbert van Veen
+---
+(demo61)=
 # Trapped candles
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
@@ -15,6 +20,7 @@
     </tr>
 </table>
 
+(demo61_subsec_introduction)=
 ## Introduction
 Everyone is familiar with the demonstration of a burning candle that goes out when placed under a bell jar. A slightly altered version of that demonstration provides excellent opportunity to highlight some characteristics of how science works. For this demonstration you make use of two burning candles of different lengths, placed under the bell jar. 
 
@@ -28,15 +34,18 @@ Two burning candles of different lengths inside a sealed glass jar.
 
 One option is to explain the setup and let the students predict what will happen, then postpone the demonstration until the next lesson. The students will beg you to do the experiment in the same lesson. (In science, you often have to deal with uncertainties and experiments are frequently postponed.)
 
+(demo61_subsec_equipment)=
 ## Equipment
 - Two candles of different lengths in a stand (+/- 4/5 cm difference in length)
 - Matches or lighter
 - Glass bell jar or glass jar
 - Cloth to remove the condensed water from the bell jar
 
+(demo61_subsec_preparation)=
 ## Preparation
 Set up the candles so they can easily fit under the bell jar and the bell jar can be placed easily.
 
+(demo61_subsec_execution)=
 ## Execution
 1. Light one candle first.
 2. What will happen to the candle when I place it under the bell jar?
@@ -53,6 +62,7 @@ Set up the candles so they can easily fit under the bell jar and the bell jar ca
 10. For the various explanations, how can we verify whether that explanation might be right? 
 11. What will happen if we have a taller or wider jar? Will the result be the same?
 
+(demo61_subsec_physics-background)=
 ## Physics Background
 There are two plausible explanations:
 1. **Without convection:** During combustion, warm water vapor and carbon dioxide are produced. The water vapor condenses on the wall of the glass bell jar. The carbon dioxide has a high temperature and therefore a temporarily low density, causing it to rise. It accumulates at the top, forming a layer at the top, so the upper candle goes out first. Oxygen is thus more concentrated in the lower part of the bell jar.

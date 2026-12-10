@@ -1,23 +1,20 @@
+---
+authors:
+  - Ineke Frederik & Maarten van Woerkom
+---
+(demo95)=
 # Gauss' rifle
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ineke Frederik & Maarten van Woerkom</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 9</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">magnetic field, potential well, energy conservation, Lenz's law</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ineke Frederik & Maarten van Woerkom |
+| Time | 10 minutes |
+| Age group | Grade 9 |
+| Concepts | magnetic field, potential well, energy conservation, Lenz's law |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,16 +28,19 @@
     </div>
 </div>
 
+(demo95_subsec_introduction)=
 ## Introduction
 A steel ball rolls towards a set of neatly lined up similar looking balls. When the rolling ball touches the set of balls, the last ball shoots off at high speed. A 'cannonball'? Have the laws of mechanics been defied? What about the laws of conservation? 
 
 This demo has been described earlier by {cite:t}`Veld2007`.
 
+(demo95_subsec_equipment)=
 ## Equipment
 * A strong magnetic balls;
 * At least 4 steel balls of approximately the same dimensions; 
 * A plastic or wooden gutter
 
+(demo95_subsec_preparation)=
 ## Preparation
 Place three steel balls on the gutter.
 
@@ -53,6 +53,7 @@ alt: three balls aligned, one rolling towards the row of balls.
 A steel ball rolls down a row of balls; one of them is a magnetic ball
 ```
 
+(demo95_subsec_procedure)=
 ## Procedure
 Three ordinary balls lie in a row in a gutter made of plastic or wood. A fourth ball rolls quietly towards it. After the collision, the last bullet in the row leaves its place at the speed of the incoming ball. Little special happens... 
 
@@ -62,6 +63,7 @@ Again, a fourth ball calmly rolls towards the balls. The last ball from the row 
 
 Do the test again. But look very carefully at the colliding balls. What do you see happening?
 
+(demo95_subsec_physics-background)=
 ## Physics background
 We can draw an analogy with potential energy, where one ball is at the top of a hill and to other at ground level.
 
@@ -95,12 +97,9 @@ alt: a schematic of the energy
 ---
 ```
 
+(demo95_subsec_follow-up)=
 ## Follow-up
 Does it matter where the magnetic bullet is? Place the magnetic ball on the other side of the row and see what happens. What happens if the magnetic bullet is in the middle? Can you shoot to the moon with this 'cannon'? 
 
 This demo is easy to expand into a practical assignment. For instance, you can measure the speed before and after the collision. Is there a relationship between the speed of the bullet before the collision and the speed of the bullet after the collision? 
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

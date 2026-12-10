@@ -1,23 +1,20 @@
+---
+authors:
+  - Peter Dekkers
+---
+(demo38)=
 # Miscommunicating vessels
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5-15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14-16</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">density, pressure</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 5-15 minutes |
+| Age group | 14-16 |
+| Concepts | density, pressure |
+
+
 
 ```{figure} demo38_figure2.jpg
 ---
@@ -29,11 +26,13 @@ alt: U-shaped tube, liquid at the left is lower than at the right
 U-tube after removal of the stopper.
 ```
 
+(demo38_subsec_introduction)=
 ## Introduction
 The situation seems very normal - a U-tube filled with a clear liquid, with both sides at the same height. It's unclear what the cork on one side is for. That becomes apparent when you remove it, and the situation becomes incomprehensible unless you realize that there are not one but two liquids at play here. In the lower grades, this simple experiment challenges students to think about material properties. In the upper grades, it's a conceptual challenge regarding density and pressure, and a framework for some solid calculations.
 
 This demonstration is adapted from {cite:t}`liem1991invitations`
 
+(demo38_subsec_equipment)=
 ## Equipment
 * U-tube
 * Cork that can seal one side of the U-tube
@@ -42,12 +41,14 @@ This demonstration is adapted from {cite:t}`liem1991invitations`
 * Stand with clamp
 * If available, a camera that projects onto the smartboard
 
+(demo38_subsec_preparation)=
 ## Preparation
 1. Attach the tube to the stand with the openings upward and fill roughly one-third of the tube's volume with ethanol.
 2. Carefully add about a quarter of the tube volume of water to one side. Tilt the tube to prevent the liquids from mixing.
 3. The water level is higher on the ethanol side. Push a cork onto that end (not too tight because it will need to be removed later, but airtight). The level on the corked side still needs to be higher than the level on the open side, or at least equal. If that is not the case, start over with less water.
 4. Now carefully add water until both levels are equal, see {numref}`Figure {number} <demo38_fig1>`.
 
+(demo38_subsec_procedure)=
 ## Procedure
 Conduct a conversation with the students along the following lines:
 * *What do you notice about this situation? What can you see here?*
@@ -75,6 +76,7 @@ A suitable activity for this question is, for example, Think-Pair-Share, in whic
 Don't forget to come back to the initial situation after discussing the final situation. Students who have the necessary prior knowledge will mostly have said that the liquid levels were initially at the same height *because the pressure on both sides was equal*. But that's only the case after the cork is removed: then atmospheric pressure prevails on both sides. Yet the liquid levels were initially at the same height - how can that be? Hopefully, they can figure it out themselves, based on the developed description of the final situation: there must have been overpressure in the air under the cork to compensate for the extra weight of the water in the other leg. Water was poured into the tube until that was the case. So the fact that the levels were the same height didn't happen 'by itself,' you deliberately misled your students (to teach them something about pressure and density, of course).
 ```
 
+(demo38_subsec_physics-background)=
 ## Physics background
 In communicating vessels, the liquid levels are always at the same height (provided a single liquid is used). This is because the same air pressure pushes on the surface of all vessels - for an equally large force upwards, liquid columns of equal height are needed. If the forces are not equal the water would experience a net force and flow until they are. So how can the liquid in these vessels be at unequal heights?
 
@@ -92,10 +94,7 @@ $$ x = \frac{(\rho_e-\rho_w)h + \rho_e \cdot dh}{\rho_w+\rho_e}$$
 
 If a negative value for $x$ is obtained, the interface is on the ethanol side; if a positive value is obtained, $x$ is on the water side. 
 
+(demo38_subsec_follow-up)=
 ## Follow-up
 You could calculate together and test what the greatest height difference is that you can achieve with water and ethanol in this tube. It may also be interesting to observe that a candle floats in water but not in ethanol.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

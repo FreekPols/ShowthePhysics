@@ -1,5 +1,11 @@
+---
+authors:
+  - Norbert van Veen
+title: Powerful Balloon
+subtitle: A surprisingly revealing measurement
+---
+(demo65)=
 # Powerful Balloon 
-<span style="font-size: 25px; color: gray;">A surprisingly revealing measurement</span>
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
     <tr style="background-color: var(--background-color);">  
@@ -17,6 +23,7 @@
 </table>
 
 
+(demo65_subsec_introduction)=
 ## Introduction
 All students have blown up a balloon at some point in their lives, but they usually don’t consider the physics of balloons and, for instance, what happens inside the balloon. In this demonstration, you can show various processes happening inside the balloon. Here you obtain some 'unexpected' results when measuring its weight.
 
@@ -28,15 +35,18 @@ align: center
 The balloon on the electronic scale connected to the computer. This way, you can display a graph with the value indicated by the scale.
 ```
 
+(demo65_subsec_equipment)=
 ## Equipment
 - Balloon
 - Electronic scale with USB output
 - Computer with software to read out the electronic scale (or digital scale with a camera directed at it)
 - Transparent stand to clamp the balloon in
 
+(demo65_subsec_preparation)=
 ## Preparation
 Turn the scale on with the stand for the balloon on it. Set the scale to 0.00 g using the 'tare' button if necessary. Set the measurement frequency to two measurements per second. 
 
+(demo65_subsec_procedure)=
 ## Procedure
 1. Explain to the students how the demonstration works.
 2. Let students predict what the scale will indicate and why.
@@ -55,6 +65,7 @@ Change in mass due to cooling of the balloon.
 ```
 
 
+(demo65_subsec_physics-background)=
 ## Physics background
 Two forces act on the balloon: an upward buoyant force and gravity downward. In an inflated balloon, the air temperature is about 37 °C. This is warmer air than outside the balloon. The air in the balloon will cool down by heat transfer to the surroundings. Lower temperature air corresponds to lower pressure. The volume of the balloon will decrease.
 
@@ -70,6 +81,7 @@ The effect is most noticeable just after inflating. After a few minutes, the equ
 - In addition to the graph, you can also display the mass value on a screen. Film or photograph with a FLIR-C5 camera to show that the balloon’s temperature is higher than the outside temperature. Heat (the air in) the balloon with a hairdryer if desired to make the effect stronger. Place the balloon on a tube or cup for better support against movement due to air currents and the like. 
 ```
 
+(demo65_subsec_follow-up)=
 ## Follow-up
 There are more demonstrations available, for instance [Rotating Balloon](../demo78/demo78.md), [A Balloon that Can Do Everything](../demo76/demo76.md) and [Air is not nothing: weighing air](../demo30/demo30.md).
 

@@ -1,23 +1,20 @@
+---
+authors:
+  - Wim Sonneveld
+---
+(demo29)=
 # Extinguishing without water
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wim Sonneveld</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">gas, density, fire</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Wim Sonneveld |
+| Time | 5 minutes |
+| Age group | 14 |
+| Concepts | gas, density, fire |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,6 +28,7 @@
     </div>
 </div>
 
+(demo29_subsec_introduction)=
 ## Introduction
 In this demonstration, you light a tea light candle and then extinguish it without water. The existence of a gas is difficult for lower-grade students to imagine. Almost all gases are invisible, so it's hard to conceive how a gas behaves. The demonstration illustrates the behavior of a gas.
 
@@ -43,6 +41,7 @@ alt: schematic, lit candle in beaker and a tube filled with carbondioxide, poure
 Diagram of a burning tea light candle and a glass with vinegar and baking soda.
 ```
 
+(demo29_subsec_equipment)=
 ## Equipment
 * Tea light candle
 * Glass that fits the candle
@@ -51,9 +50,11 @@ Diagram of a burning tea light candle and a glass with vinegar and baking soda.
 * Vinegar
 * Baking soda or soda
 
+(demo29_subsec_preparation)=
 ## Preparation
 Put vinegar and baking soda or soda in the jar. Not too much, as it will bubble and overflow from the jar. This can be clearly seen in the video. The bubbling is caused by the carbon dioxide gas that is released.
 
+(demo29_subsec_procedure)=
 ## Procedure
 1. Place the candle in a glass and light it.
 2. Make a pouring motion with the jar just above the flame (see {numref}`Figure {number} <demo29_fig2>`). The flame goes out ({numref}`Figure {number} <demo29_fig1>`) because the carbon dioxide flows over it.
@@ -78,6 +79,7 @@ alt: candle extinguished
 The tea light candle is extinguished by something invisible... what is it?
 ```
 
+(demo29_subsec_physics-background)=
 ## Physics background
 Baking soda and vinegar react with each other, producing carbon dioxide. This gas is heavier than air and remains in the glass, and it's invisible. Pouring it over the candle, this gas extinguishes the candle flame without seeming to have done anything.
 
@@ -86,6 +88,7 @@ Baking soda and vinegar react with each other, producing carbon dioxide. This ga
 * Show a fire extinguisher that relies on this extinguishing effect of carbon dioxide. These extinguishers are easily recognizable because they have a black expansion tube or snow tube at the end of the hose. There is a handle between the expansion tube and the hose that must be held during use of the extinguisher. The handle is necessary because the end of the unprotected tube becomes very cold (up to about -80°C), and one can suffer third-degree burns from this extreme cold.
 ```
 
+(demo29_subsec_follow-up)=
 ## Follow-up
 Light a second candle in a jam jar and seal it. When it is extinguished, pour the gas over the burning first candle: does it extinguish?
 

@@ -1,23 +1,20 @@
+---
+authors:
+  - Leo te Brinke
+---
+(demo23)=
 # LEDs and photons
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Leo te Brinke</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">particle-wave duality of light, quantization, threshold frequency, photons</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Leo te Brinke |
+| Time | 10 minutes |
+| Age group | 15 - 18 |
+| Concepts | particle-wave duality of light, quantization, threshold frequency, photons |
+
+
 
 ```{figure} demo23_figure1.jpg
 ---
@@ -29,9 +26,11 @@ alt: red laser shining on green led, led connected to digital multimeter indicat
 Red light shined on a green LED: no voltage.
 ``` 
 
+(demo23_subsec_introduction)=
 ## Introduction
 It is not generally known that a light emitting diode (LED) can be used in reverse mode, as light sensor instead of light source. A LED can generate a voltage when absorbing light, but only when certain conditions are met... Just like a photocell a LED turns out to have a threshold wave length or frequency which also depends on the type of LED. This can only be explained with quantized light. This demonstration can be used in the first lesson about photons, so before the photocell and the photo-electric effect. 
 
+(demo23_subsec_equipment)=
 ## Equipment
 * Two LEDs with a clearly different color light but preferably in a colorless holder
 * A variable voltage source, with cables and appropriate resistors
@@ -54,9 +53,11 @@ alt: white light shining on green led connected to digital multimeter, output 1.
 With white light, the DMM measures a voltage.
 ``` 
 
+(demo23_subsec_preparation)=
 ## Preparation
 For the first demonstration we make the LEDs shine by connecting each LED in forward direction in series with a resistor and a voltage source. Subsequent demonstrations are done without a voltage source, connecting  the LEDs directly to a Voltmeter and illuminated them with a laser pointer or other source ({numref}`Figures {number} <demo23_fig1>` and {numref}`{number} <demo23_fig2>`). Set the voltmeter to a range of 0 - 2V.
 
+(demo23_subsec_procedure)=
 ## Procedure
 Here we use a red and a green LED but it could be other colors as long as one has a large wavelength and the other a much shorter wavelength. We connect both LEDs to the power supply and make them light. The LEDs convert electrical energy to light. *Would it be possible to do the opposite, to convert light into electrical energy? How can we investigate that?*
 
@@ -87,6 +88,7 @@ alt: a concept cartoon with four people stating their ideas of what is happening
 A concept cartoon can be used to elicit students' ideas.
 ``` 
 
+(demo23_subsec_physics-background)=
 ## Physics background
 The main principles have been mentioned above. After this demonstration it will be easier for students to understand the photo cell. It is better to avoid getting into explanations of how LEDs work. The LED in this demonstration is purely a black box whose behavior we cannot explain by light waves as a continuous flow of energy, but only with energy packages or light quanta which we have named photons.
 
@@ -100,6 +102,7 @@ A practical application of the same phenomenon is the fact that one cannot get a
 * It is possible to continue this demonstration with a determination of Planck’s constant with LEDs.
 ```
 
+(demo23_subsec_follow-up)=
 ## Follow-up
 One could also make a rough estimate of Planck’s constant. If the red LED generates $1.6$ V and you assume that each electron is excited with one photon, then one could determine the minimum energy of the photons and a minimum value of Planck’s constant. With $1.6$ V and a wavelength of $633$ nm (He-Ne-laser) we obtain $5.4\cdot 10^{-34}$ Js.  ($1.6 \mathrm{eV} = \frac{hc}{\lambda}$).
 

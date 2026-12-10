@@ -1,24 +1,22 @@
+---
+authors:
+  - Peter Dekkers
+title: Cylinder Puzzle
+subtitle: Exploring the Nature of Science
+---
+(demo70)=
 # Cylinder Puzzle
-<span style="font-size: 25px; color: gray;">Exploring the Nature of Science</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Nature of Science</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 15-30 minutes |
+| Age group | 14 - 18 |
+| Concepts | Nature of Science |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -33,11 +31,13 @@
 </div>
 
 
+(demo70_subsec_introduction)=
 ## Introduction
 This activity involves no physics but demonstrates a model of how physicists (and other scientists) work and what they try to achieve. Students take on the role of scientists to describe and explain confusing and astonishing observations. Then, they reflect on them. 
 
 This demonstration is described earlier in {cite:t}`lederman1998avoiding`.
 
+(demo70_subsec_equipment)=
 ## Equipment
 * Opaque cylinder with opaque lids on both sides; 
 * about 50 cm of sturdy rope or cord.
@@ -51,6 +51,7 @@ name: fig:cylinder_puzzle1
 The cylinder puzzle - A model of the universe
 ```
 
+(demo70_subsec_preparation)=
 ## Preparation
 Make four holes in the cylinder. Use two pieces of cord, thread them through the holes, with one passing over the other inside the cylinder, for example as shown at the top left of {numref}`Figure {number} <demo70_figure2>`. Adjust them: both strings should loosely fit inside the cylinder. Tie knots at the ends and cut to size. Then, pull on one of the knots: this should result in something like {numref}`Figure {number} <fig:cylinder_puzzle1>`. Each time a knot is pulled, a few centimeters of rope should come out there, while the protruding piece is pulled inward.
 ```{figure} demo70_figure2.png
@@ -62,6 +63,7 @@ name: demo70_figure2
 All these models of the contents of the cylinder are consistent with all observations.
 ```
 
+(demo70_subsec_procedure)=
 ## Procedure
 Explain that the cylinder you have is a model of the universe in tha sense that it can help you to understand how scientists study that universe. Studying this universe in a scientific manner is what this activity is about. So, observing carefully what happens is important!
 Next pull on three knots successively with a short, firm tug, for example, **A**-**B**-**D**-**B**. Repeat it a few times. Also, try **A**-**D**-**B**-**D**-**A**-**B**. For now leave knot **C** alone. Meanwhile students carry out the following tasks and answer these questions:
@@ -84,6 +86,7 @@ Next pull on three knots successively with a short, firm tug, for example, **A**
 
 6. **Opening the cylinder?** Let whoever really wants to open the cylinder do so now. Real scientists would also look inside the cylinder if they could because they are terribly curious. But very often in science, there is no way to 'open' what is being studied.
 
+(demo70_subsec_physics-background)=
 ## Physics background
 Many of the things you do to solve the cylinder puzzle resemble what scientists do during research:
 - You collect data (observe what happens when you pull the knots and then write it down).
@@ -94,7 +97,4 @@ Many of the things you do to solve the cylinder puzzle resemble what scientists 
 
 There are also differences with the work of scientists. In the universe that scientists study, you often can't open things up to see the inside. It is impossible to open Earth and see how gravity really works, or what the inside of a molecule really looks like, or how evaluation really operates. Theories can be used to describe observations and make predictions perfectly. By making more observations and adjusting their models, scientists gain more insight into what happens and how it works. They use their creativity and imagination, and while they strive for a single correct solution, often come up with different, contended answers and predictions. They can test these and improve their explanations and models. But they are never completely finished, and what they know is never absolute and completely certain.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

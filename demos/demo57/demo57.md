@@ -1,24 +1,22 @@
+---
+authors:
+  - Ineke Frederik
+title: Curve ball
+subtitle: "Coandă Effect"
+---
+(demo57)=
 # Curve ball
-<span style="font-size: 25px; color: gray;">Coandă Effect</span> 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ineke Frederik </td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12+</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Rolling, velocity, Coandă effect, Newton's third law of motion</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ineke Frederik |
+| Time | 10 minutes |
+| Age group | 12+ |
+| Concepts | Rolling, velocity, Coandă effect, Newton's third law of motion |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -32,6 +30,7 @@
     </div>
 </div>
 
+(demo57_subsec_introduction)=
 ## Introduction
 You can demonstrate the important concept of a curve ball in sports using simple materials. This experiment provides a qualitative understanding of the Coandă effect. How does it work? It’s a challenge to predict the direction of the curve and to think of possible applications.
 
@@ -44,6 +43,7 @@ name: demo57_fig1
 A paper tube rolls down a slope.
 ```
 
+(demo57_subsec_equipment)=
 ## Equipment
 * A small plank
 * A ball or marble
@@ -56,9 +56,11 @@ A paper tube rolls down a slope.
     * A table tennis ball on a string
     * A spoon
 
+(demo57_subsec_preparation)=
 ## Preparation
 The light ball should fit inside the tube and have enough friction with the inner surface so that it rolls rather than slides. Practice throwing the ball in a large space. During testing, we found that the best launching method was from a point somewhere on the small platform located 2/3 down the length of the tube, rather than from the very end.
 
+(demo57_subsec_procedure)=
 ## Procedure
 1. Show what happens when you simply let the ball or marble roll down the plank. Mark the spot where the ball lands. This result will not surprise anyone: the object will follow a roughly parabolic trajectory.
 2. Now let the rolled-up sheet of A4 paper roll down the same plank. It will land in a noticeably different spot! It may seem to curve back towards the plank. The roll experiences a significant force perpendicular to its direction of motion, altering its path.
@@ -86,6 +88,7 @@ A bit more explanation can be found in this [video](https://www.youtube.com/watc
     </div>
 </div>
 
+(demo57_subsec_physics-background)=
 ## Physics background
 The observed phenomena can be explained by the Coandă effect {cite}`Veld2009`. Flowing water that runs along the convex side of a spoon adheres to the curved surface ({numref}`Figure {number}<demo57_fig2>`, left). The jet no longer goes straight but is drawn towards the convex surface. Conversely, and according to Newton's third law, the fluid jet also pulls on the spoon. Flowing water along one side of a table tennis ball follows the curved side of the ball. The water stream bends away from its original direction. According to Newton, the ball is then also pulled into the stream. A table tennis ball on a string will be drawn into a water jet ({numref}`Figure {number}<demo57_fig2>`, right). Similarly, a table tennis ball can be drawn into an airstream. 
 
@@ -115,10 +118,7 @@ The ball you throw with the tube will roll along the inner wall of the tube, gai
 
 Applications of this effect are found mainly in ball sports. By imparting spin to a ball, you can create curved trajectories. A tennis ball with topspin drops faster, a golf ball with backspin drops slower and travels further, and a soccer corner kick can curl into the goal with the right spin.
 
+(demo57_subsec_follow-up)=
 ## Follow-up
 In many sports, there are advanced variations of the simple curve ball, such as the ‘knuckleball’. Students who enjoy a challenge could investigate how a knuckleball is created.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

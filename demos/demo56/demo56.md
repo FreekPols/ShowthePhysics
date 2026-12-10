@@ -1,29 +1,27 @@
+---
+authors:
+  - Ineke Frederik
+---
+(demo56)=
 # Pulling a spool
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ineke Frederik</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 10</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Mechanics, pivot point, torque, rolling</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ineke Frederik |
+| Time | 10 minutes |
+| Age group | Grade 10 |
+| Concepts | Mechanics, pivot point, torque, rolling |
+
+
 
 ```{figure} demo56_figure5.png
 :width: 70%
 :align: center
 ```
 
+(demo56_subsec_introduction)=
 ## Introduction
 Wires are wound on a spool, cables on a reel. If you need a small piece of cable, you pull the cable. But what happens to the reel if it is on the ground or table? Which way does a wire spool move?
 
@@ -35,11 +33,13 @@ align: center
 Cables on a reel.
 ```
 
+(demo56_subsec_equipment)=
 ## Equipment
 - Large wire spool with preferably colored wire
 - Choose a spool with a clear difference between inner and outer diameter
 - For a follow up, have various spools ready
 
+(demo56_subsec_preparation)=
 ## Preparation
 None
 
@@ -52,6 +52,7 @@ class: margin
 Large wire spool. Which way will it roll?   
 ```
 
+(demo56_subsec_procedure)=
 ## Procedure
 1. If the wire spool is on a rod, it simply rotates when you pull the wire. But now place the spool on the ground. Which way does it move when you pull the wire?
 2. Hold one end of the wire in your fingers; keep the wire horizontal. 
@@ -75,6 +76,7 @@ name: demo56_cc
 A concept cartoon may help students to make their thoughts explicit.
 ```
 
+(demo56_subsec_physics-background)=
 ## Physics background
 The wire spool can move to the left or right depending on the pull direction ({numref}`Figure {number}<fig:schematic>`). Logically, it seems that if you pull to the right on a horizontal wire, the wire spool will move to the right as well. Doesn't an object always move in the direction of the force?
 
@@ -108,7 +110,3 @@ This demonstration works even better if you wind a ribbon instead of a wire arou
 There are many articles on the physics of pulling a spool available (see, e.g., {cite:t}`mungan2023pulling`, {cite:t}`cross2023comment` and {cite:t}`schmidt2024experimental`).
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

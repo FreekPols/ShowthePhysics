@@ -1,23 +1,20 @@
+---
+authors:
+  - Ed van den Berg
+---
+(demo12)=
 # Rotational inertia
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 and up in physics lessons but also at 'open house' or other 'events' for all ages</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Acceleration, mass, inertia, rotational acceleration, rotational inertia (= moment of inertia), center of gravity, mass distribution</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ed van den Berg |
+| Time | 10 minutes |
+| Age group | 15 and up in physics lessons but also at 'open house' or other 'events' for all ages |
+| Concepts | Acceleration, mass, inertia, rotational acceleration, rotational inertia (= moment of inertia), center of gravity, mass distribution |
+
+
 
 ```{figure} demo12_figure1.jpg
 ---
@@ -29,9 +26,11 @@ alt: a glass of water on top of a paper
 Linear inertia: pull a glass of water at a constant speed towards the edge, then suddenly accelerate when the glass is close to the edge.
 ```
 
+(demo12_subsec_introduction)=
 ## Introduction
 What does the $m$ mean in $\Sigma F=ma$? **Inertia**, or **'resistance to acceleration'**, this is the essence of the mass concept which usually receives little attention. Rotational inertia - "resistance against rotational acceleration" - is usually not included in secondary curricula, but it is very simple and can be spectacularly demonstrated with everyday objects. Little time available? Ten minutes of inspiration always pay off!
 
+(demo12_subsec_equipment)=
 ## Equipment
 * A glass of water on a dry sheet of A4 paper
 * A ballpoint or pencil
@@ -47,9 +46,11 @@ What does the $m$ mean in $\Sigma F=ma$? **Inertia**, or **'resistance to accele
 No safety problems, but do not let the broom hit someone's head when balancing.
 ```
 
+(demo12_subsec_preparation)=
 ## Preparation
 Prepare the objects needed. A few powerpoint slides might help. Make sure the bottom of the glass of water is dry and so it does not stick to the A4 sheet as a glass of tap water collects condense easily.
 
+(demo12_subsec_procedure)=
 ## Procedure
 1. Linear inertia, elicit prerequisite knowledge: Put a glass of water on a dry sheet of A4, see {numref}`Figure {number}<demo12_fig1>`. Pull the paper with the glass of water slowly at a constant speed to the edge of the table, the glass just goes along. Then give a sudden jerk to the paper. The paper is off the table, the glass stays behind on the table. 
 
@@ -96,6 +97,7 @@ Increase attention and entertainment:
 * When balancing a long stick: *see how long I can keep this up, who knows you're still here at 6 pm*.
 ```
 
+(demo12_subsec_physics-background)=
 ## Physics background
 The parallel between linear movements and rotations is interesting. The linear inertia is the mass $m$. The rotational inertia is called the moment of inertia in physics and is indicated by the letter $I$. For an object with a mass $m$ that turns around a fixed point at distance $r$ we have: $I=mr^2$
 
@@ -107,5 +109,6 @@ The sum of all torques ($\Sigma \tau$) that cause an angular acceleration ($\alp
 
 See a university level mechanics text for the restrictions to equations **(1)** and **(2)**.
 
+(demo12_subsec_follow-up)=
 ## Follow-up
 Our demonstration [On a roll](../demo92/demo92.md) provides an excellent follow-up. Put the table higher on one end and then let different objects roll off the slanting surface. For example, cola cans shaken or not, empty tin, tin filled with sand, and so on. Which comes first, which last? Relating to rotation support. More mass at the edge; than greater moment of inertia, so slower. With liquids a can can rotate without the liquid rotating, but with first shaking and therefore turbulence in the can that process is disturbed.

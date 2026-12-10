@@ -12,27 +12,21 @@ jupyter:
     name: python3
 ---
 
+(demo77)=
 # Standing wave with an electric toothbrush
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Karel Langendonck</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">20-40 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">17 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Frequency, standing waves</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Karel Langendonck |
+| Time | 20-40 minutes |
+| Age group | 17 - 18 |
+| Concepts | Frequency, standing waves |
+
+
+
+(demo77_subsec_introduction)=
 ## Introduction
 When a vibration is applied to the end of a taut cord, under certain conditions, a standing wave can arise in the cord. The frequency of the vibration, the wave speed of the resulting wave in the cord, and the length of the cord must be in the correct proportions to each other. In the standard classroom experiment, the frequency is usually varied. But what if the frequency is kept constant and the wave speed and the length of the cord are taken as variables? We use an electric toothbrush as the vibration source.
 
@@ -45,6 +39,7 @@ name: demo77_fig1
 The setup with the toothbrush as frequency generator.
 ```
 
+(demo77_subsec_equipment)=
 ## Equipment
 - Electric toothbrush
 - Cord or elastic band
@@ -54,11 +49,13 @@ The setup with the toothbrush as frequency generator.
 - Accurate scales
 - Tripod materials
 
+(demo77_subsec_preparation)=
 ## Preparation
 1.  Construct the setup as shown in {numref}`Figure {number} <demo77_fig1>`. An electric toothbrush is clamped in a tripod, and an elastic band is attached to it. The other end is passed over a pulley, and one or more mass blocks are attached to it.
 2. Adjust the length of the elastic band to get a good standing wave.
 3. Determine the linear mass density of the elastic band.
 
+(demo77_subsec_procedure)=
 ## Procedure
 1. Let students count the number of half wavelengths visible in the elastic band and then calculate the wavelength using the length of the cord.
 2. Adjust the tension in the elastic band by attaching more (or fewer) weights to the end. Then test again with the length of the elastic band so that a visible standing wave forms again. Have the students determine the wavelength again.
@@ -70,6 +67,7 @@ The setup with the toothbrush as frequency generator.
 8. Determine the frequency of the electric toothbrush from the slope of the obtained proportional relationship.
 9. Check for understanding with the question: *Sketch the (λ², F) diagram that corresponds to an elastic band with a larger linear mass density.*
 
+(demo77_subsec_physics-background)=
 ## Physics background
 
 For standing waves, the following formula applies:
@@ -103,6 +101,7 @@ The square of the wavelength plotted against the tension in the cord.
 * This context has been used in a <a href="https://www.examenblad.nl/system/files/2018/ex2018/VW-1023-a-18-1-o.pdf" target="_blank">national Dutch physics exam</a>.
 ```
 
+(demo77_subsec_follow-up)=
 ## Follow-up
 Using a different elastic band (with a different linear mass density) or a different model or brand of electric toothbrush can inspire further research.
 

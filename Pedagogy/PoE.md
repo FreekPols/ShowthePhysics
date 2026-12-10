@@ -85,7 +85,4 @@ To get attention for the actual demonstration, make sure that students are aware
 See {cite:t}`white2014probing` for a very complete description of the pedagogy. Google with 'POE' and 'physics demonstrations' as search terms to find examples. {cite:t}`liem1991invitations` "Invitations to Science Inquiry" contains over 400 demonstrations with surprising outcomes for students. In this book you will find many demonstrations where the PEOE approach is used and the steps have been made explicit, for instance in our demonstration [Why does the water rise?](../demos//demo27/demo27.md).
 
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

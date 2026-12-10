@@ -1,24 +1,22 @@
+---
+authors:
+  - Wouter Spaan
+---
+(demo49)=
 # Hot spots in the microwave
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grades 10-12</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Standing waves, nodes, antinodes, microwaves, electromagnetic radiation</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 5 minutes |
+| Age group | Grades 10-12 |
+| Concepts | Standing waves, nodes, antinodes, microwaves, electromagnetic radiation |
+
+
+
+(demo49_subsec_introduction)=
 ## Introduction
 Why is there a turntable in a microwave? This seemingly simple question hides interesting physics. The dimensions of the microwave are chosen so that standing waves of microwave radiation occur. In the nodes, the food is not heated, and in the antinodes, the heating is maximal. To achieve somewhat even heating, the food must rotate. 
 
@@ -32,15 +30,18 @@ Hotspots shown with Papadums in the microwave. The type plate is enlarged.
 
 You can easily make the locations of the antinodes of the standing wave visible. With some microwaves, it is also possible to determine the speed of light. This demonstration shows that standing waves are not limited to sound waves or strings. Electromagnetic waves can also produce standing waves.
 
+(demo49_subsec_equipment)=
 ## Equipment
 - (Old) microwave
 - Unbaked papadums (available at well-stocked supermarkets)
 
+(demo49_subsec_preparation)=
 ## Preparation
 1. Remove the turntable from the microwave.
 2. Make a fitting plate out of cardboard.
 3. Place the unbaked papadums on the cardboard plate.
 
+(demo49_subsec_procedure)=
 ## Procedure
 Place the plate with papadums in the microwave and turn it on briefly. You will notice that the papadums become warm in certain spots. These spots are clearly visible because they 'bake' there. These are the hotspots of the microwave. In other places, the papadums will remain cold. The places where the papadums become warm are the antinodes of the standing wave in the microwave.
 
@@ -58,6 +59,7 @@ align: center
 Top view of the result with a measuring tape as a reference for scale.
 ```
 
+(demo49_subsec_physics-background)=
 ## Physics Background
 Standing electromagnetic waves are created in the microwave. In the antinodes of these waves, the food is heated. The distance between two antinodes is $\frac{1}{2} \lambda$. You can measure this distance and combine it with the specified frequency of the microwave radiation to estimate the speed of light.
 
@@ -65,6 +67,7 @@ Standing electromagnetic waves are created in the microwave. In the antinodes of
 There are other ways to determine the hotspots circulating on the internet, for example, with bread dough (which changes color in the hotspots) or chocolate (which melts in the hotspots).
 ```
 
+(demo49_subsec_follow-up)=
 ## Follow-up
 Different microwaves have different hotspot patterns. Could there be a correlation between the quality of the microwave and the distribution of the hotspots?
 

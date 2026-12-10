@@ -1,23 +1,20 @@
+---
+authors:
+  - Karel Langendonck
+---
+(demo58)=
 # Rotating cubes
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Karel Langendonck</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 10 and higher</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Angular velocity, orbital velocity, centripetal force</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Karel Langendonck |
+| Time | 10-30 minutes |
+| Age group | Grade 10 and higher |
+| Concepts | Angular velocity, orbital velocity, centripetal force |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,10 +28,12 @@
     </div>
 </div>
 
+(demo58_subsec_introduction)=
 ## Introduction
 Students often find concepts linked to circular motion difficult. Examples include the difference between orbital velocity and angular velocity and understanding the centripetal force. In this demonstration, you combine these concepts with the frictional force to create a situation where only one force provides the centripetal force. 
 
 
+(demo58_subsec_equipment)=
 ## Equipment
 - Turntable 
 - Cubes of not too large mass (e.g. LEGO bricks or DUPLO dolls)
@@ -50,9 +49,11 @@ name: fig:turntable
 The turntable with LEGO bricks
 ```
 
+(demo58_subsec_preparation)=
 ## Preparation
 Place a cube on the turntable of a record player, as shown in {numref}`Figure {number} <fig:turntable>`. LEGO bricks have been used as mass cubes in this setup. Determine the distance from the centre at which the cube will just slide when the turntable is turned on.
 
+(demo58_subsec_procedure)=
 ## Procedure
 1.	Place a cube at a not too large distance from the centre of the turntable and measure this distance $r$.
 2.	Turn on the turntable. If all goes well, the cube will remain on the turntable.
@@ -72,6 +73,7 @@ name: demo58_fig3
 A variation of the demo using a tuneable turntable.
 ```
 
+(demo58_subsec_physics-background)=
 ## Physics background
 Three forces act on the cube (see {numref}`Figure {number}<fig:force_balance>`): the gravitational force $F_G$, the normal force $F_N$ and the shear friction force $F_F$. At the moment the cube is on the turntable of the record player, it is the sliding friction force that provides the centripetal force. The following then applies:
 
@@ -110,6 +112,7 @@ From this expression, the directly proportional relationship between the static 
 - This experiment is not very exciting in its execution, so it is important to involve the students well in the execution and collection of the measurement results. You can then let the students calculate some things in between. 
 - Calculating the orbital period of the cube (and thus the orbital and angular velocity) will not be as simple and logical for all pupils. Pay explicit attention to this.
 ```
+(demo58_subsec_further-investigation)=
 ## Further investigation
 In the experiment, you can vary the orbital time (where a frequency of 78 rpm is also possible on certain types of turntables), the mass of the cube and the type of surface of the cube and/or turntable. This allows experimentation with a diversity of variables, which also makes the experiment suitable as a practical for students.
 One of the testers reports: On the same radius, you can apply different masses and compare whether the mass makes a difference. Is a larger mass more likely to be thrown off the turntable?

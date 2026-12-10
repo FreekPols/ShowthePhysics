@@ -1,25 +1,24 @@
+---
+authors:
+  - Wouter Spaan
+title: Shadow of a flame 1
+subtitle: Spectral lines
+---
+(demo33)=
 # Shadow of a flame 1
-<span style="font-size: 25px; color: gray;">Spectral lines</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 - 15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">16-18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">absorption spectra, emission spectra, formation of Fraunhofer lines, stellar atmospheres</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 5 - 15 minutes |
+| Age group | 16-18 |
+| Concepts | absorption spectra, emission spectra, formation of Fraunhofer lines, stellar atmospheres |
+
+
+
+(demo33_subsec_introduction)=
 ## Introduction
 This demonstration is highly suitable for clarifying the paradox surrounding the formation of absorption spectra: a gas indeed absorbs certain radiation, but then emits exactly the same wavelength. So how do the dark Fraunhofer lines arise? This demonstration clarifies that those lines arise due to scattering.
 
@@ -32,6 +31,7 @@ alt: a yellow flame made with Bunsen burner, shadow at the wall
 Scattering, emission, and resulting absorption are visible.
 ```
 
+(demo33_subsec_equipment)=
 ## Equipment
 * Sodium lamp
 * Bunsen burner
@@ -43,6 +43,7 @@ Scattering, emission, and resulting absorption are visible.
 Small amounts of sodium oxide and sodium peroxide can be formed. Both are irritating.
 ```
 
+(demo33_subsec_preparation)=
 ## Preparation
 The setup is best built during the lesson. This to emphasize the sequence of events: first emission, then absorption, then observation. Turn on the sodium lamp in advance or utilize the warm-up time by discussing why the lamp needs to warm up. The classroom should be darkened for maximum effect, but the phenomenon is also visible in a non-darkened classroom.
 
@@ -55,6 +56,7 @@ alt: the setup, left white screen, middle Bunsen burner, right sodium lamp.
 The setup: a sodium lamp, a blue flame, and a semi-translucent screen (a lab coat was used here).
 ```
 
+(demo33_subsec_procedure)=
 ## Procedure
 You explain the setup and places the screen between the flame and the class, completely obscuring the flame from view. It is intended that the students only see the shadow at first, without being able to observe the emission of the salt. Be mindful of reflective surfaces behind the flame (such as a whiteboard). By sprinkling table salt into the blue flame, you can make the flame cast a clear shadow.
 
@@ -77,11 +79,13 @@ alt: the shadow of the flame at the white screen
 The shadow on the other side of the screen.
 ```
 
+(demo33_subsec_physics-background)=
 ## Physics background
 The shadow arises because photons from the sodium lamp are scattered by the sodium in the flame. Photons are effectively absorbed by the sodium in the flame and then emitted again in a random direction. This causes the flame to be bright yellow in all directions. Only in the original direction of the photons are there fewer after the flame than before, while that effect does not occur for photons passing alongside the flame. We observe a shadow on the screen.
 
 Note that the emission spectrum you observe in the flame consists partly of a true emission spectrum, because an electron will recombine with the sodium ion. The other part is a scattering spectrum, due to the absorption and re-emission of light from the sodium lamp.
 
+(demo33_subsec_follow-up)=
 ## Follow-up
 With a spectroscope, you can measure that the emission line of the lamp is the same as the emission line of the flame with table salt.
 

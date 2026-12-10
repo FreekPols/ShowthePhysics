@@ -1,3 +1,8 @@
+---
+authors:
+  - Norbert van Veen and Freek Pols
+---
+(demo48)=
 # Alternating voltage across a lamp
 
 <span style="font-size: 25px; color: gray;">Quick computer measurements to measure alternating voltage and luminosity</span>
@@ -21,6 +26,7 @@
     </tr>
 </table>
 
+(demo48_subsec_introduction)=
 ## Introduction
 This demonstration shows the alternating voltage across a (incandescent-bicycle) lamp and the changing luminosity of the lamp. Is the frequency the same? Are the voltage and luminosity in phase? 
 
@@ -34,6 +40,7 @@ alt: the setup with light bulbs in series and a voltage meter
 The setup includes a voltage sensor (range -10 to 10 V) and a luminosity sensor.
 ```
 
+(demo48_subsec_equipment)=
 ## Equipment
 * Setup with lamp and AC power source
 * Incandescent lamp (6V)
@@ -52,6 +59,7 @@ alt: a setup with a incandescent lamp and a photodiode
 Optionally one can do measurement on a fluorescent light.
 ```
 
+(demo48_subsec_preparation)=
 ## Preparation
 Set up the apparatus as shown in {numref}`Figure {number}<demo48_fig1>`. Connect the voltage and luminosity sensors to your measurement device. Ensure the digital readings can be seen by all students. Test the luminosity sensor and adjust its distance from the lamp so that the measured luminosity is within the sensor's range. Set a trigger condition to enhance the display of both signals.
 
@@ -69,6 +77,7 @@ alt: the graphs in one diagram showing the applied and measured voltage. Frequen
 Two measurements in one diagram: the alternating voltage across the lamp and the luminosity of the lamp over time.
 ```
 
+(demo48_subsec_procedure)=
 ## Procedure
 1. Point to the fluorescent lights at the ceiling, and ask students to sketch a graph of luminosity versus time. Is it constant or does it alter as function of time?
 2. Determine the frequency of the light from the fluorescent lights using the light sensor. Do not explain the exact frequency yet; this will come later in the demonstration. If you have a tabletop set available, you can show how the luminosity changes as function of the position (the luminosity is far less at both ends of the lamp).
@@ -90,10 +99,8 @@ alt: oscilloscope showing the actual measurement
 Why is the measured frequency 100 Hz?
 ```
 
+(demo48_subsec_physics-background)=
 ## Physics background
 The alternating voltage from our power grid changes at 50 Hz (60Hz in the US), as does the alternating current. In each period, the voltage and current rise and fall twice. The direction of the current does not influence the lightning of an incandescent lamp. Therefore, the lamp's brightness fluctuates exactly twice as much. Students can quickly grasp this explanation, though they might not think of it on their own. Students have often the idea that light sources do not vary in intensity as they do not perceive this {cite}`Bacalla2013`.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

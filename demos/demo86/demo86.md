@@ -1,23 +1,20 @@
+---
+authors:
+  - Norbert van Veen
+---
+(demo86)=
 # Induction tubes
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-20 minutes </td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Induction, magnets, Lenz</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 10-20 minutes |
+| Age group | 14 - 18 |
+| Concepts | Induction, magnets, Lenz |
+
+
 
 ```{figure} demo86_figure4.jpg
 ---
@@ -28,6 +25,7 @@ name: demo86_fig4
 Measurement of the induced voltage using an oscilloscope.
 ```
 
+(demo86_subsec_introduction)=
 ## Introduction
 A magnet falling through a coil generates an induced voltage. In this demonstration, we observe a magnet falling through a plastic tube and an aluminum tube. Both tubes have the same number of identical coils arranged at equal intervals along the tube. We examine the measured induced voltage over time.
 
@@ -40,6 +38,7 @@ figclass: margin
 Setup with the aluminum tube on the left and the plastic tube on the right
 ```
 
+(demo86_subsec_equipment)=
 ## Equipment
 - Plastic tube and aluminum tube each with at least three identical coils evenly spaced around them 
 - Measurement device and software, or oscilloscope
@@ -48,11 +47,13 @@ Setup with the aluminum tube on the left and the plastic tube on the right
 - Bar magnet
 - Soft surface beneath the tube.
 
+(demo86_subsec_preparation)=
 ## Preparation
 Secure the tubes in the stands. Position the tubes perfectly vertically. Connect a voltage sensor ($\pm$ 10 V) to the coils around the plastic tube. Connect the sensor to your measurement device or oscilloscope. Set a trigger so that the measurement start when the magnet passes the first coil. For the aluminum tube, a voltage sensor ($\pm$ 500 mV) is more suitable. Set the voltage sensor to 0 V. 
 
 For the measurements of {numref}`Figure {number}<demo86_fig2>`, we used a sample rate of 1000 measurements per second, a trigger time of 0.1 s (trigger on the voltage sensor at 100 mV) and ran the measurement for a maximum of 1 s.
 
+(demo86_subsec_procedure)=
 ## Procedure
 Move a magnet through a coil and demonstrate that it generates a voltage. (Sketch the graph of one movement of a magnet through a coil on the board.) 
 
@@ -84,6 +85,7 @@ Most measurement software allow you to determine the value of the area in $V_s$.
 6. Repeat the experiment with the aluminum tube.
 7. A question to assess students' understanding: *What do you expect from the graph that will be measured?*
 
+(demo86_subsec_physics-background)=
 ## Physics background
 An approaching magnetic field induces a current in a coil so that the magnetic field induced by the coil opposes that of the approaching magnet (Lenz's Law). The coil creates an attracting magnetic field when the magnet moves away from the coil. Thus, the direction of the current in the coil windings changes.
 
@@ -98,5 +100,6 @@ Because the product of $N·ΔΦ$ is constant (the number of turns per coil is eq
 - If you take the absolute value of $U_{ind}$, then the change in $U_{ind}$ over time can be seen with only positive peaks. Then the increase in falling speed is clearly visible. You can potentially use this to determine the acceleration due to gravity.
 ```
 
+(demo86_subsec_follow-up)=
 ## Follow-up
 The demonstration [Does the magnet challenge gravity?](../demo16/demo16.md) provides a suitable follow up. 

@@ -1,24 +1,22 @@
+---
+authors:
+  - Leo te Brinke
+---
+(demo51)=
 # Cold radiation
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Leo te Brinke</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10+</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Thermal radiation, reflection and absorption, parabolic mirror, focal point</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Leo te Brinke |
+| Time | 15-30 minutes |
+| Age group | 10+ |
+| Concepts | Thermal radiation, reflection and absorption, parabolic mirror, focal point |
+
+
+
+(demo51_subsec_introduction)=
 ## Introduction
 Heat is - in popular terms - a form of energy. Its counterpart is ‘cold’. You can get rid of cold by adding heat. You can't get rid of heat by adding cold, although it might seem that way when you open a window in winter. In fact, heat escapes. Heat is 'something', cold is 'nothing'. 
 
@@ -29,6 +27,7 @@ A similar story applies to light and darkness: Gyro Gearloose, famous inventor f
 How does this apply to other forms of radiation? Thermal radiation is also called heat radiation: the 'warmer' an object, the more thermal radiation it emits. And cold radiation doesn’t exist. Right?
 After seeing this experiment, once demonstrated by David Jones on the German TV show *Kopf um Kopf*, you might start to doubt.
 
+(demo51_subsec_equipment)=
 ## Equipment
 * Two parabolic mirrors
 * A sensitive temperature sensor with a display
@@ -37,6 +36,7 @@ After seeing this experiment, once demonstrated by David Jones on the German TV 
 * A bright light for determining the focal points
 * *Optionally*, an infrared camera.
 
+(demo51_subsec_preparation)=
 ## Preparation
 1. Secure the two mirrors with their principal axes horizontally aligned at the same height.
 2. Place them facing each other and, if necessary, use a bright light and a piece of paper to locate the focal points; mark these in some way, for example with skewers.
@@ -66,6 +66,7 @@ name: demo51_fig2
 ---
 Left: The skewer marks the focal point; place the test tube with dry ice here. Right: The temperature sensor.
 ```
+(demo51_subsec_procedure)=
 ## Procedure
 
 If necessary, demonstrate that the two mirrors focus the light from a lamp placed at one focal point into the other focal point (you can also demonstrate how to find the focal points for the audience).
@@ -87,6 +88,7 @@ name: demo51_fig3
 A measurement with dry ice: at t = 0, the test tube is placed; it is removed at 80 seconds and put back at 180 seconds; after about 300 seconds, the dry ice had evaporated. The cooling and warming curves appear neatly exponential to the eye.
 ```
 
+(demo51_subsec_physics-background)=
 ## Physics background
 Even in an environment where heat conduction and convection are impossible, two objects at different temperatures will eventually reach the same temperature through radiation exchange. The warmer object emits more radiation than the cooler one; the latter thus receives more net radiation than it emits.
 Something similar happens here, via two mirrors with focal points A and B.
@@ -110,6 +112,7 @@ But with the mirrors placed as shown in the figure, with point B in one focal po
 As seen in {numref}`Figure {number} <demo51_fig1>` and {numref}`Figure {number} <demo51_fig2>`, we performed the experiment with two aluminum reflectors from old sun lamps, whose shape is far from parabolic. These also lack a clear focal point. We expect a more significant temperature drop with actual parabolic mirrors.
 ```
 
+(demo51_subsec_follow-up)=
 ## Follow-up
 If an infrared camera is available, the entire demonstration can also be 'photographed' thermally. The following photos support the above explanation, but they can also be used to argue for the existence of cold radiation. After all, the photos show that cold radiation converges at the focal point...
 

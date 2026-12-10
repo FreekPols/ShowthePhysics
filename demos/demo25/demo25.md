@@ -1,24 +1,22 @@
+---
+authors:
+  - Ed van den Berg
+title: "Feeling physics with your own body!"
+subtitle: Center of mass demonstrations
+---
+(demo25)=
 # Feeling physics with your own body!
-<span style="font-size: 25px; color: gray;">Center of mass demonstrations</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">6 and up (elementary and secondary)</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">center of mass, distribution of mass, stability</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Ed van den Berg |
+| Time | 10 minutes |
+| Age group | 6 and up (elementary and secondary) |
+| Concepts | center of mass, distribution of mass, stability |
+
+
 
 ```{figure} demo25_figure3.png
 ---
@@ -29,9 +27,11 @@ alt: students standing with heels against wall trying to pick up money in front 
 It is 'impossible' to pick up the money.
 ```
 
+(demo25_subsec_introduction)=
 ## Introduction
 Learning to recognize *physics in the everyday environment*, visualizing physics and “feeling” it with your own body, and then [thinking back-and-forth](../../Pedagogy/BackAndForthThinking.md) between phenomena and concepts, that is the object of this series of demonstrations. That is possible with a class of 30 students, but also with a conference room of 500 students and parents. And it is fun! 
 
+(demo25_subsec_equipment)=
 ## Equipment
 * A ruler of 1 m or just a stick
 * Various objects
@@ -39,9 +39,11 @@ Learning to recognize *physics in the everyday environment*, visualizing physics
 * Computer/beamer/powerpoint for some spectacular photo’s
 * A loaded backpack
 
+(demo25_subsec_preparation)=
 ## Preparation
 At the location (classroom or auditorium), think briefly about maximizing visibility and how to create just enough movement space for the participating audience. 
 
+(demo25_subsec_procedure)=
 ## Procedure
 The description is for a demo during an event with a large audience. For a demo in the classroom the teacher will include more interaction. 
 
@@ -65,9 +67,11 @@ But this is impossible, to pick up the banknote, the upper part of the body has 
 8.  Show the [photo of the child and the man on the see-saw](https://thenextweb.com/news/uk-tv-on-demand-service-seesaw-is-saved-at-the-death).
 - *Is this possible? Is something wrong? Using the center of mass concept or the law of moments of force, how can you explain?*
 
+(demo25_subsec_physics-background)=
 ## Physics background
 For definitions and background, see the physics textbooks. 
 
+(demo25_subsec_follow-up)=
 ## Follow-up
 There are many interesting phenomena around us which illustrate the power of the center of mass concept. Students could collect such examples like: 
 * A fishing heron has to stand such that the center of mass is above the toes. The long toes of some birds prevent them from tipping over. 

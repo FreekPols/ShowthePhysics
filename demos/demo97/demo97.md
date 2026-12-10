@@ -12,27 +12,21 @@ jupyter:
     name: python3
 ---
 
+(demo97)=
 # Radioactive decay - A simulation
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Maarten van Woerkom</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">one hour</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 11 and above</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">radiation, radioactive decay, half-life</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Maarten van Woerkom |
+| Time | one hour |
+| Age group | Grade 11 and above |
+| Concepts | radiation, radioactive decay, half-life |
+
+
+
+(demo97_subsec_introduction)=
 ## Introduction
 Radioactive decay is a statistical process. As the process of radioactive decay is difficult to imagine for students, this demonstration helps them to visualize it.
 
@@ -50,12 +44,15 @@ Remove the cubes with the red top and throw the other cubes back on the table. A
 
 You could also have removed the blocks with a blue top. Then it will take more throws before all cubes are removed. 
 
+(demo97_subsec_equipment)=
 ## Equipment
 For a good statistical approximation, an initial number of three hundred cubes is sufficient.
 
+(demo97_subsec_preparation)=
 ## Preparation
 Make the three hundred cubes by starting from a lath that has a square cross-section. You paint one side blue, two sides red. After sawing, three sides of the cubes are blank.
 
+(demo97_subsec_procedure)=
 ## Procedure
 * Count the initial number of cubes. You denote that number by $N(0)$. The letter $N$ stands for the Number of cubes remaining. The number 0 stands for thrown 0 times.
 * Throw all cubes for the first time. Remove all the cubes that were placed with the red side up. The number of cubes remaining is called $N(1)$.
@@ -75,10 +72,12 @@ $N(t)=N(0) (1/2)^{(t/τ)}$
 or rather:
 *The shape of the graph is very similar to that of the graphs of the counts of the remaining cubes.*
 
+(demo97_subsec_physics-background)=
 ## Physics background
 * For *cubes*, the number of cubes remaining depends on the number you start with as well as the probability that the red colour comes up;
 * For *atomic nuclei*, the number of times that remain depends on the number you start with as well as on the probability of a nucleus decaying. 
 
+(demo97_subsec_follow-up)=
 ## Follow-up
 In radioactive processes, a radioactive substance **A** decays into substance **B**. This was simulated by throwing the cubes (substance **A**). The red cubes (substance **B**) were taken away.
 It is quite possible that substance **B** is itself radioactive and decays to substance **C**. So **A** → **B** → **C**. So, on the one hand, the number of nuclei **B** increases due to decay of **A** and, on the other hand, the number of nuclei **B** decreases due to decay to **C**. If substance **C** is stable, the amount of **C** will only increase.

@@ -1,28 +1,28 @@
+---
+authors:
+  - Wouter Spaan
+title: "Who dares?"
+subtitle: Stable equilibrium using small bottles
+---
+(demo17)=
 # Who dares?
-<span style="font-size: 25px; color: gray;">Stable equilibrium using small bottles</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14+</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">(Stable) equilibrium, gravity, normal force, line of force</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 5 minutes |
+| Age group | 14+ |
+| Concepts | (Stable) equilibrium, gravity, normal force, line of force |
+
+
+
+(demo17_subsec_introduction)=
 ## Introduction
 This demonstration demonstrates the stability of an equilibrium when the center of mass is directly below its support. You can present this experiment as a challenge to the students, engaging them meaningfully. 
 
+(demo17_subsec_equipment)=
 ## Equipment
 * Flat bottle opener
 * Two bottles with crown cork caps
@@ -38,9 +38,11 @@ alt: a bottle hanging on an opener at the end of a table and a bottle standing o
 The setup. Who can drink the contents of the top bottle without touching the bottle opener or the bottom bottle?
 ``` 
 
+(demo17_subsec_preparation)=
 ## Preparation
 None, except gathering the equipment. The performance is more convincing if you prepare the set-up on the spot.
 
+(demo17_subsec_procedure)=
 ## Procedure
 While setting up the experiment, emphasize the importance of the upper bottle by very diligently placing it on top of the opener while demonstratively pushing the opener down. You could provide a cleaning cloth or a mop in plain sight, warning the students that whoever makes a mess should clean it himself.
 
@@ -61,5 +63,6 @@ If no student suggests the correct solution, you can play a little trick with yo
 This demonstration can provide a valuable introduction to the differences between a stable, an unstable and an indifferent equilibrium. You can show that the system is in stable equilibrium by pushing the bottle opener (without the top bottle, but with the lower bottle) towards the edge of the table. Right before it topples, it will tilt slightly until the shifted center of gravity is exactly under the edge of the table, which now constitutes the support point.
 ```
 
+(demo17_subsec_physics-background)=
 ## Physics background
 The center of gravity of the lower bottle is below the support, formed by the bottle opener. Therefore, the system is in equilibrium even without the top bottle. Depending on the (required) level of the students you can explain this more thoroughly by drawing the appropriate lines of action. The lines of action of the gravitational force and the normal force are exactly aligned. The line of action of the normal force will position itself ‘automatically’ in this exact configuration, which is possible whenever the center of gravity is below the supporting surface. In fact, the normal force probably consists of many small normal forces. Adding them correctly will result in one single resultant normal force with the described property.

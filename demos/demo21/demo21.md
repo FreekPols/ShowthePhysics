@@ -1,23 +1,20 @@
+---
+authors:
+  - Maarten van Woerkom
+---
+(demo21)=
 # Making Einstein young again 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Maarten van Woerkom</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 and up</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">object distance, image distance, focal length, thin lens formula </td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Maarten van Woerkom |
+| Time | 15 minutes |
+| Age group | 14 and up |
+| Concepts | object distance, image distance, focal length, thin lens formula |
+
+
 
 ```{figure} demo21_figure1.png
 ---
@@ -29,9 +26,11 @@ alt: a drawing; left old Einstein, right young Einstein
 Can we turn the old Einstein into the young one?
 ```
 
+(demo21_subsec_introduction)=
 ## Introduction
 With a clever use of the overhead projector we can make the old Einstein young again. This provides a nice conceptual exercise with the thin lens formula.
 
+(demo21_subsec_equipment)=
 ## Equipment
 * An overheadprojector (OHP)
 * A box (see instructions below)
@@ -61,6 +60,7 @@ alt: the same box in the classroom, projecting Einstein on the all.
 The projection that is created by the setup when placing old Einstein over young Einstein.
 ```
 
+(demo21_subsec_preparation)=
 ## Preparation
 Put the box on top of the overhead projector ({numref}`Figure {number} <demo21_fig2b>`). At the start adjust the overhead projector such that the old Einstein is on the screen.
 
@@ -73,6 +73,7 @@ alt: a schematic of how the physics with the lenses works.
 The old Einstein is on the screen; the young one appears by moving the white screen toward the OHP. Object distances are $o_1$ and $o_2$, and image distances are $i_1$ and $i_2$.
 ```
 
+(demo21_subsec_procedure)=
 ## Procedure
 1.	The old Einstein is projected on the screen. When you put the white carton on top of the fixed screen, one sees a sharp image of the old Einstein. However, when the white carton is moved in the direction of the OHP the old Einstein fades away and the young Einstein appears. When you have moved the carton 1 or 2 meters towards the OHP, then only the young Einstein appears.  Pay attention to details such as the “growth” of the hair of the moustache and the hair on the head.  
 
@@ -93,6 +94,7 @@ The old Einstein is on the screen, the young one appears when moving the OHP hea
 * Instead of Einstein one could also use the head of a colleague in the school, but then you need an expert drawer of portraits. 
 ```
 
+(demo21_subsec_physics-background)=
 ## Physics background
 1.	You start with object distance $O_1$ and image distance $I_1$. When moving the white carton towards the projector, the image distance becomes smaller: $I_2$. But with a smaller image distance, the object distance becomes greater: $O_2$. At that distance is the transparency with the young Einstein which now shows well defined on the screen. Because of the small “depth of field” of the lens, the old head is not visible anymore, unless the height of the box is too small.  
 

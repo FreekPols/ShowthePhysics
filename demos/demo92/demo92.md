@@ -1,23 +1,20 @@
+---
+authors:
+  - Peter Dekkers
+---
+(demo92)=
 # On a roll
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">30-50 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 10</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">potential and kinetic energy, moment of inertia, translational energy</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 30-50 minutes |
+| Age group | Grade 10 |
+| Concepts | potential and kinetic energy, moment of inertia, translational energy |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,6 +28,7 @@
     </div>
 </div>
 
+(demo92_subsec_introduction)=
 ## Introduction
 If you let a bunch of different round objects roll down a slope, some will be faster than others. Careful study will show that the mass and size do not matter, but the shape does. This is difficult to understand or infer from observations. However the observations can encourage students to propose systematic investigations to establish which objects roll faster. In this demonstration, the teacher can help students develop skills in planning of an investigation as well as systematic collection, representation and interpretation of data. The test is inspired by a question in an old old televised science quiz: if you let a boiled and a raw egg roll down a slope simultaneously, which will arrive at the bottom first? 
 
@@ -45,6 +43,7 @@ Which rolling object reaches the bottom first?
 
 This demonstration has been published in the Dutch magazine for science teachers {cite:t}`dekkers1999drogen`.
 
+(demo92_subsec_equipment)=
 ## Equipment
 * A variety of objects that can roll. 
 * Long wide board (with edges if possible); 
@@ -55,6 +54,7 @@ This demonstration has been published in the Dutch magazine for science teachers
 * Ruler\
 Ideally: include among the objects solid and hollow cylinders and spheres of equal size but different mass, and of the same material but different size (e.g. practical sets for density measurements).
 
+(demo92_subsec_preparation)=
 ## Preparation
 Turn the board and tripods into a slope, make it easily visible for all, place the block at the top and the cushion at the bottom. Place round objects of varying mass, size and shape at the top of the slope, against the block, side by side. 
 Practice pulling away from the block so that all objects start rolling at the same time.
@@ -85,6 +85,7 @@ alt: three cilinders, one without center core
 The materials as used in the video.
 ```
 
+(demo92_subsec_procedure)=
 ## Procedure
 **Predict** The class probably already knows, that all objects fall equally fast. But does the same apply to rolling objects? Explain that you are going to remove the block so that all objects start at the same time in rolling down. Will they all stay next to each other? Will some roll faster? If so, which will be faster and why? 
 
@@ -108,6 +109,7 @@ Some suggestions:
 
 **Explain** Discuss which of the predictions turned out to be correct and which were not. Evaluate the explanations given. If necessary, explain how physicists explain the phenomena.
 
+(demo92_subsec_physics-background)=
 ## Physics background
 When rolling down a slope, potential energy is converted into kinetic energy which is partly translational, partly rotational energy, and satisfies the equation: 
 
@@ -132,6 +134,7 @@ In short: the speed at a given height, i.e. also the average speed after descent
 |Solid cylinder|1/2|
 |Hollow cylinder|1|
 
+(demo92_subsec_follow-up)=
 ## Follow-up
 There are practical sets that contain, for example, a hollow and full cylinder of equal mass and radius. You could verify some of the values in the table with that. But here theory is less important than systematic measurement, and coming up with an approach for it. 
 
@@ -139,7 +142,4 @@ There are practical sets that contain, for example, a hollow and full cylinder o
 Using material from a density practice set, it can be plausibly demonstrated that, successively, mass, material and radius do not affect the rolling time in the case of solid cylinders. A visit to a local hardware store may yield additional useful material. 
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

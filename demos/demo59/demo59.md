@@ -1,5 +1,11 @@
+---
+authors:
+  - Kirsten Stadermann
+title: "Crookes' radiometer"
+subtitle: "Not colliding photons but ... crawling gas molecules"
+---
+(demo59)=
 # Crookes' radiometer
-<span style="font-size: 25px; color: gray;">Not colliding photons but ... crawling gas molecules</span> 
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
     <tr style="background-color: var(--background-color);">  
@@ -28,9 +34,11 @@
     </div>
 </div>
 
+(demo59_subsec_introduction)=
 ## Introduction
 A Crookes radiometer, or light mill, can be found in many physics cabinets. If you put it in front of the window it will start to spin, but what makes it do that? Turn this beautiful phenomenon into a research project showing how science works.
 
+(demo59_subsec_equipment)=
 ## Equipment
 - A light mill 
 - Sunlight
@@ -47,9 +55,11 @@ align: center
 A radiometer from Crookes
 ```
 
+(demo59_subsec_preparation)=
 ## Preparation
 Have all materials in reach.
 
+(demo59_subsec_procedure)=
 ## Procedure
 1.	Demonstrate that the mill turns as soon as it hits the sunlight.
 2.	In pairs, write what a reasoned explanation (= hypothesis) for this phenomenon is. 
@@ -62,6 +72,7 @@ Have all materials in reach.
 6.	If necessary, give as homework assignment to search for explanations on the internet. There are lots of different explanations available! We came across many explanations that don't make sense. You can discuss: "How do ideas stay alive, how do they die, or don't they die? How does this link to science and science communication? Moreover, did we check all possible explanations? Are we really sure now what causes the radiometer to spin?"
 7.	A question that can be asked to check students' understanding: *Why is the light mill inside the glass sphere with low air pressure? Wouldn't it work much better with more air, because then more molecules collide with the fins?*
 
+(demo59_subsec_physics-background)=
 ## Physics background
 Possible outcome of the investigation using the proposed table.
 | **Experiment**                                                       | **Observation**                                                                                                   | **Interpretation/conclusion**                                                                                                         |
@@ -84,7 +95,4 @@ This, however, this is not the latest state of science: The currently accepted e
 * The English-language explanation on <a href="https://en.wikipedia.org/wiki/Crookes_radiometer" target="_blank">Wikipedia</a> (Crookes radiometer) shows the whole history of the different possible explanations.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

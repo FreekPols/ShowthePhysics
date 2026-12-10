@@ -1,24 +1,22 @@
+---
+authors:
+  - Freek Pols
+---
+(demo03)=
 # Light in darkness
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Freek Pols</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Light, light matter interaction</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Freek Pols |
+| Time | 15-20 minutes |
+| Age group | 12 - 18 |
+| Concepts | Light, light matter interaction |
+
+
+
+(demo03_subsec_introduction)=
 ## Introduction
 What is light? Why is it dark at night while there are so many stars? Why do we (not) see objects? These are relevant questions that we can ask ourselves. But these are also interesting questions from a physics perspective. This demo, adapted from {cite:t}`demircioglu2019`, lets students consider answers to these questions in an inquisitive way.
 
@@ -34,6 +32,7 @@ What is light? Why is it dark at night while there are so many stars? Why do we 
     </div>
 </div>
 
+(demo03_subsec_equipment)=
 ## Equipment
 * Laser
 * Vacuum pump & bell jar
@@ -41,6 +40,7 @@ What is light? Why is it dark at night while there are so many stars? Why do we 
 * Lightning matches
 * Candle
 
+(demo03_subsec_preparation)=
 ## Preparation
 Light the candle and put it under the vacuum bell jar so that smoke is trapped beneath it. Make sure there is enough smoke! The smoke will make the laser beam visible, see {numref}`Figure {number}<demo3_fig1>`. Darken the classroom but leave the lights on.
 
@@ -54,6 +54,7 @@ alt: left laser, center a vacuum bell jar.
 The setup consisting of a laser, a vacuum bell jar and a small candle for smoke.
 ```
 
+(demo03_subsec_procedure)=
 ## Procedure
 Start the demo with asking the broad question *why it is dark at night even with so many stars? If there are countless stars, would the sky not be bright at night as well?* Explain that the vacuum bell jar can be used as a model for the universe: there are hardly any particles in space. Moreover, we can regard the laser as a star.
  
@@ -78,13 +79,11 @@ alt: only two laser spots, at the corner of the jar, are visible
 When the bell jar gets more and more vacuum, the light intensity of the laser beam is less until it is not visible at all anymore.
 ```
 
+(demo03_subsec_physics-background)=
 ## Physics background
 To see objects, there needs to be a light-matter interaction. Because the universe is almost entirely empty (vacuum), there are hardly any interactions. The light that we see at night is directly coming from the stars. Many light beams 'miss' the earth and will never be observed. There are some exemptions of the light-matter interactions: The moon does not produce light itself but reflects the light coming from the sun. 
 
+(demo03_subsec_follow-up)=
 ## Follow-up
 One can discuss the many fights in science fiction movies such as Star Wars. Fazers are being shot, resulting in a visible laser beam. What would you see on earth? And in space?
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

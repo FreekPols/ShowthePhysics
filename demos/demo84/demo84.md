@@ -1,23 +1,20 @@
+---
+authors:
+  - Wouter Spaan
+---
+(demo84)=
 # Lorentz force on charged particles
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)"> Wouter Spaan</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 - 15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Lorentz, Force, Magnetic field, charge</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Wouter Spaan |
+| Time | 10 - 15 minutes |
+| Age group | 12 - 18 |
+| Concepts | Lorentz, Force, Magnetic field, charge |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,9 +28,11 @@
     </div>
 </div>
 
+(demo84_subsec_introduction)=
 ## Introduction
 The Lorentz force on charged particles is more abstract and difficult to visualize than the Lorentz force on a current-carrying wire. In this demonstration, the Lorentz force on ions in a solution is made visible. The Lorentz force is already known, so students can engage in robust [thinking-back-and-forth](../../Pedagogy/BackAndForthThinking.md) in this situation.
 
+(demo84_subsec_equipment)=
 ## Equipment
 - Tank with a layer of saline solution about one centimeter deep
 - Food coloring
@@ -42,6 +41,7 @@ The Lorentz force on charged particles is more abstract and difficult to visuali
 - 2 disk magnets
 - Camera for visibility
 
+(demo84_subsec_preparation)=
 ## Preparation
 Set up the arrangement without the dye (see {numref}`Figure {number} <demo84_fig1>`) and let it rest for over a minute. Add the dye just before turning on the power. A camera enhances visibility.
 
@@ -54,6 +54,7 @@ name: demo84_fig1
 Setup with a salt solution in an aquarium tank with two electrodes connected to a DC power source. Two disk magnets are placed under the aquarium. The dye is located directly above the magnets. No current is flowing yet.
 ```
 
+(demo84_subsec_procedure)=
 ## Procedure
 First, explain the setup and ask a question to check if the students understand the setup. In which direction will the current flow shortly? Emphasize that both positive Na+ ions and negative Cl- ions are present in the solution.
 
@@ -86,6 +87,7 @@ To assess students' understanding you can provide a sketch of the result and ask
     </div>
 </div>
 
+(demo84_subsec_physics-background)=
 ## Physics background
 ```{figure} demo84_figure3.png
 ---

@@ -1,23 +1,20 @@
+---
+authors:
+  - Freek Pols
+---
+(demo68)=
 # Colliding with Newton's third law 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Freek Pols</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">16 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Force, Newton's third law, IOLab</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Freek Pols |
+| Time | 15-20 minutes |
+| Age group | 16 - 18 |
+| Concepts | Force, Newton's third law, IOLab |
+
+
 
 ```{figure} demo68_figure1.jpg
 ---
@@ -28,6 +25,7 @@ name: demo68_fig1
 Two carts colliding. Forces acted upon by each of the carts is measured.
 ```
 
+(demo68_subsec_introduction)=
 ## Introduction
 Students find Newton's third law difficult to grasp, as it is counterintuitive. This demonstration specifically addresses that aspect: in collisions, there are force pairs, where forces are equal (independent of masses) but opposite in direction. We use two didactic principles in this demonstration: think-pair-share and then P(E)OE. 
 
@@ -41,6 +39,7 @@ The forces on the IOlabs are equal in magnitude but opposite in direction. These
 
 Three Dutch physics teachers have reported on this demonstration in the Dutch Magazine for Science Teachers {cite:p}`Dekkers2024`.
 
+(demo68_subsec_equipment)=
 ## Equipment
 - 2 IOlabs
 - Mass
@@ -61,11 +60,13 @@ Information about using the IOLab can be found here: <a href="https://www.iolab.
     </div>
 </div>
 
+(demo68_subsec_preparation)=
 ## Preparation
 Ensure that you are familiar with the IOlab, that you can read out sensors, and start and stop a measurement. Connect the spring to one of the IOlabs and attach the ring to the other, see {numref}`Figure {number} <demo68_fig1>`. Create a track so that the motion of the IOlabs before and after the collision remains linear. The IOlab tends to go around the corner during collisions.
 
 For the second part of demo, attach a weight to one of the IOlabs. Affix it with double-sided tape. 
 
+(demo68_subsec_procedure)=
 ## Procedure
 1. Explain what happens in this demo: one of the carts will be pushed, released and then collides with the other cart. The forces exerted by the carts (as function of time) are measured and displayed in a graph. Demonstrate the operation of the force sensor by compressing the spring while the measurement is running. 
 2. Let students **predict** how the two ($F$,$t$) graphs will look. Let them specify specific points in the graph without giving away too much in the explanation about what might be important points. An alternative is to show a number of ($F$,$t$) graphs and let the students choose and justify their choice (think). 
@@ -94,10 +95,7 @@ align: center
 The car pushes the truck to the nearest garage.
 ```
 
+(demo68_subsec_physics-background)=
 ## Physics background
 Forces always come in pairs. Newton's third law provides an even more precise description of those pairs: the magnitudes of the forces are equal and the directions are opposite. Summarized in a formula: $F_{1→2}=-F_{2→1}$.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

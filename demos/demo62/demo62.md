@@ -12,6 +12,7 @@ jupyter:
     name: python3
 ---
 
+(demo62)=
 # Speed of light in a liquid
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
@@ -29,6 +30,7 @@ jupyter:
     </tr>
 </table>
 
+(demo62_subsec_introduction)=
 ## Introduction
 Modern smartphones have a LiDAR sensor. This sensor allows you to measure the distance to objects. The LiDAR sensor is designed to measure only in air. As the speed of light in a transparent substance is slightly different than the speed of light in air, the measured distance is different. You can use this 'measurement error' to determine the speed of light in a transparent liquid.
 
@@ -43,6 +45,7 @@ The LiDar used in this experiment.\
  *right:* Screenshot of LiDAR app.
 ```
 
+(demo62_subsec_materials-needed)=
 ## Materials Needed
 - Smartphone with LiDAR sensor (iPhone 12 or higher) and a LiDAR app (phyphox) or the app LiDAR pointer
 - Tripod
@@ -50,11 +53,13 @@ The LiDar used in this experiment.\
 - Liquid (e.g. water)
 - Tape measure
 
+(demo62_subsec_preparation)=
 ## Preparation
 1. Place the phone in the tripod above the table. Ensure that the phone is perfectly horizontal. This can be checked with an app that indicates the tilt. 
 2. Place a pan directly under the phone's LiDAR sensor (see {numref}`Figure {number}<demo62_fig1>` at the right). Make sure the LiDAR sensor is aimed directly at the center of the pan. 
 3. Verify the distance from the phone to the bottom of the pan using a tape measure.
 
+(demo62_subsec_procedure)=
 ## Procedure
 1. Provide some explanation about the operation of echo and sonar. Explain that this also works with invisible laser light, such as used in <a href="https://en.wikipedia.org/wiki/Lidar_traffic_enforcement" target="_blank">speed limit enforcement</a>.
 2. Explain the demonstration. Indicate that you will perform a distance measurement with a phone with and without water.
@@ -80,6 +85,7 @@ name: demo62_fig2
 S1 is the actual distance between the phone and the bottom of the pan, S2 is the distance between the phone and the water surface. S3 is the water depth. S4 is the distance measured by the app.
 ```
 
+(demo62_subsec_physics-background)=
 ## Physics background
 LiDAR is a technology that determines the distance to an object or surface with laser pulses and works on the same principle as radar. The LiDAR sensor determines the distance to the object or surface by measuring the time elapsed between sending a pulse and receiving a reflection of that pulse: 
 
@@ -112,10 +118,7 @@ The experimental setup
 - Depending on the power of the LiDAR sensor, the water depth cannot be too great. There will be a power loss; maintain a depth between 5-8 cm.
 - Ensure the phone is securely fastened, as it may fall into the water.
 ```
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+
 
 ```python tags=["init"]
 import numpy as np
@@ -138,6 +141,7 @@ c_water = s3/t_water
 print("The speed of light in water is:", c_water*1e-8, "*10^8 m/s")
 ```
 
+(demo62_subsec_python-data-analysis-example)=
 ## Python data-analysis example
 The code cell below shows a full data-analysis with some of the measurements as collected by Norbert van Veen. We introduced a systematic error as it could easily be that one of the measurements (for instance the distance determined without water) has a small measurement error.
 

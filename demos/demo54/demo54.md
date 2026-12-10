@@ -1,23 +1,20 @@
+---
+authors:
+  - Paul Hupkens and Ed van den Berg
+---
+(demo54)=
 # Boiling without heating in a vacuum
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Paul Hupkens and Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 8-12</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Air pressure, pressure-volume relationship, air pressure-boiling point relationship</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Paul Hupkens and Ed van den Berg |
+| Time | 15 minutes |
+| Age group | Grade 8-12 |
+| Concepts | Air pressure, pressure-volume relationship, air pressure-boiling point relationship |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,9 +28,11 @@
     </div>
 </div>
 
+(demo54_subsec_introduction)=
 ## Introduction
 Expanding shaving cream or balloons, boiling water without heat supply, and more possibilities with the vacuum bell jar.
 
+(demo54_subsec_equipment)=
 ## Equipment  
 - Bell jar with vacuum pump
 - Balloon
@@ -53,9 +52,11 @@ name: demo54_fig3
 Inflating a balloon and a sponge under the bell jar.
 ```
 
+(demo54_subsec_preparation)=
 ## Preparation 
 Set up all materials. Pre-inflate the balloon a little and tie it off.
 
+(demo54_subsec_procedure)=
 ## Procedure
 1. *I have a cylinder here and will put some shaving cream in it. Next, we will start vacuuming out the air. What will happen to the shaving cream? Write down your prediction and explain your reasoning* (predict-explain).
 2. Perform the demonstration: the shaving cream swells up. *Explain why!* (observe-explain). Air is trapped in closed pockets within the shaving cream. As the air pressure outside the cream decreases, these pockets of air expand until the air pressure inside and outside the pockets is equal.
@@ -81,6 +82,7 @@ Boiling water at room temperature under the bell jar
 7. Finally, place a slightly inflated balloon and a sponge under the bell jar, see {numref}`Figure {number}<demo54_fig3>`, and ask students to predict what will happen to both. Will the balloon get bigger, smaller, or stay the same? Why? Will the sponge get bigger, smaller, or stay the same? Why? Perhaps place a wager.
 8. Predictions might be well-reasoned, such as the sponge swelling because air pockets inside it expand. This turns out not to happen—the conclusion being that the air within the sponge can freely move out.
 
+(demo54_subsec_physics-background)=
 ## Physics background  
 With shaving cream, we are dealing with trapped air pockets that expand when the pressure outside the shaving cream decreases. 
 
@@ -91,7 +93,3 @@ With water, we revisit what boiling is exactly. Normally, the air pressure in bu
 - Demonstrating boiling at a lower temperature can also be done by boiling water in a flask, immediately turning off the heat, sealing the flask with a rubber stopper and thermometer in the stopper, and then inverting it and pouring cold water over it. The reduced pressure brings the water to a boil again at a temperature below 100 degrees.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

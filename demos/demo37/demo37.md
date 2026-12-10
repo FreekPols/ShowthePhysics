@@ -12,33 +12,24 @@ jupyter:
     name: python3
 ---
 
+(demo37)=
 # Boyle's law 
 
 <span style="font-size: 25px; color: gray;">How do you verify a physical law?</span>
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen and Ed van den Berg</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14+</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Boyle's Law, volume, pressure</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Skills:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Designing experiment setup, identifying deviations, adjusting model</td>
-    </tr>
-</table>
 
+
+| Property | Value |
+| --- | --- |
+| Author | Norbert van Veen and Ed van den Berg |
+| Time | 10-20 minutes |
+| Age group | 14+ |
+| Concepts | Boyle's Law, volume, pressure |
+| Skills | Designing experiment setup, identifying deviations, adjusting model |
+
+
+
+(demo37_subsec_introduction)=
 ## Introduction
 Experimentally verifying a formula might seem trivial, but when you ask students in a concrete case - such as Boyle's Law - how to do it, problems arise. What do you want to measure? How do you measure it? When do you consider results to sufficiently match theory? With Boyle's law, results often don't align. Where does it go wrong? This demonstration lets students consider what goes wrong and how to adapt the model to compensate for incorrect assumptions.
 
@@ -52,11 +43,13 @@ alt: the setup, a syringe connected to a pressure sensor.
 The experimental setup, with a syringe and a pressure sensor.
 ```
 
+(demo37_subsec_equipment)=
 ## Equipment
 * Setup with a syringe
 * A pressure sensor
 * Measurement software (here we use Coach7)
 
+(demo37_subsec_preparation)=
 ## Preparation
 Set up the apparatus as shown in {numref}`Figure {number} <demo37_fig1>`. Connect the pressure sensor to an interface and start the measurement program. Record both volume and pressure (at least eight different readings). 
 
@@ -67,6 +60,7 @@ Below we have our measurements, you can run the code cell (and insert your measu
 
 Especially take measurements at smaller volumes (higher pressures) since this is where issues with residual volume manifest. 
 
+(demo37_subsec_procedure)=
 ## Procedure
 1.	Draw a closed volume of gas on the board (circle or square). *What happens to the pressure if we decrease the volume?* Students will likely have little trouble with this question.
 2.	*But how does it work exactly? Can we capture this process in some sort of formula? Boyle posited* $p \cdot V = \mathrm{constant}$, *or for two situations:* $p_1 \cdot V_1 = p_2 \cdot V_2$. *What do you need to do to see if such a theoretical formula aligns with reality? How could you do that?* (very brief student discussion in pairs).
@@ -184,6 +178,7 @@ plt.show()
 
 ```
 
+(demo37_subsec_physics-background)=
 ## Physics background
 The pressure and volume of a closed quantity of ideal gas behave according to Boyle's Law. Due to the residual volume of the hose and the pressure sensor, the hyperbola of the measurements will deviate slightly from the volume that is read from the syringe. If we call the residual volume $\Delta V$, then Boyle's Law can be written as:
 
@@ -219,12 +214,10 @@ plt.grid()
 plt.show()
 ```
 
+(demo37_subsec_follow-up)=
 ## Follow-up
 What influence does a lower or higher temperature have on gas pressure measurements?
 
 The graphical model also shows the Van der Waals gas model. Plot this graph alongside Boyle's law and ask students to explain how the differences arise. At what pressures does Boyle's law deviate from Van der Waals' gas law?
 
-## References
-```{bibliography}
-:filter: docname in docnames
-``` 
+ 

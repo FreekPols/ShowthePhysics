@@ -1,3 +1,8 @@
+---
+authors:
+  - Kirsten Stadermann
+---
+(demo60)=
 # Flamecooler
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
@@ -27,14 +32,17 @@
     </div>
 </div>
 
+(demo60_subsec_introduction)=
 ## Introduction
 A burning candle is an everyday phenomenon, but the physical and chemical effects that contribute to the burning are complex. This demonstration is suitable for developing your students' physical reasoning. Without complicated equipment, you show a surprising phenomenon. Why does the flame of a candle disappear?
 
+(demo60_subsec_materials-needed)=
 ## Materials Needed
 - Approximately 20 cm long, thick (Ø 1 to 2 mm) uninsulated copper wire
 - Candle
 - Lighter or matches
 
+(demo60_subsec_preparation)=
 ## Preparation
 Make a 1-2 cm long spiral from the copper wire by wrapping it around a pencil. The coils should not be too tight together, otherwise, you won't see the flame, but if the coils are too far apart, the effect is lessened. Test in advance!
 
@@ -46,6 +54,7 @@ align: center
 The visible flame of a candle disappears near a copper spiral.
 ```
 
+(demo60_subsec_procedure)=
 ## Procedure
 Depending on the candle and the spiral, the experiment will be slightly different for everyone. Proper observation is therefore important.
 1. Light the candle. 
@@ -56,12 +65,15 @@ Depending on the candle and the spiral, the experiment will be slightly differen
 5. Collect the answers and ask for a substantiation of their hypotheses. This way, students learn to make connections between physical concepts and their own experiences. Do not reject any explanation. 
     - A question to check students' understanding: *Think of an experiment to test your hypothesis.*
 
+(demo60_subsec_physics-background)=
 ## Physics background
+(demo60_subsec_for-age-10-12:)=
 ### For age 10-12:
 Briefly: three things are needed for burning: fuel, oxygen, and a sufficiently high temperature. If you remove one of these things, the combustion stops. Here, you lower the temperature.
 
 More extensively: To keep a candle burning, the wax must be in a gaseous state. You can show that solid wax does not burn. To burn gaseous wax with oxygen, a certain temperature is needed. Copper is a much better heat conductor than air. The copper spiral ensures that the temperature of the gaseous wax drops below that ignition temperature. The flame goes out. The gaseous wax still rises through the spiral, so there is enough fuel. You can relight this fuel above the spiral.
 
+(demo60_subsec_for-age-16-18:)=
 ### For age 16-18:
 For combustion, activation energy (heat) is needed. A burning candle provides this energy itself since it is an exothermic process. If you now hold the copper spiral in the flame, the released energy is dissipated so that the heat is no longer available as activation energy. The flame goes out.
 

@@ -1,23 +1,20 @@
+---
+authors:
+  - Maarten van Woerkom
+---
+(demo32)=
 # Two springs, series or parallel?
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Maarten van Woerkom</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15+</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">elongation, spring constant, series, parallel</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Maarten van Woerkom |
+| Time | 20 minutes |
+| Age group | 15+ |
+| Concepts | elongation, spring constant, series, parallel |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,6 +28,7 @@
     </div>
 </div>
 
+(demo32_subsec_introduction)=
 ## Introduction
 A block is hung from a set of two springs. See the left half of the drawing.
 The springs are connected by a 'hook'. Next to (or through) the springs hang two strings. The strings hang slack.
@@ -66,17 +64,20 @@ alt: a close up of the hook connecting the springs and wires
 The two springs connected with a hook.
 ```
 
+(demo32_subsec_equipment)=
 ## Equipment
 * Two slack springs with an unloaded length of at least 12 cm. The springs must be slack because they need to stretch considerably under the given load. 
 * A block of over 100 grams
 * (colored) strings
 * A hook (for instance a paperclip bent into a hook shape)
 
+(demo32_subsec_preparation)=
 ## Preparation
 The setup requires careful preparation. The strings should hang slack in the initial setup but should still be as short as possible. 
 
 
 
+(demo32_subsec_procedure)=
 ## Procedure
 Show and discuss the setup extensively; it may be confusing at first. If necessary, show the right half of the drawing as well.
 
@@ -86,6 +87,7 @@ The question is: *What happens to the block when the hook is cut with pliers?*\
     C. The block falls to the ground.\
     D. The block hangs higher.
 
+(demo32_subsec_physics-background)=
 ## Physics background
 In the initial state, the springs are connected in series. If the spring constant of one spring is $C$, then the spring constant of the series-connected springs is $\frac{1}{2} C$. For example, with a block, there is an elongation of 20 cm.
 In the final state, the springs are connected in parallel. The spring constant is now $2C$. So, four times larger. The total elongation of each spring is now 5 cm. Therefore, the block now hangs 15 cm higher.
@@ -109,7 +111,3 @@ The block will move up as the two springs are now parallel rather than in series
 Maarten van Woerkom once did the demonstration at his workplace during a reception for the farewell of a technician. It went excellently. Hardly anyone predicted correctly what would happen. Afterward, several people came to discuss. One person said: something like this should happen at every reception! Maarten felt rewarded for endless experimenting.
 ```
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```

@@ -130,7 +130,4 @@ Especially for those who command Dutch: For more engaging and often philosophica
 
 And if you want to talk to your students about stereotypes (Why do so many people think science is mainly for white men?), <a href="https://www.nieuwezijds.nl/boek/ongekend/auteur/" target="_blank">Margriet van der Heijden's book "Ongekend"</a> gives fascinating insights into how women were often systematically opposed and how their important contributions to science were forgotten.
 
-## References
-```{bibliography}
-:filter: docname in docnames
-```
+

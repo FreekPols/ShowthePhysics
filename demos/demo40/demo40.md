@@ -1,23 +1,20 @@
+---
+authors:
+  - Peter Dekkers
+---
+(demo40)=
 # The returning can
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5-15 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14 - 18</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Torque, spring energy, kinetic energy, equilibrium</td>
-    </tr>
-</table>
+
+
+| Property | Value |
+| --- | --- |
+| Author | Peter Dekkers |
+| Time | 5-15 minutes |
+| Age group | 14 - 18 |
+| Concepts | Torque, spring energy, kinetic energy, equilibrium |
+
+
 
 <div style="display: flex; justify-content: center;">
     <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
@@ -31,9 +28,11 @@
     </div>
 </div>
 
+(demo40_subsec_introduction)=
 ## Introduction
 This demonstration is meant to evoke fascination and amazement while simultaneously illustrating aspects of [nature of science](../../Pedagogy/Nos.md). Physics in school may seem like a subject where all the answers are already known, and where imagination or creativity have little relevance. But in this 'black box' demonstration, it's about the suggestions, ideas, and solutions that the students come up with. The correct answer is less important.
 
+(demo40_subsec_equipment)=
 ## Equipment
 * Empty can with opaque lid; 
 * Some rubber bands; 
@@ -50,6 +49,7 @@ alt: a large can, an elastic band at the side can be seen
 This can comes back when rolled away.
 ```
 
+(demo40_subsec_preparation)=
 ## Preparation
 * Punch two holes about ½ cm apart in the center of the lid and also in the center of the bottom of the can.
 * Cut one or two rubber bands, thread them through the holes, and tie them tightly to create a taut elastic ring: see {numref}`Figure {number} <demo40_fig2>`.
@@ -69,6 +69,7 @@ Inside of the can: schematic.
 * Test your setup by carefully but firmly rolling the can away. It should roll a few meters, then stop and return.
 * If needed, try it with a smaller or larger weight and a tighter or looser elastic band until you get the optimal effect. Make sure the weight is hanging in the middle of the can. In the shown example {numref}`Figure {number} <demo40_fig1>`, the weight is the heaviest cap from my socket wrench set.
 
+(demo40_subsec_procedure)=
 ## Procedure
 Roll the can forward on a horizontal, smooth surface. Catch it upon return. Repeat this a few times. Also, start from the other end to show that there is no slope to cause the rolling back. Or use a spirit level to show the floor is level if your students are as critical as those of tester Karin Zeeuwen: standing at the other end doesn't prove anything "because then you also turn the can around."
 
@@ -96,6 +97,7 @@ alt: the schematic illustrating how torque provides the explanation of the can r
 Explanation - torque explains the return.
 ```
 
+(demo40_subsec_physics-background)=
 ## Physics background
 Inside the can an elastic band is suspended with a weight attached to one side (on the left in {numref}`Figure {number} <demo40_fig3>`). When rolling the can forward, the two sides of the elastic band wind up around each other because the weight doesn't rotate along but remains hanging in the middle. The elastic band tightens, causing the weight to be pulled upward and backward. When the can reaches the farthest point, the elastic band is wound up, and the weight hangs behind the point where the can touches the ground (on the right in {numref}`Figure {number} <demo40_fig3>`). This creates a backward torque relative to that pivot point. Thus, the can begins to roll back.
 
@@ -105,5 +107,6 @@ If you don't catch the can, this process repeats in the opposite direction. If y
 Store the can for reuse. Releasing the tension from the elastic band slows its deterioration.
 ```
 
+(demo40_subsec_follow-up)=
 ## Follow-up
 Possible homework assignment before discussing the actual solution: try by yourself or as a group to make a can that rolls back on its own. It's advisable to provide cans with holes for that.
