@@ -7,9 +7,7 @@ subtitle: Kinetic versus static friction
 (demo14)=
 # Stick-slip motion
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ineke Frederik |
 | Time | 15 minutes |
@@ -18,17 +16,8 @@ subtitle: Kinetic versus static friction
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/8SAOsvKrJk8"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/8SAOsvKrJk8
+```
 
 
 (demo14_subsec_introduction)=
@@ -39,9 +28,9 @@ Inspired by {cite:t}`Balsma`.
 
 (demo14_subsec_equipment)=
 ## Equipment
-* Smooth pvc-tube (diameter32 mm) 
-* Piece of cloth which easily slips over the surface of the tube (see {numref}`Figure {number} <demo14_fig1>`)
-* Small metal tray  (see {numref}`Figure {number} <demo14_fig2>`)
+* Smooth pvc-tube (diameter 32 mm) 
+* Piece of cloth which easily slips over the surface of the tube (see @demo14_fig1)
+* Small metal tray  (see @demo14_fig2)
 * Spring (not stiff)
 * String
 * Washers  
@@ -55,23 +44,22 @@ Inspired by {cite:t}`Balsma`.
 (demo14_subsec_procedure)=
 ## Procedure
 1. Hang the piece of cloth across the horizontal pvc-tube. One end should be lower than the other, but the cloth should not slide sideways (static friction)! Then move the tip of the tube gradually downward. The cloth starts to slide, not only downward, but also sideways! As soon as the cloth starts moving a bit, it will also slip sideways and rapidly slide off the tube. When starting to move, static friction becomes kinetic friction. Kinetic friction is smaller than the static friction which kept the cloth in its place initially. 
+
 ```{figure} demo14_figure1.jpg
----
-width: 70%
-name: demo14_fig1
-alt: small rod with cloth, rod is turned.
----
+:width: 70%
+:name: demo14_fig1
+:alt: small rod with cloth, rod is turned.
+
 Here it is shown that static friction is larger than kinetic friction.
 ```
 
 2. Put the tray on the floor then pull the string and walk with constant speed across the room, it is a bit like walking a dog (here the tray). The tray will jump ahead, stand still, jump ahead, etc. Ask your students for more examples of this phenomenon.
 
 ```{figure} demo14_figure2.jpg
----
-width: 70%
-name: demo14_fig2
-alt: small box pulled using spring 
----
+:width: 70%
+:name: demo14_fig2
+:alt: small box pulled using spring 
+
 Stick-slip demonstrated
 ```
 

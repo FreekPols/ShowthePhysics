@@ -9,7 +9,7 @@ subtitle: Spectral lines
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 5 - 15 minutes |
@@ -23,10 +23,9 @@ subtitle: Spectral lines
 This demonstration is highly suitable for clarifying the paradox surrounding the formation of absorption spectra: a gas indeed absorbs certain radiation, but then emits exactly the same wavelength. So how do the dark Fraunhofer lines arise? This demonstration clarifies that those lines arise due to scattering.
 
 ```{figure} demo33_figure1.jpg
----
-width: 50%
-align: center
-alt: a yellow flame made with Bunsen burner, shadow at the wall
+:width: 50%
+:align: center
+:alt: a yellow flame made with Bunsen burner, shadow at the wall
 ---
 Scattering, emission, and resulting absorption are visible.
 ```
@@ -51,7 +50,7 @@ The setup is best built during the lesson. This to emphasize the sequence of eve
 ---
 width: 70%
 align: center
-alt: the setup, left white screen, middle Bunsen burner, right sodium lamp.
+:alt: the setup, left white screen, middle Bunsen burner, right sodium lamp.
 ---
 The setup: a sodium lamp, a blue flame, and a semi-translucent screen (a lab coat was used here).
 ```
@@ -71,10 +70,9 @@ The setup can now be rotated 90 degrees to see for themselves. A number of stude
 The connection to the formation of the absorption spectrum in stellar atmospheres can now be quickly made.
 
 ```{figure} demo33_figure3.jpg
----
-width: 50%
-align: center
-alt: the shadow of the flame at the white screen
+:width: 50%
+:align: center
+:alt: the shadow of the flame at the white screen
 ---
 The shadow on the other side of the screen.
 ```

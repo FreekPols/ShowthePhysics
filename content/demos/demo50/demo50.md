@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols & Maarten van Woerkom |
 | Time | 30 minutes |
@@ -60,21 +60,20 @@ name: demo50_fig1
 Core and penumbra of three lamps. Made visible by three lamps, one cardboard with a rectangular hole, and displayed at the classroom's ceiling.
 ```
 
-Then turn on a second lamp, creating multiple areas on the ceiling, each with a different shade of gray (penumbra). Let students explain how these different areas form. You can link the phenomenon to a stadium where a single person can have multiple shadows at the same time. Let the students predict what will happen if you turn on a third lamp, as shown in {numref}`Figure {number} <demo50_fig1>`. Now, turn on the third lamp. There will be areas that are completely dark and an area that is very bright. But there will also be intermediate areas that seem gray. These are the penumbra regions.
+Then turn on a second lamp, creating multiple areas on the ceiling, each with a different shade of gray (penumbra). Let students explain how these different areas form. You can link the phenomenon to a stadium where a single person can have multiple shadows at the same time. Let the students predict what will happen if you turn on a third lamp, as shown in @demo50_fig1. Now, turn on the third lamp. There will be areas that are completely dark and an area that is very bright. But there will also be intermediate areas that seem gray. These are the penumbra regions.
 
 (demo50_subsec_part-2)=
 ## Part 2
 
 ```{figure} demo50_figure2.jpg
----
-width: 50%
-align: center
-name: demo50_fig2
+:width: 50%
+:align: center
+:name: demo50_fig2
 ---
 A schematic of the setup. 
 ```
 
-(demo50_subsec_preparation)=
+(demo50_subsec_preparation2)=
 ## Preparation
 The demonstration should be conducted in a well-darkened room. The better the room is darkened, the more vivid the colors will be. The distance between the panel and the holder, as well as the distance between the holder and the screen, should be determined experimentally. Here are some guidelines:
 
@@ -95,7 +94,7 @@ The setup.
 ## Procedure
 This setup can reveal a large number of surprising effects from color mixing. When you place an opaque figure in the mask, it will cause a shadow. 
 
-As an example, in {numref}`Figure {number}<demo50_fig4>`, a small black triangle is placed between the lamps and the screen. Almost the entire screen is illuminated by the three lamps. The combined light from the three lamps is white. However, the black triangle blocks the light from the red lamp higher on the screen. Only blue and green light can reach that area, creating cyan. 
+As an example, in @demo50_fig4, a small black triangle is placed between the lamps and the screen. Almost the entire screen is illuminated by the three lamps. The combined light from the three lamps is white. However, the black triangle blocks the light from the red lamp higher on the screen. Only blue and green light can reach that area, creating cyan. 
 
 In the lower left of the screen, green is blocked, allowing only blue and red to reach that spot; together, they form purple.
 In the lower right, blue is blocked, allowing only green and red to reach that spot; together, they form yellow.
@@ -150,10 +149,10 @@ Table 2 shows the results of combining different light sources.
 | Green + Magenta    | White     |
 
 
-Various masks are shown in {numref}`Figure {number}<demo50_fig6>`, with their image on the screen for a nearby screen and a far away screen.
+Various masks are shown in @demo50_fig6, with their image on the screen for a nearby screen and a far away screen.
 
 ```{tip}
-There are lovely simulations availble on mixing with light, for instance this <a href="https://phet.colorado.edu/en/simulations/color-vision/about" target="_blank">one from PHET</a>.
+There are lovely simulations availble on mixing with light, for instance this <a href="https://phet.colorado.edu/en/simulations/color-vision/about[one from PHET].
 
 <iframe src="https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_en.html"
         width="800"
@@ -162,11 +161,11 @@ There are lovely simulations availble on mixing with light, for instance this <a
 </iframe>
 ```
 
-In {numref}`Figure {number} 1a <demo50_fig6>`, the upper half of the cutout is blocked with a piece of black cardboard. The light from the three lamps can only pass through the lower half of the mask, so the lower half of the screen is illuminated by the three lamps, making it white, while the upper half is black. However, because the red lamp is positioned lower, there is an area on the screen where only red light reaches, creating a red strip on the screen.
+In {numref}`Figure {number} 1a <demo50_fig6, the upper half of the cutout is blocked with a piece of black cardboard. The light from the three lamps can only pass through the lower half of the mask, so the lower half of the screen is illuminated by the three lamps, making it white, while the upper half is black. However, because the red lamp is positioned lower, there is an area on the screen where only red light reaches, creating a red strip on the screen.
 
-In {numref}`Figure {number} 2a <demo50_fig6>`, the lower half of the cutout is blocked. The light from the three lamps can now only pass through the upper half of the mask, illuminating the upper part of the screen white, while the lower part remains black. Since the green and blue lamps are positioned higher, there is an area on the screen where no red light reaches, but green and blue do, creating cyan.
+In {numref}`Figure {number} 2a <demo50_fig6, the lower half of the cutout is blocked. The light from the three lamps can now only pass through the upper half of the mask, illuminating the upper part of the screen white, while the lower part remains black. Since the green and blue lamps are positioned higher, there is an area on the screen where no red light reaches, but green and blue do, creating cyan.
 
-The masks in {numref}`Figures {number} 1a and 2a<demo50_fig6>` are complementary. If you combine the transparent parts of both, the entire screen becomes white. Similarly, figures 1b and 2b are also complementary. If you combine their illumination, you get a fully white screen. (Since Red and Cyan are complementary.)
+The masks in {numref}`Figures {number} 1a and 2a<demo50_fig6 are complementary. If you combine the transparent parts of both, the entire screen becomes white. Similarly, figures 1b and 2b are also complementary. If you combine their illumination, you get a fully white screen. (Since Red and Cyan are complementary.)
 
 In the same way, figures 3a and 4a are complementary, as are figures 3b and 4b.
 And also figures 5a and 6a, and their corresponding figures 5b and 6b.

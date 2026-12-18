@@ -10,7 +10,7 @@ subtitle: Conversion of kinetic energy to heat
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Jelmer van Diepen |
 | Time | 5 minutes |
@@ -24,10 +24,9 @@ subtitle: Conversion of kinetic energy to heat
 The conversion of kinetic energy to heat is common. In this demonstration, you will see that the heat released when two metal balls strike each other leads to a sufficiently high temperature that can burn paper and deform aluminum foil.
 
 ```{figure} demo67_figure1.jpg
----
-width: 50%
-align: center
-name: fig:preimpact
+:width: 50%
+:align: center
+:name: fig:preimpact
 ---
 Situation just before impact.
 ```
@@ -45,14 +44,13 @@ None
 (demo67_subsec_procedure)=
 ## Procedure
 1. As an introduction, strike the balls against each other without anything in between, at a speed similar to clapping. *Where does the energy go that I constantly put in by moving back and forth?* Students will likely mention sound; some may say that the energy disappears. Some students might also suggest that heat is generated. *How could you prove that?* There may be suggestions to measure the temperature of the steel balls, but that is very difficult. There is another way to plausibly demonstrate that heat is generated.
-2. Ask someone to assist and hold the A4 paper vertically between the balls and strike the balls against each other (see {numref}`Figure {number}<fig:preimpact>`). You can choose to do this once or repeatedly in different spots on the paper. You will see small holes in the paper (see {numref}`Figure {number}<fig:deformation>` top). Ask the assistant to smell the paper. They will clearly perceive a burnt smell.
-3. In the second part of the experiment, ask the assisting student to hold a sheet of aluminum foil vertically between the colliding balls. Using the same motion as in the first part, strike the metal balls against each other. At the point where the balls touch, a wave pattern can now be seen ({numref}`Figure {number}<fig:deformation>` bottom).
+2. Ask someone to assist and hold the A4 paper vertically between the balls and strike the balls against each other (see @fig:preimpact). You can choose to do this once or repeatedly in different spots on the paper. You will see small holes in the paper (see @fig:deformation top). Ask the assistant to smell the paper. They will clearly perceive a burnt smell.
+3. In the second part of the experiment, ask the assisting student to hold a sheet of aluminum foil vertically between the colliding balls. Using the same motion as in the first part, strike the metal balls against each other. At the point where the balls touch, a wave pattern can now be seen (@fig:deformation bottom).
 
 ```{figure} demo67_figure2.jpg
----
-width: 50%
-align: center
-name: fig:deformation
+:width: 50%
+:align: center
+:name: fig:deformation
 ---
 Top: the resulting hole in the paper with a singed edge. Bottom: the wave pattern in aluminum foil.
 ```

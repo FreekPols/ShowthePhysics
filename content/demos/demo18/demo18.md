@@ -7,28 +7,15 @@ subtitle: Elasticity versus gravity
 (demo18)=
 # Dropping balls and bottles 
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wim Sonneveld |
 | Time | 10 minutes |
 | Age group | 15 - 18 |
 | Concepts | gravity and elastic force, acceleration of gravity |
 
-
-
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/j6AdqYow-SA?si=_V9xTfojRVXjNFep"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/j6AdqYow-SA?si=_V9xTfojRVXjNFep
+```
 
 (demo18_subsec_introduction)=
 ## Introduction
@@ -37,17 +24,17 @@ When a rigid body is dropped, all parts have the same acceleration. However, whe
 (demo18_subsec_equipment)=
 ## Equipment
 * Two tennis balls
-* Elastic band that stretches easily about 25 cm long
+* Elastic band that stretches easily about $25 \; \mathrm{cm}$ long
 * Empty plastic bottle
 * Awl / drill
 * Tub
 
 ```{figure} demo18_figure1.JPG
----
-width: 70%
-align: center
-alt: two balls connected with an elastic band
----
+:width: 70%
+:align: center
+:alt: two balls connected with an elastic band
+:name: fig_demo18_1
+
 Two balls connected with an elastic band.
 ``` 
 
@@ -56,11 +43,11 @@ Two balls connected with an elastic band.
 Connect the balls with the elastic band. Use the awl or a pin/nail to make a hole in the bottom of the bottle; diameter about two to three millimeters. 
 
 ```{figure} demo18_figure2.JPG
----
-width: 70%
-align: center
-alt: a food can with a whole
----
+:width: 70%
+:align: center
+:alt: a food can with a whole
+:name: fig_demo18_2
+
 A can with a hole.
 ``` 
 
@@ -75,7 +62,10 @@ A can with a hole.
 5.	After all students decided on one of these alternatives you drop the balls. 
 6.	You will have to repeat the process several times, because it happens so fast. You or your students might film this with a high-speed camera of iPhone (120 or 240 frames/second). 
 
-<iframe src="https://tudelft.h5p.com/content/1292319738939214407/embed" width="1088" height="308" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay *; geolocation *; microphone *; camera *; midi *; encrypted-media *" aria-label="Demo18 Q1"></iframe><script src="https://tudelft.h5p.com/js/h5p-resizer.js" charset="UTF-8"></script>
++++{"no-pdf:" true}
+```{iframe} https://tudelft.h5p.com/content/1292319738939214407/embed
+```
++++
 
 (demo18_subsec_procedure-dropping-bottle)=
 ### Procedure dropping bottle
@@ -87,17 +77,8 @@ A can with a hole.
 6.	Discuss.
 7.	Let the students observe what happens. Explain
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/TZp_kRmXIiY?si=PoysElJrshdAOq0D"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/TZp_kRmXIiY?si=PoysElJrshdAOq0D
+```
 
 *A variation on the demonstration described above.* 
 
@@ -119,4 +100,4 @@ The dropped bottle that already had a started water flow seems to empty out. But
 ## Follow-up 
 A colleague testing the dropping balls replaced the bottom tennis ball with a basketball. He expected and got something extra: an oscillation.
 
-There are two variations of this demo included in this book: [Falling spring](../demo96/demo96.md) and [Parabolic orbit in free fall?](../demo43/demo43.md)
+There are two variations of this demo included in this book: [Falling spring](#demo96) and [Parabolic orbit in free fall?](#demo43).

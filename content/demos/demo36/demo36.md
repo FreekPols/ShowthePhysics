@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ron Vonk |
 | Time | 15 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/8hTPYkltneI?si=AQajoukiTaT-gLeU"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/8hTPYkltneI?si=AQajoukiTaT-gLeU
+```
 
 (demo36_subsec_introduction)=
 ## Introduction
@@ -52,7 +43,7 @@ This demonstration is earlier described in {cite:t}`Vonk2015`.
 ---
 width: 70%
 align: center
-alt: the setup consisting of a heater with a flask on it, an aquarium filled with blue colored water, flask and water are connected with a tube
+:alt: the setup consisting of a heater with a flask on it, an aquarium filled with blue colored water, flask and water are connected with a tube
 ---
 The setup of the experiment.
 ```
@@ -96,7 +87,7 @@ When the Erlenmeyer flask is heated, the air inside it expands. This means you s
 ---
 width: 70%
 align: center
-alt: the flask is fully filled with the blue colored water from the aquarium
+:alt: the flask is fully filled with the blue colored water from the aquarium
 ---
 The flask is fully filled with water at the end of the demonstration. 
 ```
@@ -104,6 +95,6 @@ The flask is fully filled with water at the end of the demonstration.
 After the burner is turned off, the boiling stops; the water vapor in the Erlenmeyer flask condenses quickly. Due to the sharp drop in pressure, the water starts to boil again. In addition, cold water is drawn in from the beaker. The Erlenmeyer flask fills up easily. In this phase, large forces act on the Erlenmeyer flask. 
 
 ```{tip}
-A complete description (Dutch) can be found <a href="https://www.natuurkunde.nl/artikelen/3007/water-koken-bij-30-c" target="_blank">here</a>.
+A complete description (Dutch) can be found <a href="https://www.natuurkunde.nl/artikelen/3007/water-koken-bij-30-c[here].
 ```
 

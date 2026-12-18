@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 minutes |
@@ -20,7 +20,7 @@ authors:
 ---
 width: 70%
 align: center
-alt: The letters NVON written using a laser and a phosphorescent surface
+:alt: The letters NVON written using a laser and a phosphorescent surface
 ---
 The phosphorescent surface after illumination with a laser (405 nm). 
 ``` 
@@ -53,7 +53,7 @@ Paint a wooden board (any size) a few times with "glow in the dark" paint. Make 
 ---
 width: 70%
 align: center
-alt: a white phosphorescent surface
+:alt: a white phosphorescent surface
 ---
 The phosphorescent surface without excitation.
 ``` 
@@ -67,19 +67,19 @@ The phosphorescent surface without excitation.
 5.	*And if we use a much higher intensity?*
 6.	Summarize the results in a table on the board.
 7.	*How can we explain these results?* The expected answer is that “something” is excited by the laser light that then decays while emitting light. That “something” could be atoms of a special paint.
-8.	Presents the four energy schemes of {numref}`Figure {number} <demo24_fig3>` one-by-one and ask: *could this be the proper energy diagram? Why (not?) Which property fits and which one does not?* The alternative is that students in duo’s or trio’s discuss diagrams **A**, **B**, **C**, and **D** and consider to what extent these diagrams can or cannot explain the phenomena.
+8.	Presents the four energy schemes of @demo24_fig3 one-by-one and ask: *could this be the proper energy diagram? Why (not?) Which property fits and which one does not?* The alternative is that students in duo’s or trio’s discuss diagrams **A**, **B**, **C**, and **D** and consider to what extent these diagrams can or cannot explain the phenomena.
 
 ```{figure} demo24_figure3.jpg
 ---
 width: 70%
 align: center
 name: demo24_fig3
-alt: three different energy schemes showing a photon may fall back to ground state.
+:alt: three different energy schemes showing a photon may fall back to ground state.
 ---
 Different energy schemes to explain the experiment, only one is correct.
 ``` 
 
-9. After this exercise with energy levels, students will not have a complete, coherent explanation. There is thus a need for new knowledge. You can now tell that usually emission occurs within 10$^{-8}$ seconds so there should not be any “after glow”. One can see that by shining the violet laser on various objects in the classroom. However, there are 'special' materials such as “glow-in-the-dark” paint which exhibit “after glow”. In these materials there are energy levels which can exist much longer because the transition to a lower level or the ground state (for example level 2 to 1 in example **D** of {numref}`Figure {number} <demo24_fig3>`) is forbidden by certain selection rules. Such levels cannot be reached by direct excitation (from 1 to 2) but only via a higher level (3). Then decay (from 2 to 1) will be very slow and so we will see “after glow”. This phenomenon is called phosphorescence. 
+9. After this exercise with energy levels, students will not have a complete, coherent explanation. There is thus a need for new knowledge. You can now tell that usually emission occurs within 10$^{-8}$ seconds so there should not be any “after glow”. One can see that by shining the violet laser on various objects in the classroom. However, there are 'special' materials such as “glow-in-the-dark” paint which exhibit “after glow”. In these materials there are energy levels which can exist much longer because the transition to a lower level or the ground state (for example level 2 to 1 in example **D** of @demo24_fig3) is forbidden by certain selection rules. Such levels cannot be reached by direct excitation (from 1 to 2) but only via a higher level (3). Then decay (from 2 to 1) will be very slow and so we will see “after glow”. This phenomenon is called phosphorescence. 
 
 (demo24_subsec_physics-background)=
 ## Physics background

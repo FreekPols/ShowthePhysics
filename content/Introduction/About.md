@@ -5,7 +5,7 @@ author:
 (about)=
 # Show the Physics
 
-This book presents a selection of the 99 best, most beautiful physics demonstrations from the Dutch book series "Show*de*Fysica" {cite:p}`showdefysica1,showdefysica2,showdefysica3` as published by the <a href="https://nvon.nl" target="_blank">Dutch Association for Science Education</a>. The three original volumes are cherished in the Netherlands by physics teachers and are used as a useful resource for many lectures. We hope that this translated and updated open access book will be just as valuable to a wider range of physics teachers. 
+This book presents a selection of the 99 best, most beautiful physics demonstrations from the Dutch book series "Show*de*Fysica" {cite:p}`showdefysica1,showdefysica2,showdefysica3` as published by the <a href="https://nvon.nl[Dutch Association for Science Education]. The three original volumes are cherished in the Netherlands by physics teachers and are used as a useful resource for many lectures. We hope that this translated and updated open access book will be just as valuable to a wider range of physics teachers. 
 
 Where most physics demonstration books cover a large range of demonstrations, we included  strategies to make the most of these - making the demonstrations both magical and educational! Moreover, we included videos and opportunities to live code and use python simulations without the need for any software installation. For the second edition of this book, we switched to Jupyter Book 2, included a set of 200+ _pocketdemos_, updated references, included new videos, pictures and tools.
 
@@ -13,7 +13,7 @@ Where most physics demonstration books cover a large range of demonstrations, we
 ---
 figclass: margin
 width: 100%
-alt: three cans with olive oil and a green laser that turns red in the middle can.
+:alt: three cans with olive oil and a green laser that turns red in the middle can.
 ---
 One of the updated demonstrations: [Fluorescent olive oil](../demos/demo87/demo87.md)
 ```
@@ -33,13 +33,13 @@ Your name can be amongst the list of contributors. If you have suggestions, you 
 
 ## About this book
 
-This book originated in the collaboration between physics teachers and physics teacher educators, united in the <a href="https://nvon.nl" target="_blank">Dutch Association for Science Education(NVON)</a>. The three Dutch volumes of Show*de*Fysica cover over a 200 demonstrations for secondary school physics, along with additional text on the pedagogy of physics demonstrations. Each demonstration has been tested by various secondary school physics teachers and their technicians. The process of developing, writing, and checking ensures that all demonstrations are effective and accessible.
+This book originated in the collaboration between physics teachers and physics teacher educators, united in the <a href="https://nvon.nl[Dutch Association for Science Education(NVON)]. The three Dutch volumes of Show*de*Fysica cover over a 200 demonstrations for secondary school physics, along with additional text on the pedagogy of physics demonstrations. Each demonstration has been tested by various secondary school physics teachers and their technicians. The process of developing, writing, and checking ensures that all demonstrations are effective and accessible.
 
 ```{figure} Figures/metalballs.jpeg
 ---
 name: fig:metalballs
 width: 60%
-alt: two metal balls of different size and an infra red camera
+:alt: two metal balls of different size and an infra red camera
 ---
 The cooling of [two heated metal balls](#demo75). Which one cools down fastest, the big or the small ball?
 ```
@@ -65,7 +65,7 @@ The different chapters on the pedagogy of physics demonstrations provide an exce
 ---
 name: fig:soapbells
 width: 60%
-alt: soapbells above a Van der Graaf generator, which is a charged metal ball
+:alt: soapbells above a Van der Graaf generator, which is a charged metal ball
 ---
 Why do soap bells behave strangely in the surrounding of a [vanderGraaf](../demos/demo10/demo10.md) generator?
 ```

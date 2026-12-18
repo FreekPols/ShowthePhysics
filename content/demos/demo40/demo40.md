@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 5-15 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/1V6Y9DVfD0g?si=RkpwUQ2hLUdFN4js"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/1V6Y9DVfD0g?si=RkpwUQ2hLUdFN4js
+```
 
 (demo40_subsec_introduction)=
 ## Introduction
@@ -40,11 +31,10 @@ This demonstration is meant to evoke fascination and amazement while simultaneou
 * Awl or sharp screwdriver.
 
 ```{figure} demo40_figure1.JPG
----
-width: 50%
-align: center
-name: demo40_fig1
-alt: a large can, an elastic band at the side can be seen
+:width: 50%
+:align: center
+:name: demo40_fig1
+:alt: a large can, an elastic band at the side can be seen
 ---
 This can comes back when rolled away.
 ```
@@ -52,14 +42,13 @@ This can comes back when rolled away.
 (demo40_subsec_preparation)=
 ## Preparation
 * Punch two holes about ½ cm apart in the center of the lid and also in the center of the bottom of the can.
-* Cut one or two rubber bands, thread them through the holes, and tie them tightly to create a taut elastic ring: see {numref}`Figure {number} <demo40_fig2>`.
+* Cut one or two rubber bands, thread them through the holes, and tie them tightly to create a taut elastic ring: see @demo40_fig2.
 
 ```{figure} demo40_figure2.jpg
----
-width: 50%
-align: center
-name: demo40_fig2
-alt: schematic of inside of the can
+:width: 50%
+:align: center
+:name: demo40_fig2
+:alt: schematic of inside of the can
 ---
 Inside of the can: schematic.
 ```
@@ -67,7 +56,7 @@ Inside of the can: schematic.
 * Attach the weight or stone to one side of the ring.
 * Close the lid.
 * Test your setup by carefully but firmly rolling the can away. It should roll a few meters, then stop and return.
-* If needed, try it with a smaller or larger weight and a tighter or looser elastic band until you get the optimal effect. Make sure the weight is hanging in the middle of the can. In the shown example {numref}`Figure {number} <demo40_fig1>`, the weight is the heaviest cap from my socket wrench set.
+* If needed, try it with a smaller or larger weight and a tighter or looser elastic band until you get the optimal effect. Make sure the weight is hanging in the middle of the can. In the shown example @demo40_fig1, the weight is the heaviest cap from my socket wrench set.
 
 (demo40_subsec_procedure)=
 ## Procedure
@@ -88,18 +77,17 @@ The best solutions fit what is observable and measurable. For example, it would 
 Scientists are never entirely sure of their solutions. Your class can be sure of the correct solution when you open the can and see the mechanism that is behind it. But, for example, you can't open up the Earth to see how gravity works or an electron to see what electricity really is. In general, the world is often like a returning can that can never be opened. Therefore physics knowledge is never absolutely true and certain; in principle, someone can always come up with a better solution to replace the old one. For example, because it describes observations of gravitational or electric phenomena more precisely.
 
 ```{figure} demo40_figure3.jpg
----
-width: 50%
-align: center
-name: demo40_fig3
-alt: the schematic illustrating how torque provides the explanation of the can rolling back
+:width: 50%
+:align: center
+:name: demo40_fig3
+:alt: the schematic illustrating how torque provides the explanation of the can rolling back
 ---
 Explanation - torque explains the return.
 ```
 
 (demo40_subsec_physics-background)=
 ## Physics background
-Inside the can an elastic band is suspended with a weight attached to one side (on the left in {numref}`Figure {number} <demo40_fig3>`). When rolling the can forward, the two sides of the elastic band wind up around each other because the weight doesn't rotate along but remains hanging in the middle. The elastic band tightens, causing the weight to be pulled upward and backward. When the can reaches the farthest point, the elastic band is wound up, and the weight hangs behind the point where the can touches the ground (on the right in {numref}`Figure {number} <demo40_fig3>`). This creates a backward torque relative to that pivot point. Thus, the can begins to roll back.
+Inside the can an elastic band is suspended with a weight attached to one side (on the left in @demo40_fig3). When rolling the can forward, the two sides of the elastic band wind up around each other because the weight doesn't rotate along but remains hanging in the middle. The elastic band tightens, causing the weight to be pulled upward and backward. When the can reaches the farthest point, the elastic band is wound up, and the weight hangs behind the point where the can touches the ground (on the right in @demo40_fig3). This creates a backward torque relative to that pivot point. Thus, the can begins to roll back.
 
 If you don't catch the can, this process repeats in the opposite direction. If you roll it away too hard, the weight will be pulled over the elastic band a couple of times (banging against the can's sides), the elastic band unwinds partially, and the can won't roll back (completely).
 

@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wim Sonneveld |
 | Time | 15-30 minutes |

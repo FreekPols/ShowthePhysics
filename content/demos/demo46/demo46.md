@@ -29,7 +29,7 @@ authors:
 width: 80%
 align: center
 name: demo46_fig2
-alt: parabolic orbit illustrated by water dropplets 
+:alt: parabolic orbit illustrated by water dropplets 
 ---
 Ticker (height 2.4 cm, frequency 100 drops/s) and parabola of drops.
 ```
@@ -41,7 +41,7 @@ This demonstration beautifully shows the independence of motion in mutually perp
 (demo46_subsec_equipment)=
 ## Equipment
 * Dark room that can preferably be fully darkened
-* Overflow vessel (see {numref}`Figure {number} <demo46_fig1>`)
+* Overflow vessel (see @demo46_fig1)
 * Two stands
 * Height-adjustable table
 * Clamps
@@ -72,7 +72,7 @@ Stroboscopic lighting can trigger seizures in people with certain kinds of epile
 width: 80%
 align: center
 name: demo46_fig1
-alt: schematic setup
+:alt: schematic setup
 ---
 The setup.
 ```
@@ -89,23 +89,23 @@ Next, some fine-tuning is required:
 Your demonstration might proceed as follows, starting from when the audience sees the droplet parabola.
 
 *"How long does a droplet take to fall from the ticker to the edge of the sink?"*
-  From the vibrating frequency, you get the time between two visible droplets (In the photos: 0.01s). That is the time it takes a droplet to move between the visible positions. Count the number of floating pearls in the arc ({numref}`Figure {number}<demo46_fig2>`) and you know the duration of the fall.
+  From the vibrating frequency, you get the time between two visible droplets (In the photos: 0.01s). That is the time it takes a droplet to move between the visible positions. Count the number of floating pearls in the arc (@demo46_fig2) and you know the duration of the fall.
 
 *"The pattern seems regular. What is regular about it?"*
-  Not only the time taken but also the horizontal distance moved between successive droplets is equal ({numref}`Figure {number}<demo46_fig3>`). You can measure this. From this, the horizontal speed of each droplet follows. It remains nearly constant during the fall.
+  Not only the time taken but also the horizontal distance moved between successive droplets is equal (@demo46_fig3). You can measure this. From this, the horizontal speed of each droplet follows. It remains nearly constant during the fall.
 
   ```{figure} demo46_figure3.JPG
 ---
 width: 80%
 align: center
 name: demo46_fig3
-alt: picture of water dropplets and parabolic orbit with small horizontal velocity of water dropplets.
+:alt: picture of water dropplets and parabolic orbit with small horizontal velocity of water dropplets.
 ---
 Small initial speed.
 ```
 
 *"How could we increase the horizontal speed?"*
-  If you hang the overflow vessel higher, the outflow speed increases ({numref}`Figure {number}<demo46_fig4>`). The arc widens and initially descends less steeply.
+  If you hang the overflow vessel higher, the outflow speed increases (@demo46_fig4). The arc widens and initially descends less steeply.
 
   
 ```{figure} demo46_figure4.JPG
@@ -113,7 +113,7 @@ Small initial speed.
 width: 80%
 align: center
 name: demo46_fig4
-alt: picture of water dropplets and parabolic orbit with larger horizontal velocity of water dropplets.
+:alt: picture of water dropplets and parabolic orbit with larger horizontal velocity of water dropplets.
 ---
 Large initial speed.
 ```
@@ -125,7 +125,7 @@ Large initial speed.
   The vertical distance between successive droplets grows: they accelerate in the vertical direction. Measurements of the vertical distances between the droplets roughly show: the same vertical distance is added to the falling distance of successive pairs of droplets. (The *"increment"* of the falling distance in successive time intervals is constant.)
 
 *"What is the name of this type of motion, in which the vertical speed increases uniformly?"*
-  This is a uniformly accelerated motion. Using *'g'* and noting that droplets are produced at a rate of 100 Hz, the vertical distance expected between successive pairs of droplets increases by 1 mm. This is too small for live direct measurement with a ruler, but can be measured sufficiently accurately using a photo ({numref}`Figure {number} <demo46_fig4>`).
+  This is a uniformly accelerated motion. Using *'g'* and noting that droplets are produced at a rate of 100 Hz, the vertical distance expected between successive pairs of droplets increases by 1 mm. This is too small for live direct measurement with a ruler, but can be measured sufficiently accurately using a photo (@demo46_fig4).
 
 From the measurements, an approximate value for *g* can be determined. With time intervals of $0.01$ s and noting that the distance increase is indeed $0.001$ m in the photo, the increase in the average speed is $\frac{0.001}{0.01} = 0.1$ m/s, and the acceleration is $\frac{0.1}{0.01} = 10$ m/s$^2$. During the fall, the vertical speed increases uniformly.
 

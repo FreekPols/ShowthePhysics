@@ -20,17 +20,8 @@ authors:
     </tr>
 </table>
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/_B-6FgQ3EUY?si=pTQrlHRDux4NxuPb"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/_B-6FgQ3EUY?si=pTQrlHRDux4NxuPb
+```
 
 (demo60_subsec_introduction)=
 ## Introduction
@@ -88,4 +79,4 @@ name: demo60_fig2
 A measurement of the temperature in (a) the invisible part and (b) the visible part of the flame.
 ```
 
-In {numref}`Figure {number} <demo60_fig2>`, you see an attempt to measure the temperature by holding a thermocouple in different parts of the flame: The actual temperature of the flame will be higher than the indicated value because the temperature sensor itself also conducts heat and therefore causes cooling. It is clear that the yellow part of the flame is hotter than the transparent part.
+In @demo60_fig2, you see an attempt to measure the temperature by holding a thermocouple in different parts of the flame: The actual temperature of the flame will be higher than the indicated value because the temperature sensor itself also conducts heat and therefore causes cooling. It is clear that the yellow part of the flame is hotter than the transparent part.

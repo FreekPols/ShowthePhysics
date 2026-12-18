@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ineke Frederik & Maarten van Woerkom |
 | Time | 10 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/eDrtZ4TBE9k?si=MK_jp_gyosU5suBc"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/eDrtZ4TBE9k?si=MK_jp_gyosU5suBc
+```
 
 (demo95_subsec_introduction)=
 ## Introduction
@@ -48,7 +39,7 @@ Place three steel balls on the gutter.
 ---
 width: 80%
 align: center
-alt: three balls aligned, one rolling towards the row of balls.
+:alt: three balls aligned, one rolling towards the row of balls.
 ---
 A steel ball rolls down a row of balls; one of them is a magnetic ball
 ```
@@ -74,10 +65,9 @@ Ball **A** is on a little hill, on the left. If it gets a little push, it rolls 
 Ball **A** rolls against **B**, **A** comes to a halt, **B** takes over speed and rolls up the hill on the right. Arriving at the top, he even has energy left and rolls on. (**A** loses more gravitational energy than **B** needs to get out of the pit).
 
 ```{figure} demo95_figure2.jpg
----
-width: 50%
-align: center
-alt: a schematic of the energy of the balls
+:width: 50%
+:align: center
+:alt: a schematic of the energy of the balls
 ---
 ```
 
@@ -90,10 +80,9 @@ If you give ball **A** a push, it rolls towards M. It is attracted considerably,
 (**A** loses more magnetic energy than **B** needs to get loose).
 
 ```{figure} demo95_figure3.jpg
----
-width: 50%
-align: center
-alt: a schematic of the energy
+:width: 50%
+:align: center
+:alt: a schematic of the energy
 ---
 ```
 

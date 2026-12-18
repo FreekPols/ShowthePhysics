@@ -20,17 +20,8 @@
     </tr>
 </table>
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/ZH0U1InSbMQ?si=tg14Hp8TYEE07BD_"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/ZH0U1InSbMQ?si=tg14Hp8TYEE07BD_
+```
 
 (demo43_subsec_introduction)=
 ## Introduction
@@ -44,11 +35,10 @@ How can you experience force and motion in person without too much interference 
 * Large empty space (hallway, gym)
 
 ```{figure} demo43_fig2.PNG
----
-width: 50%
-align: center
-name: demo43_fig2
-alt: a bowling ball near a cone, teacher with broom in hand
+:width: 50%
+:align: center
+:name: demo43_fig2
+:alt: a bowling ball near a cone, teacher with broom in hand
 ---
 A track including a pole to experience how 'easy' it is to make turns.
 ```
@@ -64,11 +54,10 @@ Students can gain similar experiences with a heavily loaded supermarket cart. Th
 ```
 
 ```{figure} demo43_fig1.jpg
----
-width: 50%
-align: center
-name: demo43_fig1
-alt: large bowling ball
+:width: 50%
+:align: center
+:name: demo43_fig1
+:alt: large bowling ball
 ---
 As the ball is heavy, friction hardly plays a role allowing to investigate Newton's laws of motion.
 ```
@@ -102,9 +91,8 @@ There is room for discussion here. Let students try it first. Then the question 
 
 <!-- 
 ```{figure} demo43_figure2.png
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 some caption
 ``` 

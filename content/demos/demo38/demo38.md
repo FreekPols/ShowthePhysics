@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 5-15 minutes |
@@ -21,7 +21,7 @@ authors:
 width: 70%
 align: center
 name: demo38_fig2
-alt: U-shaped tube, liquid at the left is lower than at the right
+:alt: U-shaped tube, liquid at the left is lower than at the right
 ---
 U-tube after removal of the stopper.
 ```
@@ -46,7 +46,7 @@ This demonstration is adapted from {cite:t}`liem1991invitations`
 1. Attach the tube to the stand with the openings upward and fill roughly one-third of the tube's volume with ethanol.
 2. Carefully add about a quarter of the tube volume of water to one side. Tilt the tube to prevent the liquids from mixing.
 3. The water level is higher on the ethanol side. Push a cork onto that end (not too tight because it will need to be removed later, but airtight). The level on the corked side still needs to be higher than the level on the open side, or at least equal. If that is not the case, start over with less water.
-4. Now carefully add water until both levels are equal, see {numref}`Figure {number} <demo38_fig1>`.
+4. Now carefully add water until both levels are equal, see @demo38_fig1.
 
 (demo38_subsec_procedure)=
 ## Procedure
@@ -63,7 +63,7 @@ Once it's clear what the class thinks, remove the stopper. The liquid level rise
 width: 70%
 align: center
 name: demo38_fig1
-alt: U shape tube with liquid and stopper, liquid left and right are at same level
+:alt: U shape tube with liquid and stopper, liquid left and right are at same level
 ---
 U-tube with liquid and stopper.
 ```

@@ -7,7 +7,7 @@ subtitle: Differences between heating and cooling
 (demo99)=
 # Black and white
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 15 - 30 minutes |
@@ -20,7 +20,7 @@ subtitle: Differences between heating and cooling
 ---
 width: 70%
 align: center
-alt: a light bulb shining near a black and a white tubes, a thermometer inserted in the tubes.
+:alt: a light bulb shining near a black and a white tubes, a thermometer inserted in the tubes.
 ---
 The white and black test tube in the holder both heated by the light bulb. 
 ```
@@ -40,10 +40,9 @@ A simple demonstration of heating up and cooling down a black and a white test t
 * Measuring cylinder to measure 20 mL of water
 
 ```{figure} demo99_figure2.jpeg
----
-width: 50%
-align: center
-alt: the same setup, now shown with the device measuring the temperature
+:width: 50%
+:align: center
+:alt: the same setup, now shown with the device measuring the temperature
 ---
 The test tubes filled with hot water and temperature sensors connected to a CoachLabII+
 ```
@@ -71,7 +70,7 @@ Heat water in a kettle. Pour the hot water into the measuring cylinder. Pour 20 
 ---
 width: 70%
 align: center
-alt: an IR picture of the two tubes showing the difference in temperature of the two tubes.
+:alt: an IR picture of the two tubes showing the difference in temperature of the two tubes.
 ---
 The cooling test tube tubes radiating equally in the infrared.
 ```
@@ -89,7 +88,7 @@ The cooling test tube tubes radiating equally in the infrared.
 width: 70%
 align: center
 name: demo99_fig4
-alt: a diagram with both the graph of cooling and heating
+:alt: a diagram with both the graph of cooling and heating
 ---
 Heating and cooling of the two test tubes. When cooling down, the white test tube is slightly warmer, but the cooling curve is almost identical to that of the black test tube. To clearly show the difference of cooling, the ($T$,$t$) graph of the white tube is started slightly earlier.
 ```
@@ -102,7 +101,7 @@ When objects start emitting in the IR-spectrum, it is quite a different story. T
 
 
 ```{tip}
-You can video-stream with the FLIR-ir camera so that you can also clearly see that the test tubes differ in temperature in part 1 and are and remain approximately the same temperature in part 2 (see {numref}`Figure {number} <demo99_fig4>`).
+You can video-stream with the FLIR-ir camera so that you can also clearly see that the test tubes differ in temperature in part 1 and are and remain approximately the same temperature in part 2 (see @demo99_fig4).
 
 Use a halogen spotlight or a lampshade to focus the light better otherwise you will blind the students and they will not see the test as clearly.
 ```

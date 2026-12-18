@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 5 - 10 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/g4DKfaDsO2Y?si=U4ahRIoy9bbvfPPj"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/g4DKfaDsO2Y?si=U4ahRIoy9bbvfPPj
+```
 
 (demo35_subsec_introduction)=
 ## Introduction
@@ -46,10 +37,9 @@ This demonstration is based on experiment 62 in {cite:t}`Walravens2011`.
 Glue the tealight candle onto the lid of the jar. Screw the jar upside down on top of it. Practice dropping and catching the upside-down jar a few times. To be able to think along in this demonstration students should already understand how buoyancy, sinking, and heat transfer through convection come about. The explanation of the experiment relies on these principles in a not-so-obvious way.
 
 ```{figure} demo35_figure1.jpg
----
-width: 50%
-align: center
-alt: Tealight candle in a closed jar.
+:width: 50%
+:align: center
+:alt: Tealight candle in a closed jar.
 ---
 Tealight candle in a closed jar.
 ```
@@ -94,20 +84,11 @@ For further exploration: Will the tealight candle also be extinguished if you do
 
 And what happens to the parabolic trajectory of a water jet from a bottle when the bottle is dropped?
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/TZp_kRmXIiY?si=ePRCoTst6POE27vT"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/TZp_kRmXIiY?si=ePRCoTst6POE27vT
+```
 
 ```{tip}
-There are some marvelous movie clips on <a href="https://www.youtube.com/watch?v=9zdD7lfB0Fs" target="_blank">candles burning in space</a>.
+There are some marvelous movie clips on <a href="https://www.youtube.com/watch?v=9zdD7lfB0Fs[candles burning in space].
 ```
 
 

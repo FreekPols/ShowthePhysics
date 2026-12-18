@@ -35,7 +35,7 @@ This demonstration shows the alternating voltage across a (incandescent-bicycle)
 width: 70%
 align: center
 name: demo48_fig1
-alt: the setup with light bulbs in series and a voltage meter
+:alt: the setup with light bulbs in series and a voltage meter
 ---
 The setup includes a voltage sensor (range -10 to 10 V) and a luminosity sensor.
 ```
@@ -47,21 +47,21 @@ The setup includes a voltage sensor (range -10 to 10 V) and a luminosity sensor.
 * Voltage sensor
 * Luminosity sensor
 * Educational science software or an oscilloscope
-* Optional: table top set of fluorescent light, see {numref}`Figure {number}<demo48_fig3>`
+* Optional: table top set of fluorescent light, see @demo48_fig3
 
 ```{figure} demo48_figure3.jpg
 ---
 width: 70%
 align: center
 name: demo48_fig3
-alt: a setup with a incandescent lamp and a photodiode
+:alt: a setup with a incandescent lamp and a photodiode
 ---
 Optionally one can do measurement on a fluorescent light.
 ```
 
 (demo48_subsec_preparation)=
 ## Preparation
-Set up the apparatus as shown in {numref}`Figure {number}<demo48_fig1>`. Connect the voltage and luminosity sensors to your measurement device. Ensure the digital readings can be seen by all students. Test the luminosity sensor and adjust its distance from the lamp so that the measured luminosity is within the sensor's range. Set a trigger condition to enhance the display of both signals.
+Set up the apparatus as shown in @demo48_fig1. Connect the voltage and luminosity sensors to your measurement device. Ensure the digital readings can be seen by all students. Test the luminosity sensor and adjust its distance from the lamp so that the measured luminosity is within the sensor's range. Set a trigger condition to enhance the display of both signals.
 
 ```{tip}
 Secure the luminosity sensor in a stand to keep it at the correct height above the lamp and prevent it from receiving too much or too little light.
@@ -72,7 +72,7 @@ Secure the luminosity sensor in a stand to keep it at the correct height above t
 width: 70%
 align: center
 name: demo48_fig2
-alt: the graphs in one diagram showing the applied and measured voltage. Frequency of measured voltage across light is twice as high.
+:alt: the graphs in one diagram showing the applied and measured voltage. Frequency of measured voltage across light is twice as high.
 ---
 Two measurements in one diagram: the alternating voltage across the lamp and the luminosity of the lamp over time.
 ```
@@ -94,7 +94,7 @@ Two measurements in one diagram: the alternating voltage across the lamp and the
 width: 70%
 align: center
 name: demo48_fig4
-alt: oscilloscope showing the actual measurement
+:alt: oscilloscope showing the actual measurement
 ---
 Why is the measured frequency 100 Hz?
 ```

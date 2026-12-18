@@ -7,9 +7,7 @@ authors:
 (demo01)=
 # Introducing a particle model to explain the coloring of eggs 
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 30 + 30 + 30 min |
@@ -24,6 +22,8 @@ In this activity the shell of a raw egg is removed without boiling it. Next, stu
 
 (demo01_subsec_equipment)=
 ## Equipment
+````{grid} 2
+```{grid-item}
 * 10 eggs or more
 * 10 jam jars (or beakers)
 * 2 litres of organic vinegar (not cleaning vinegar)
@@ -32,12 +32,16 @@ In this activity the shell of a raw egg is removed without boiling it. Next, stu
 * Syringe without needle 
 * Salt
 * Various food colorings (try an Asian food shop)
+```
+```{grid-item}
 * A choice of other ‘test substances’ from the kitchen: 
     * Tea
     * Milk
     * Salad oil
     * Instant coffee
     * Coloured soft drinks 
+```
+```` 
 
 ```{warning} 
 Use only safe, harmless substances. Boil the shell-less eggs in a fuming cupboard, if possible.
@@ -49,7 +53,8 @@ Photograph the 10 eggs. Preserve one egg with its shell, place the rest in organ
 
 (demo01_subsec_procedure)=
 ## Procedure
-(demo01_subsec_1.-orientation-(30-min))=
+
+(demo01_subsec_orientation)=
 ### 1. Orientation (30 min)
 This first step takes about 15 min.
 
@@ -65,10 +70,9 @@ Students often come up with the following ideas.
 Cut one of the eggs in a bowl, fill the syringe with its contents, remove the air, close the syringe and try to compress it. Conclusion?
 
 ```{figure} demo01_figure1.JPG
----
-width: 50%
-align: center
-alt: an unboiled egg in shell in jar with vinegar
+:width: 50%
+:align: center
+:alt: an unboiled egg in shell in jar with vinegar
 ---
 An unboiled egg in vinegar.
 ```
@@ -84,15 +88,14 @@ An unboiled egg in vinegar.
 Together, decide which other substances you want to test (include some food coloring liquids) and how you will do that. One way that works is: place a raw egg without shell in (a solution of) the test substance overnight, the next day boil the water slowly (to avoid breakage) and cook the egg (it may take a long time to solidify), then open it and investigate the contents.
 
 ```{figure} demo01_figure2.JPG
----
-width: 50%
-align: center
-alt: unboiled egg without its shell in hands of experimenter
+:width: 50%
+:align: center
+:alt: unboiled egg without its shell in hands of experimenter
 ---
 Unboiled egg without its shell.
 ```
 
-(demo01_subsec_2.-collecting-and-presenting-observations-(30-min))=
+(demo01_subsec_-collecting-and-presenting-observations)=
 ### 2. Collecting and presenting observations (30 min)
 The second session continues after the plan has been carried out, and the eggs with test substances have been boiled. The observations of the contents by watching and tasting should lead to the following conclusions, among others:
 - the egg contains a second membrane that surrounds the yolk;
@@ -100,8 +103,10 @@ The second session continues after the plan has been carried out, and the eggs w
 - salt and vinegar penetrate both membranes;
 - food coloring liquids penetrate the outer, but not the inner membrane.
 
-Produce a systematic overview of the observations, for example in an observations table like Table 1. The research question has been modified into: ***Which substances can penetrate the outer membrane, and which of these can also pass through the inner membrane?***
+Produce a systematic overview of the observations, for example in an observations table like @table_subst. The research question has been modified into: ***Which substances can penetrate the outer membrane, and which of these can also pass through the inner membrane?***
 
+```{table}
+:name: table_subst
 |     Name of substance:      |     Passes through outer membrane (yes/no)    |     Passes through inner membrane (yes/no)    |     Column 4    |
 |-----------------------------|-----------------------------------------------|-----------------------------------------------|-----------------|
 |     Egg white               |     No                                        |     No                                        |                 |
@@ -110,28 +115,28 @@ Produce a systematic overview of the observations, for example in an observation
 |     Vinegar                 |     Yes                                       |     Yes                                       |                 |
 |     Green food coloring    |     Yes                                       |     No                                        |                 |
 |     Red food coloring      |     Yes                                       |     No                                        |                 |
+```
 
-
-(demo01_subsec_3.-interpretations-and-conclusions,-answering-the-research-question-(30-min))=
+(demo01_subsec_-interpretations-and-conclusions-answering-the-research-question)=
 ### 3. Interpretations and conclusions, answering the research question (30 min)
 What causes some substances to pass through both membranes, others to pass through the outer one only, and yet others to pass through neither? Challenge the students to answer this question. Acknowledge and appreciate all of the ideas the students offer, but critically assess with the whole class whether each of the explanations is indeed able to explain all of the observations.
 
 ```{figure} demo01_figure3.JPG
----
-width: 50%
-align: center
-alt: open egg, egg white is colored, inner part is still yellow.
----
+:width: 50%
+:align: center
+:alt: open egg, egg white is colored, inner part is still yellow.
+
 Food coloring penetrates the outer but not the inner membrane.
 ```
 
-Subsequently suggest, (if the suggestion has not been made yet): imagine that a certain substance consists of very tiny particles that are all of the exact same size. Particles of other substances may be of a different size. Some substances consist of larger particles, others have smaller ones. Also, imagine that the 'skin' or membrane is not entirely closed but has tiny holes, similar to the pores in your own skin. Finally, imagine that in liquids like yolk the particles are all continuously moving in a zigzag motion: think of the balls in a ball pit and imagine that they are all swarming in the pit. In solids, on the other hand, the particles are thought to stay roughly in place, like the seeds in a muesli bar, but shaking about on their spots. It is impossible, however, to see the swarming (in liquids) or shaking (in membranes) of the particles. They are much too small for that, but there are <a href="https://phet.colorado.edu/en/simulations/membrane-channels" target="_blank">nice simulations to visualize the particles' behavior</a> (embedded below).
+Subsequently suggest, (if the suggestion has not been made yet): imagine that a certain substance consists of very tiny particles that are all of the exact same size. Particles of other substances may be of a different size. Some substances consist of larger particles, others have smaller ones. Also, imagine that the 'skin' or membrane is not entirely closed but has tiny holes, similar to the pores in your own skin. Finally, imagine that in liquids like yolk the particles are all continuously moving in a zigzag motion: think of the balls in a ball pit and imagine that they are all swarming in the pit. In solids, on the other hand, the particles are thought to stay roughly in place, like the seeds in a muesli bar, but shaking about on their spots. It is impossible, however, to see the swarming (in liquids) or shaking (in membranes) of the particles. They are much too small for that, but there are [nice simulations to visualize the particles' behavior](https://phet.colorado.edu/en/simulations/membrane-channels).
 
-<iframe src="https://phet.colorado.edu/sims/cheerpj/membrane-channels/latest/membrane-channels.html?simulation=membrane-channels"
-        width="800px"
-        height="800px"        
-        allowfullscreen>
-</iframe>
++++{"no-pdf": true}
+```{iframe} https://phet.colorado.edu/sims/cheerpj/membrane-channels/latest/membrane-channels.html?simulation=membrane-channels
+
+The PheT simulation embedded
+```
++++
 
 *Questions for discussion (to be used for example in a think-pair-share activity)*
 

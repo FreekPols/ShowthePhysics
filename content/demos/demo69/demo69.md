@@ -10,7 +10,7 @@ subtitle: Accelerating along a slope
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 20-30 minutes |
@@ -45,19 +45,10 @@ Position, velocity, and acceleration
 - Slope ~15 cm wide, 50 cm long
 - Computer and projection.
 
-Information about using the IOLab can be found <a href="https://www.iolab.science/getting_started.html" target="_blank">here</a>, and an introductory video below (use automated translation):
+Information about using the IOLab can be found <a href="https://www.iolab.science/getting_started.html[here], and an introductory video below (use automated translation):
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/PwPCHZAv_gs"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/PwPCHZAv_gs
+```
 
 (demo69_subsec_preparation)=
 ## Preparation
@@ -76,16 +67,15 @@ Familiarize yourself with the IOlab, find out hot to read out sensors and start 
 7. Question to check students' understanding: A fun children's game is shooting a ball and then catching it. Draw the ($v,t$) graph of the ball from the moment you shoot it until you catch it.
 
 ```{figure} demo69_figure3.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 Shooting a ball
 ```
 
 (demo69_subsec_physics-background)=
 ## Physics background
-The kink in the ($v,t$)-graph at $v$=0m/s (see {numref}`Figure {number} <demo69_fig4>` occurs because the friction force changes direction at the highest point reached.
+The kink in the ($v,t$)-graph at $v$=0m/s (see @demo69_fig4 occurs because the friction force changes direction at the highest point reached.
 
 ```{figure} demo69_figure4.jpg
 ---

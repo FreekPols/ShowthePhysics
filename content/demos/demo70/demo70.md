@@ -9,7 +9,7 @@ subtitle: Exploring the Nature of Science
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 15-30 minutes |
@@ -18,17 +18,8 @@ subtitle: Exploring the Nature of Science
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/Pe9XzsuTeQ8?si=Op1m-3NHUNfRt31o"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/Pe9XzsuTeQ8?si=Op1m-3NHUNfRt31o
+```
 
 
 (demo70_subsec_introduction)=
@@ -53,7 +44,7 @@ The cylinder puzzle - A model of the universe
 
 (demo70_subsec_preparation)=
 ## Preparation
-Make four holes in the cylinder. Use two pieces of cord, thread them through the holes, with one passing over the other inside the cylinder, for example as shown at the top left of {numref}`Figure {number} <demo70_figure2>`. Adjust them: both strings should loosely fit inside the cylinder. Tie knots at the ends and cut to size. Then, pull on one of the knots: this should result in something like {numref}`Figure {number} <fig:cylinder_puzzle1>`. Each time a knot is pulled, a few centimeters of rope should come out there, while the protruding piece is pulled inward.
+Make four holes in the cylinder. Use two pieces of cord, thread them through the holes, with one passing over the other inside the cylinder, for example as shown at the top left of @demo70_figure2. Adjust them: both strings should loosely fit inside the cylinder. Tie knots at the ends and cut to size. Then, pull on one of the knots: this should result in something like @fig:cylinder_puzzle1. Each time a knot is pulled, a few centimeters of rope should come out there, while the protruding piece is pulled inward.
 ```{figure} demo70_figure2.png
 ---
 width: 80%
@@ -77,7 +68,7 @@ Next pull on three knots successively with a short, firm tug, for example, **A**
     - *Are you sure now what's inside the cylinder? Why?*\
     Coming up with a good explanation is an excellent achievement. But you still don't know for sure what's inside: you would have to look.
     - *Do you think everyone found the same solution? Compare the solutions.*\
-    There are many possible solutions: {numref}`Figure {number} <demo70_figure2>` shows a few. This also indicates that we still don't know for sure what's inside the cylinder.
+    There are many possible solutions: @demo70_figure2 shows a few. This also indicates that we still don't know for sure what's inside the cylinder.
     - *How certain are you of your model? Does it need further testing? What would you do? How much more work is needed?*\
     You're only really finished testing when you know what's really inside the cylinder. If your predictions keep turning out to be correct, you may claim that your model is very good. But all models in the figure predict the same things, so which one is the one that shows the real inside?
 5. **Reflection.** Is this science? 

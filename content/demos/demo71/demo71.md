@@ -9,7 +9,7 @@ subtitle: Nature of Science with a siphon
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 30 minutes |
@@ -18,17 +18,8 @@ subtitle: Nature of Science with a siphon
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/V96T3VjjuIc?si=4srWF8VcXYkpJ9mv"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/V96T3VjjuIc?si=4srWF8VcXYkpJ9mv
+```
 
 ``` {note}
 The video is a little different from the performance described below. In the actual demonstration pouring the fluid collected on the right in the funnel on the left should start the water flow. Moreover, the larger the bottle inside, the longer the water keeps coming and the more surprising the phenomenon!
@@ -41,9 +32,8 @@ Demonstrate a surprising phenomenon and use it to develop understanding of the N
 This demonstration is an idea from {cite:t}`boujaoude1995demonstrating` and further described in{cite:t}`lederman1998avoiding`.
 
 ```{figure} demo71_figure3.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 The Magic box.
 ```
@@ -67,11 +57,10 @@ The Magic box.
 Place the box on a short side, lid at the back. Drill two holes on top, place the funnels in them. Drill a hole on each side of the box. Attach a tube to the first funnel (on the right), feed it into the overflow vessel, and lead the overflow tube to the outside through a hole on the side. Place the overflow vessel so that the overflow point is above the lowest point of the outflow tube. Place a large beaker underneath.
 
 ```{figure} demo71_figure4.jpg
+:width: 50%
+:align: center
 ---
-width: 50%
-align: center
----
-The Magic box (see {numref}`Figure {number} <demo71_fig2>` for a schematic of the left side).
+The Magic box (see @demo71_fig2 for a schematic of the left side).
 ```
 
 Do the same for the second funnel, except that now there is a siphon between the inlet and outlet. Make the siphon by removing the bottom from a water bottle. Drill a hole in the cap of the bottle, attach a long piece of tube, glue the tube securely, and put the cap back on the bottle. Now invert the bottle and suspend it inside the box, below the second funnel. The outlet of the second funnel should let the water enter the inverted bottle: make sure there is no leakage. 
@@ -119,7 +108,7 @@ The following aspects of Nature of Science can be clarified based on discussing 
 
 (demo71_subsec_physics-background)=
 ## Physics background
-Looking at {numref}`Figure {number} <demo71_fig2>`, initially, the siphon is almost filled to the top (left). With the little extra liquid from the small beaker, the liquid at A turns the corner. The upward and downward parts of the tube remains completely filled throughout the process. The force that drives the water out of the siphon and into the tube is due to the pressure difference between A (1 bar) and B (liquid pressure at depth AB). This becomes smaller as it empties, but is zero only when the siphon is completely empty (if the set-up accords with the diagram).
+Looking at @demo71_fig2, initially, the siphon is almost filled to the top (left). With the little extra liquid from the small beaker, the liquid at A turns the corner. The upward and downward parts of the tube remains completely filled throughout the process. The force that drives the water out of the siphon and into the tube is due to the pressure difference between A (1 bar) and B (liquid pressure at depth AB). This becomes smaller as it empties, but is zero only when the siphon is completely empty (if the set-up accords with the diagram).
 
 ```{figure} demo71_figure2.png
 ---

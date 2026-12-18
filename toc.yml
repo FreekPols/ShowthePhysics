@@ -10,7 +10,7 @@ project:
       - file: content/Introduction/Preface2.md
       - file: content/Introduction/Authors.md
       - file: content/Introduction/NVON.md
-      - file: content/Introduction/Python summary.md
+      - file: content/Introduction/Pythonsummary.md
       - file: content/Introduction/tableOC.md
     
     - title: Pedagogy

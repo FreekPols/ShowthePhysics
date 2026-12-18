@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 minutes |
@@ -16,27 +16,17 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/pENy-iNx1u4"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/pENy-iNx1u4
+```
 
 (demo90_subsec_introduction)=
 ## Introduction
 A wine glass and a small ball are easy to find in any school. With some practice, the ball can be kept spinning inside the inverted glass for quite some time. Beginners use a wine glass with a narrower bowl that tapers upwards. Skilled demonstrators use a wine glass with less tapering.
 
 ```{figure} demo90_figure1.jpg
----
-width: 50%
-align: center
-alt: A wine glass, bottom up, with a ball inside.
+:width: 50%
+:align: center
+:alt: A wine glass, bottom up, with a ball inside.
 ---
 A wine glass with a ball describing circles.
 ```
@@ -60,7 +50,7 @@ Practice the demonstration several times (see Procedure 1). After some practice,
 2. *Why doesn't the ball fall out of the glass?*
 3. Create a force diagram of the situation.
 4. A question to assess students' understanding: *Would the demonstration still work if the glass wall were perfectly smooth?*
-5. A second question to assess students' understanding: *How come motorcyclists can ride on the <a href="https://www.youtube.com/watch?v=P5ZtnIi7W0g" target="_blank">Wall of Death</a> when they have the right speed?*
+5. A second question to assess students' understanding: *How come motorcyclists can ride on the <a href="https://www.youtube.com/watch?v=P5ZtnIi7W0g[Wall of Death] when they have the right speed?*
 
 (demo90_subsec_physics-background)=
 ## Physics background

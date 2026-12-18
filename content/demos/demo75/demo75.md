@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 20-30 minutes |
@@ -21,10 +21,9 @@ authors:
 To let students experience the process of cooling solid objects, we observe the cooling of iron spheres with different diameters using a FLIR camera (C5). It is clearly visible that the smallest sphere cools down faster than the larger spheres. The approach was used in an experiment conducted in the 18$^{th}$ century by George-Louis Leclerc with the objective of determining the age of the Earth.
 
 ```{figure} demo75_figure1.jpeg
----
-width: 50%
-align: center
-name: fig:demo75_setup1
+:width: 50%
+:align: center
+:name: fig:demo75_setup1
 ---
 The setup with a plastic test tube rack to place the spheres on.
 ```
@@ -43,13 +42,12 @@ This description uses [Coach 7](https://cma-science.nl/coach7_desktop_downloads_
 
 (demo75_subsec_preparation)=
 ## Preparation
-1. Set up a measurement setup as shown in Figures {numref}`{number}<fig:demo75_setup1>` and {numref}`{number}<fig:demo75_setup2>`.
+1. Set up a measurement setup as shown in Figures {numref}`{number}<fig:demo75_setup1 and {numref}`{number}<fig:demo75_setup2.
 
 ```{figure} demo75_figure3.jpeg
----
-width: 50%
-align: center
-name: fig:demo75_setup2
+:width: 50%
+:align: center
+:name: fig:demo75_setup2
 ---
 Another view of the setup looking at the test tube rack to place the balls on and an IR camera filming.
 ```
@@ -70,21 +68,20 @@ Another view of the setup looking at the test tube rack to place the balls on an
 6. Perform the measurement. After heating the spheres in boiling water, quickly position them in the setup. Start the measurement with the FLIR IR camera.
 
 ```{figure} demo75_figure2.jpg
----
-width: 50%
-align: center
-name: fig:FLIR_C5_measurement
+:width: 50%
+:align: center
+:name: fig:FLIR_C5_measurement
 ---
 Screenshot of the FLIR C5 measurement. The temperature range is set manually.
 ```
 
 7. Discuss the results. *Which explanation fits best?*
-8. Optionally tell the <a href="https://www.sciencedirect.com/science/article/pii/S1631071317300731" target="_blank">tale of George-Louis Leclerc</a> and his determination of the age of the Earth.
+8. Optionally tell the <a href="https://www.sciencedirect.com/science/article/pii/S1631071317300731[tale of George-Louis Leclerc] and his determination of the age of the Earth.
 
 9. A question to check students' understanding: *Can you determine the age of the Earth with this method?*
 
 ```{tip}
-*	Project the measurement via the computer onto a screen or interactive whiteboard. Ensure that the temperature is easy to follow, for example by aiming a temperature spot from the camera at a sphere. The FLIR C5 camera can also be set to a manual temperature range, so that the room temperature is not visible (see {numref}`Figure {number} <fig:FLIR_C5_measurement>`).
+*	Project the measurement via the computer onto a screen or interactive whiteboard. Ensure that the temperature is easy to follow, for example by aiming a temperature spot from the camera at a sphere. The FLIR C5 camera can also be set to a manual temperature range, so that the room temperature is not visible (see @fig:FLIR_C5_measurement).
 *	Place the spheres on a surface such as chocolate bars, so that the amount of thermal energy per sphere is visible afterwards by the amount of melted chocolate.
 *	Place the spheres in an oven to reach a higher temperature. Be extra careful when handling the spheres then.
 ```

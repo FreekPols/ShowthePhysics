@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Paul Hupkens and Ed van den Berg |
 | Time | 15 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/MCbYxQu5ZrA?si=5OgDoOz5mU4CDqUL"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/MCbYxQu5ZrA?si=5OgDoOz5mU4CDqUL
+```
 
 (demo54_subsec_introduction)=
 ## Introduction
@@ -44,10 +35,9 @@ Expanding shaving cream or balloons, boiling water without heat supply, and more
 - Safety goggles
 
 ```{figure} demo54_figure3.jpg
----
-width: 50%
-align: center
-name: demo54_fig3
+:width: 50%
+:align: center
+:name: demo54_fig3
 ---
 Inflating a balloon and a sponge under the bell jar.
 ```
@@ -61,9 +51,8 @@ Set up all materials. Pre-inflate the balloon a little and tie it off.
 1. *I have a cylinder here and will put some shaving cream in it. Next, we will start vacuuming out the air. What will happen to the shaving cream? Write down your prediction and explain your reasoning* (predict-explain).
 2. Perform the demonstration: the shaving cream swells up. *Explain why!* (observe-explain). Air is trapped in closed pockets within the shaving cream. As the air pressure outside the cream decreases, these pockets of air expand until the air pressure inside and outside the pockets is equal.
 ```{figure} demo54_figure1.JPG
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 Shaving cream.
 ```
@@ -71,15 +60,14 @@ Shaving cream.
 4. The water starts to boil (observe) without any added heat. Bubbles form at the bottom of the glass and rise to the top. *How is this possible? What is boiling? What does pressure have to do with it?*
 
 ```{figure} demo54_figure2.JPG
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 Boiling water at room temperature under the bell jar
 ```
 5. *What happens to the temperature during the 'boiling'? Why do you think that is?* Students can predict here.
 6. The temperature should drop because the phase transition requires energy (the water may actually freeze if only a little bit of water is used!).
-7. Finally, place a slightly inflated balloon and a sponge under the bell jar, see {numref}`Figure {number}<demo54_fig3>`, and ask students to predict what will happen to both. Will the balloon get bigger, smaller, or stay the same? Why? Will the sponge get bigger, smaller, or stay the same? Why? Perhaps place a wager.
+7. Finally, place a slightly inflated balloon and a sponge under the bell jar, see @demo54_fig3, and ask students to predict what will happen to both. Will the balloon get bigger, smaller, or stay the same? Why? Will the sponge get bigger, smaller, or stay the same? Why? Perhaps place a wager.
 8. Predictions might be well-reasoned, such as the sponge swelling because air pockets inside it expand. This turns out not to happen—the conclusion being that the air within the sponge can freely move out.
 
 (demo54_subsec_physics-background)=

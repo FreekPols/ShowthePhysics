@@ -7,29 +7,15 @@ subtitle: "Violating conservation of momentum?"
 (demo15)=
 # Self-propelling car 
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Leo te Brinke |
 | Time | 15 minutes |
 | Age group | 15 - 18 |
 | Concepts | (conservation of) linear momentum, Newtons third law, rolling resistance |
 
-
-
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/AlzA5F4IBhw"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
-
+```{iframe} https://www.youtube.com/embed/AlzA5F4IBhw
+```
 
 (demo15_subsec_introduction)=
 ## Introduction
@@ -42,12 +28,12 @@ This experiment will only succeed if the cart is not running too smoothly, so fr
 (demo15_subsec_equipment)=
 ## Equipment
 A suitable cart with a specially-prepared asymmetric pendulum, with a suitable mass on a suitable surface.
+
 ```{figure} demo15_figure1.jpg
----
-width: 50%
-align: center
-alt: the setup of the self-propelling car
----
+:width: 50%
+:align: center
+:alt: the setup of the self-propelling car
+
 The self-propelling car
 ```
 
@@ -68,7 +54,7 @@ Now it’s a matter of trial-and error: due to resistance the cart should only m
 
 After all the cart should jerkily ride into one direction, after releasing the pendulum. 
 
-Our cart has a total mass of about one kilogram (including the pendulum), the mass of the pendulum is 0.10 kg, the pendulum has a length of 65 cm and the crossbar is about 45 cm underneath the point of suspension.
+Our cart has a total mass of about one kilogram (including the pendulum), the mass of the pendulum is $0.10 \; \mathrm{kg}$, the pendulum has a length of $65 \; \mathrm{cm}$ and the crossbar is about $45 \; \mathrm{cm}$ underneath the point of suspension.
 
 (demo15_subsec_procedure)=
 ## Procedure
@@ -81,11 +67,10 @@ The final question is whether there is a way to get the cart moving in one direc
 Ask the audience to look closely at the motion of the cart: during which stage of the oscillation does it move?
 
 ```{figure} demo15_figure2.jpg
----
-width: 50%
-align: center
-alt: a close up showing the end of the pendulum and the cart
----
+:width: 50%
+:align: center
+:alt: a close up showing the end of the pendulum and the cart
+
 Showroomview
 ```
 

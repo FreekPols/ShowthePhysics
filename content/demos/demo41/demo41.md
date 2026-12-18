@@ -17,7 +17,7 @@ jupyter:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 10 minutes |
@@ -48,21 +48,21 @@ This demonstration was inspired by a question from the Dutch National Science Qu
 ## Preparation
 * Remove the bottoms of the PET bottles. Secure the tubes in the caps using a glue gun.
 * Place the PET bottles in the stand as shown in the photo with the spouts facing downward.
-* Ask a student to keep the tubes closed with their fingers to prevent the water from flowing out (see {numref}`Figure {number} (left) <demo41_fig1>`). Fill both bottles to the same height with water.
+* Ask a student to keep the tubes closed with their fingers to prevent the water from flowing out (see {numref}`Figure {number} (left) <demo41_fig1). Fill both bottles to the same height with water.
 * Position the bucket or drip tray beneath the bottles to keep the classroom dry!
 
 (demo41_subsec_procedure)=
 ## Procedure
-Let students predict and explain which bottle they think will empty faster. Encourage them to explain their predictions thoroughly. Once enough ideas have been collected and no further ideas or explanations are forthcoming, have the student simultaneously release the tubes and let the bottles empty (see {numref}`Figure {number} (middle) <demo41_fig1>`).
+Let students predict and explain which bottle they think will empty faster. Encourage them to explain their predictions thoroughly. Once enough ideas have been collected and no further ideas or explanations are forthcoming, have the student simultaneously release the tubes and let the bottles empty (see {numref}`Figure {number} (middle) <demo41_fig1).
 
-The bottle with the longer tube empties first (see {numref}`Figure {number} (right) <demo41_fig1>`).
+The bottle with the longer tube empties first (see {numref}`Figure {number} (right) <demo41_fig1).
 
 ```{figure} demo41_figure1.png
 ---
 width: 90%
 align: center
 name: demo41_fig1
-alt: three side by side pictures of the water level in the two bottles at various stages
+:alt: three side by side pictures of the water level in the two bottles at various stages
 ---
 The various stages of the demonstration.\
 *left* The setup just before conducting the experiment.\

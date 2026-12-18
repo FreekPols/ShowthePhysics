@@ -19,7 +19,7 @@ jupyter:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen and Ed van den Berg |
 | Time | 10-20 minutes |
@@ -38,7 +38,7 @@ Experimentally verifying a formula might seem trivial, but when you ask students
 width: 70%
 align: center
 name: demo37_fig1
-alt: the setup, a syringe connected to a pressure sensor.
+:alt: the setup, a syringe connected to a pressure sensor.
 ---
 The experimental setup, with a syringe and a pressure sensor.
 ```
@@ -51,7 +51,7 @@ The experimental setup, with a syringe and a pressure sensor.
 
 (demo37_subsec_preparation)=
 ## Preparation
-Set up the apparatus as shown in {numref}`Figure {number} <demo37_fig1>`. Connect the pressure sensor to an interface and start the measurement program. Record both volume and pressure (at least eight different readings). 
+Set up the apparatus as shown in @demo37_fig1. Connect the pressure sensor to an interface and start the measurement program. Record both volume and pressure (at least eight different readings). 
 
 
 ```{tip}

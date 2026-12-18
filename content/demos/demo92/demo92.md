@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 30-50 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/gkH8Ex7yCb0?si=U9-DhuiCTP_jFPt3"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/gkH8Ex7yCb0?si=U9-DhuiCTP_jFPt3
+```
 
 (demo92_subsec_introduction)=
 ## Introduction
@@ -36,7 +27,7 @@ If you let a bunch of different round objects roll down a slope, some will be fa
 ---
 width: 80%
 align: center
-alt: several objects that can roll lined up
+:alt: several objects that can roll lined up
 ---
 Which rolling object reaches the bottom first?
 ```
@@ -61,26 +52,17 @@ Practice pulling away from the block so that all objects start rolling at the sa
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/PY2blUzvXvQ?si=PzcmCcQzGvPmgHVM"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/PY2blUzvXvQ?si=PzcmCcQzGvPmgHVM
+```
 
-*A slightly altered version of the demo, the materials used in the video are shown in {numref}`Figure {number} <demo92_figure3>`.*
+*A slightly altered version of the demo, the materials used in the video are shown in @demo92_figure3.*
 
 ```{figure} demo92_figure3.jpg
 ---
 width: 70%
 align: center
 name: demo92_figure3
-alt: three cilinders, one without center core
+:alt: three cilinders, one without center core
 ---
 The materials as used in the video.
 ```
@@ -95,7 +77,7 @@ The materials as used in the video.
 ---
 width: 70%
 align: center
-alt: various objects rolling down a hill
+:alt: various objects rolling down a hill
 ---
 Can we create order?
 ```

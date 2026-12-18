@@ -2,7 +2,7 @@
 author: 
   - Freek Pols
 ---
-
+(preface)=
 # Preface from the editor
 
 ## Preface to the second edition
@@ -38,7 +38,7 @@ Freek Pols *(editor)*\
 ```{figure} Figures/FP.JPG
 ---
 width: 70%
-alt: two of the authors doing a physics demonstration at a workshop. Freek is standing on the table.
+:alt: two of the authors doing a physics demonstration at a workshop. Freek is standing on the table.
 ---
 Norbert (left) and Freek (on table) at a workshop on physics demonstrations.
 ```

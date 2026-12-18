@@ -56,14 +56,14 @@ The LiDar used in this experiment.\
 (demo62_subsec_preparation)=
 ## Preparation
 1. Place the phone in the tripod above the table. Ensure that the phone is perfectly horizontal. This can be checked with an app that indicates the tilt. 
-2. Place a pan directly under the phone's LiDAR sensor (see {numref}`Figure {number}<demo62_fig1>` at the right). Make sure the LiDAR sensor is aimed directly at the center of the pan. 
+2. Place a pan directly under the phone's LiDAR sensor (see @demo62_fig1 at the right). Make sure the LiDAR sensor is aimed directly at the center of the pan. 
 3. Verify the distance from the phone to the bottom of the pan using a tape measure.
 
 (demo62_subsec_procedure)=
 ## Procedure
-1. Provide some explanation about the operation of echo and sonar. Explain that this also works with invisible laser light, such as used in <a href="https://en.wikipedia.org/wiki/Lidar_traffic_enforcement" target="_blank">speed limit enforcement</a>.
+1. Provide some explanation about the operation of echo and sonar. Explain that this also works with invisible laser light, such as used in <a href="https://en.wikipedia.org/wiki/Lidar_traffic_enforcement[speed limit enforcement].
 2. Explain the demonstration. Indicate that you will perform a distance measurement with a phone with and without water.
-3. Draw a diagram on the board, such as the drawing in {numref}`Figure {number}<demo62_fig2>`.
+3. Draw a diagram on the board, such as the drawing in @demo62_fig2.
 4. Explain how the LiDAR sensor provides a distance measurement.
 5. Explain that you will pour water into the pan and then measure the distance again.
 6. Let the students predict what effect the water in the pan will have on the measurement.
@@ -77,10 +77,9 @@ The LiDar used in this experiment.\
     - *The same distance as with water.*
     
 ```{figure} demo62_figure2.jpg
----
-width: 50%
-align: center
-name: demo62_fig2
+:width: 50%
+:align: center
+:name: demo62_fig2
 ---
 S1 is the actual distance between the phone and the bottom of the pan, S2 is the distance between the phone and the water surface. S3 is the water depth. S4 is the distance measured by the app.
 ```

@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 30-40 minutes |
@@ -49,7 +49,7 @@ Introduce the bulbs as interesting distant 'stars'. Tell the students that they 
 
 Although the solution of which photos to take is simple, providing a coherent and complete reasoning is significantly more difficult. You need to photograph both bulbs once through a red filter and once through a blue filter with exactly the same settings. Next, you have to compare these images in order to answer the questions about temperature and distance. 
 
-During the debriefing, you can ask probing questions so that  students have to think back and forth firmly, ensuring they understand how to interpret observations using Wien's Displacement Law and Stefan-Boltzmann Law. To support their reasoning, you can show a diagram of spectra from black bodies, see {numref}`Figure {number} <demo80BBD>`. This helps to extract the temperature from the observations and helps to convey the idea that an object (star) with a higher temperature emits more power in all wavelength ranges.
+During the debriefing, you can ask probing questions so that  students have to think back and forth firmly, ensuring they understand how to interpret observations using Wien's Displacement Law and Stefan-Boltzmann Law. To support their reasoning, you can show a diagram of spectra from black bodies, see @demo80BBD. This helps to extract the temperature from the observations and helps to convey the idea that an object (star) with a higher temperature emits more power in all wavelength ranges.
 
 ```{figure} demo80_figure2.png
 ---
@@ -57,7 +57,7 @@ width: 90%
 align: center
 name: demo80BBD
 ---
-Black body spectrum, figure taken from <a href="https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg" target="_blank">https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg</a> (public domain).
+Black body spectrum, figure taken from <a href="https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg[https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg] (public domain).
 ```
 
 (demo80_subsec_physics-background)=
@@ -74,5 +74,5 @@ Having students work together in groups can reduce the problem.
 
 You can share students' photos using a project. In any case, make sure to have two usable photos available yourself!
 
-<a href="https://en.wikipedia.org/wiki/Color_index" target="_blank">Wikipedia</a> provides information about the relationship between color index and temperature. 
+<a href="https://en.wikipedia.org/wiki/Color_index[Wikipedia] provides information about the relationship between color index and temperature. 
 ```

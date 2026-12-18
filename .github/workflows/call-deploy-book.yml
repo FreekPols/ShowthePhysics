@@ -17,5 +17,5 @@ jobs:
       build_pdf: false
       execute_python: false
       run_nb_checks: false
-      run_fig_checks: false
+      run_fig_checks: true
       run_code_checks: false

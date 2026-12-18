@@ -9,7 +9,7 @@ subtitle: Center of mass demonstrations
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ed van den Berg |
 | Time | 10 minutes |
@@ -22,7 +22,7 @@ subtitle: Center of mass demonstrations
 ---
 width: 70%
 name: demo25_fig3
-alt: students standing with heels against wall trying to pick up money in front of them.
+:alt: students standing with heels against wall trying to pick up money in front of them.
 ---
 It is 'impossible' to pick up the money.
 ```
@@ -61,7 +61,7 @@ Alternative is to take someone from the audience to illustrate these movements.
 All of this takes some acting, but it is fun.
 6. Now hold the backpack in one hand with a stretched arm.
 - *How does the body adjust to make sure that the center of mass of heavy backpack and body is still above the feet?*
-7. Take some people from the audience and put them with their heels and buttocks against the wall. Put a bank note of \$5 of \$10 or equivalent currency in front of their feet ({numref}`Figure {number} <demo25_fig3>`). 
+7. Take some people from the audience and put them with their heels and buttocks against the wall. Put a bank note of \$5 of \$10 or equivalent currency in front of their feet (@demo25_fig3). 
 - *Keep your heels against the wall. If you can pick this up without falling, you can keep it.*\
 But this is impossible, to pick up the banknote, the upper part of the body has to bend far, the center of mass will pass the toes. 
 8.  Show the [photo of the child and the man on the see-saw](https://thenextweb.com/news/uk-tv-on-demand-service-seesaw-is-saved-at-the-death).

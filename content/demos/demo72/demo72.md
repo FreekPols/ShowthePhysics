@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 15 - 20 minutes |
@@ -20,17 +20,8 @@ authors:
 ## Introduction
 This is one of the 'Black Box' activities suitable for addressing 'how science works'. Students observe, infer, devise hypotheses, and then test them. They need to be creative because figuring out what exactly is happening is not simple. We may never even know...
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/FdRjyaKaSmk?si=R5mOFoA1z9g90Aet"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/FdRjyaKaSmk?si=R5mOFoA1z9g90Aet
+```
 
 (demo72_subsec_equipment)=
 ## Equipment
@@ -54,17 +45,16 @@ Fill the cylinder completely with the liquid and add the lead weight (wash your 
 7. Discuss and write up with the class what you have learned about science and about how science works. Together forward categorize and consolidate the answers: this is what they should remember from this lesson.
 
 
-Depending on the desired outcome, one or more aspects of NoS can be discussed, see <a href="https://www.nsta.org/nstas-official-positions/nature-science" target="_blank">https://www.nsta.org/nstas-official-positions/nature-science</a> and our [introduction](../../Pedagogy/Nos.md).
+Depending on the desired outcome, one or more aspects of NoS can be discussed, see <a href="https://www.nsta.org/nstas-official-positions/nature-science[https://www.nsta.org/nstas-official-positions/nature-science] and our [introduction](../../Pedagogy/Nos.md).
 
 (demo72_subsec_physics-background)=
 ## Physics background
-Due to the viscous liquid, the piece of lead will not remain at the bottom of the cylinder but stay slightly behind, see {numref}`Figure {number} <demo72_figure1>`. This results in a torque causing the cylinder to slow down and momentarily stop rolling. The lead sinks back to the bottom of the cylinder, allowing the cylinder to roll a bit further again.
+Due to the viscous liquid, the piece of lead will not remain at the bottom of the cylinder but stay slightly behind, see @demo72_figure1. This results in a torque causing the cylinder to slow down and momentarily stop rolling. The lead sinks back to the bottom of the cylinder, allowing the cylinder to roll a bit further again.
 
 ```{figure} demo72_figure1.jpg
----
-width: 50%
-align: center
-name: demo72_figure1
+:width: 50%
+:align: center
+:name: demo72_figure1
 ---
 The setup consists of a cylinder filled with a viscous liquid containing a piece of (fish) lead.
 ```

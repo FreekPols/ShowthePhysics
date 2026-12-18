@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 15 minutes |
@@ -21,7 +21,7 @@ authors:
 width: 70%
 align: center
 name: demo31_fig2
-alt: demonstrator heating a light bulb using a bunzenburner
+:alt: demonstrator heating a light bulb using a bunzenburner
 ---
 If you (carefully!) heat the piece of glass, the resistance value decreases and the light bulb lights up.
 ```
@@ -47,7 +47,7 @@ Make sure to wear safety glasses (the same for the front row of students or plac
 
 (demo31_subsec_preparation)=
 ## Preparation
-* Break the glass of one of the light bulbs. This works best with a hammer while the light bulb is completely wrapped in a layer of paper. Then remove the filament from the light bulb. Also remove any support for the filament, for example, with a glass saw. The lamp will then look like in {numref}`Figure {number} <demo31_fig3>` (without it glowing).
+* Break the glass of one of the light bulbs. This works best with a hammer while the light bulb is completely wrapped in a layer of paper. Then remove the filament from the light bulb. Also remove any support for the filament, for example, with a glass saw. The lamp will then look like in @demo31_fig3 (without it glowing).
 * Place the modified bulb and the intact bulb in a suitable socket, which is not too high on the rim (due to later heating). Connect these lamps in series with a switch.
 
 ```{warning}
@@ -59,7 +59,7 @@ Make sure to wear safety glasses (the same for the front row of students or plac
 width: 70%
 align: center
 name: demo31_fig3
-alt: heated glass bulb 
+:alt: heated glass bulb 
 ---
 The piece of glass continues to conduct even after it is removed from the flame. By blowing against this glass, you can cool it down and turn off the light bulb.
 ```
@@ -73,13 +73,12 @@ The piece of glass continues to conduct even after it is removed from the flame.
 * If you stop blowing and the power of the bulb is well chosen, the glass will heat up again, and the bulb will slowly light.
 
 ```{figure} demo31_figure3.png
+:width: 50%
+:align: center
+:name: demo31_fig1
+:alt: schematic of the circuit, glass represented as resistor 
 ---
-width: 50%
-align: center
-name: demo31_fig1
-alt: schematic of the circuit, glass represented as resistor 
----
-Circuit diagram of the setup. The resistor consists of a piece of glass (see {numref}`Figure {number} <demo31_fig3>`).
+Circuit diagram of the setup. The resistor consists of a piece of glass (see @demo31_fig3).
 ```
 
 (demo31_subsec_physics-background)=

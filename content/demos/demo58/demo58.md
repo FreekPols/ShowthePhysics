@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Karel Langendonck |
 | Time | 10-30 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/_pOtj7NNjmU?si=rXjZopnOuhgbQmi3"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/_pOtj7NNjmU?si=rXjZopnOuhgbQmi3
+```
 
 (demo58_subsec_introduction)=
 ## Introduction
@@ -51,7 +42,7 @@ The turntable with LEGO bricks
 
 (demo58_subsec_preparation)=
 ## Preparation
-Place a cube on the turntable of a record player, as shown in {numref}`Figure {number} <fig:turntable>`. LEGO bricks have been used as mass cubes in this setup. Determine the distance from the centre at which the cube will just slide when the turntable is turned on.
+Place a cube on the turntable of a record player, as shown in @fig:turntable. LEGO bricks have been used as mass cubes in this setup. Determine the distance from the centre at which the cube will just slide when the turntable is turned on.
 
 (demo58_subsec_procedure)=
 ## Procedure
@@ -65,27 +56,25 @@ Place a cube on the turntable of a record player, as shown in {numref}`Figure {n
 8.	A question to check students understanding: *Can you get a coefficient of friction greater than 1?*
 
 ```{figure} demo58_figure3.jpg
----
-width: 50%
-align: center
-name: demo58_fig3
+:width: 50%
+:align: center
+:name: demo58_fig3
 ---
 A variation of the demo using a tuneable turntable.
 ```
 
 (demo58_subsec_physics-background)=
 ## Physics background
-Three forces act on the cube (see {numref}`Figure {number}<fig:force_balance>`): the gravitational force $F_G$, the normal force $F_N$ and the shear friction force $F_F$. At the moment the cube is on the turntable of the record player, it is the sliding friction force that provides the centripetal force. The following then applies:
+Three forces act on the cube (see @fig:force_balance): the gravitational force $F_G$, the normal force $F_N$ and the shear friction force $F_F$. At the moment the cube is on the turntable of the record player, it is the sliding friction force that provides the centripetal force. The following then applies:
 
 $$F_F=F_{c}=\frac{mv^2}{r}$$
 
 In this equation, $F_F$ represents the friction force (in N), $F_c$ represents the centripetal force (in N), $m$ is the mass of the block (in kg), $v$ is the tangential velocity of the block (in m/s), and $r$ is the radius of the circular path (in m).
 
 ```{figure} demo58_figure2.jpg
----
-width: 50%
-align: center
-name: fig:force_balance
+:width: 50%
+:align: center
+:name: fig:force_balance
 ---
 Three forces on the cube
 ```

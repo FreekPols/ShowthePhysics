@@ -18,7 +18,7 @@ jupyter:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ad Mooldijk & Norbert van Veen |
 | Time | 10 minutes |
@@ -27,17 +27,8 @@ jupyter:
 
 
 	
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/ni2hIB_J7vQ?si=P3MzNVL-vzd1Y5q5"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/ni2hIB_J7vQ?si=P3MzNVL-vzd1Y5q5
+```
 
 (demo81_subsec_introduction)=
 ## Introduction
@@ -63,7 +54,7 @@ For the second part: mark the middle and a quarter length from the top of the ro
 ## Procedure
 (demo81_subsec_part-1)=
 ### Part 1
-1. Hold the rod in the middle and let it resonate by tapping it sideways against a table as in {numref}`Figure {number}<fig:demo81_2_figure1>`
+1. Hold the rod in the middle and let it resonate by tapping it sideways against a table as in @fig:demo81_2_figure1
 
 ```{figure} demo81_2_figure1.jpg
 ---
@@ -122,9 +113,8 @@ f = \frac{n \cdot v_{Al}}{2l}
 $$ (eq:demo81_1)
 
 ```{figure} demo81_1_figure3.jpg
----
-width: 50%
-align: center 
+:width: 50%
+:align: center 
 name: fig:tone_drawings
 ---
 The transversely drawn fundamental tone and the first overtone.
@@ -150,7 +140,7 @@ Results of audio spectrum measurement with phyphox and Fourier analysis in Coach
 ```{tip}
 - Do not hold the rod too tightly, as this will cause excessive damping.
 - It is important where you hold the rod: halfway or at a quarter. Rub the bottom of the rod in a short, quick motion. A hammer as a vibration source is handy if you have a rod with high density. 
-- When 'playing' the fundamental tone, an analysis tool will also find the second overtone, but not the frequency of the first overtone ({numref}`Figure {number}<fig_demo81_result>`). You can explain why this is with the help of {numref}`Figure {number}<fig:tone_drawings>`.
+- When 'playing' the fundamental tone, an analysis tool will also find the second overtone, but not the frequency of the first overtone (@fig_demo81_result). You can explain why this is with the help of @fig:tone_drawings.
 - Use Coach 7 with a short time (≈ 2 s) and a measurement frequency of about 2 kHz to perform as accurate Fourier analysis as possible.
 - Phyphox (Audio spectrum) quickly provides a measured frequency. The higher overtones are visible, but the corresponding peak values cannot be read. Export the measurement from phyphox to Excel.
 ```

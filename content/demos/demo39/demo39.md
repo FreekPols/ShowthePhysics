@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 15+ minutes |
@@ -17,10 +17,9 @@ authors:
 
 
 ```{figure} demo39_figure1.jpg
----
-width: 50%
-align: center
-alt: a fire tornado in a rotating trash can
+:width: 50%
+:align: center
+:alt: a fire tornado in a rotating trash can
 ---
 The fire tornado in a rotating trash can.
 ```
@@ -44,7 +43,7 @@ A rare and devastating phenomenon in forest fires in warm, dry areas is a fire t
 ---
 width: 70%
 align: center
-alt: various items next to the trash bin
+:alt: various items next to the trash bin
 ---
 Some items that can be useful if you want to investigate suggestions from students.
 ```
@@ -66,16 +65,15 @@ Try out various experiments calmly and resist the temptation to do something in 
 ## Procedure
 There are many ways to perform this demonstration. In the described execution, the emphasis is on research skills, particularly investigating a phenomenon and testing explanations.
 
-Start with a <a href="https://youtu.be/RGux3OOLhSw?si=7rYlvaSTr_PLRoO1&t=326" target="_blank">video</a> or photo of a real-life fire tornado. Then show the fire tornado in miniature. Invite the students to investigate this phenomenon focusing on the question: *What is needed to create a fire tornado in this experiment?* The {ref}`concept cartoon <demo39_fig3>` can be helpful if the students themselves don't come up with enough suggestions. 
+Start with a <a href="https://youtu.be/RGux3OOLhSw?si=7rYlvaSTr_PLRoO1&t=326[video] or photo of a real-life fire tornado. Then show the fire tornado in miniature. Invite the students to investigate this phenomenon focusing on the question: *What is needed to create a fire tornado in this experiment?* The {ref}`concept cartoon <demo39_fig3 can be helpful if the students themselves don't come up with enough suggestions. 
 
 Explicitly invite them to come up with various suggestions how such a tornado comes to existence. List their suggestions on the board. Some students might suggest an experiment; others will suggest various explanations. For the first group, it's important to ask what exactly the students want to find out. For the second group, ask them to come up with a corresponding experiment. Both routes to an experiment are important in science and can be named as such. Then, together with the class, come up with an experiment to test a possible influence for as many suggestions as possible.
 
 ```{figure} demo39_figure3.png
----
-width: 50%
-align: center
-name: demo39_fig3
-alt: a concept cartoon with various statements on the explanation of the fire tornado
+:width: 50%
+:align: center
+:name: demo39_fig3
+:alt: a concept cartoon with various statements on the explanation of the fire tornado
 ---
 The concept cartoon can help elicit ideas. You can go two ways with the statements shown: *what question is behind a statement* and *what experiment can you come up with for it?* By the way, all these people are somehow right.
 ```

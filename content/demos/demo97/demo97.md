@@ -17,7 +17,7 @@ jupyter:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Maarten van Woerkom |
 | Time | one hour |

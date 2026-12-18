@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10-20 minutes |
@@ -51,14 +51,14 @@ Setup with the aluminum tube on the left and the plastic tube on the right
 ## Preparation
 Secure the tubes in the stands. Position the tubes perfectly vertically. Connect a voltage sensor ($\pm$ 10 V) to the coils around the plastic tube. Connect the sensor to your measurement device or oscilloscope. Set a trigger so that the measurement start when the magnet passes the first coil. For the aluminum tube, a voltage sensor ($\pm$ 500 mV) is more suitable. Set the voltage sensor to 0 V. 
 
-For the measurements of {numref}`Figure {number}<demo86_fig2>`, we used a sample rate of 1000 measurements per second, a trigger time of 0.1 s (trigger on the voltage sensor at 100 mV) and ran the measurement for a maximum of 1 s.
+For the measurements of @demo86_fig2, we used a sample rate of 1000 measurements per second, a trigger time of 0.1 s (trigger on the voltage sensor at 100 mV) and ran the measurement for a maximum of 1 s.
 
 (demo86_subsec_procedure)=
 ## Procedure
 Move a magnet through a coil and demonstrate that it generates a voltage. (Sketch the graph of one movement of a magnet through a coil on the board.) 
 
 1. Let the magnet fall through the plastic tube.
-2. Display the ($U$,$t$) diagram of the magnet falling through the plastic tube (see {numref}`Figure {number}<demo86_fig2>`).
+2. Display the ($U$,$t$) diagram of the magnet falling through the plastic tube (see @demo86_fig2).
 
 ```{figure} demo86_figure2.jpg
 ---
@@ -70,7 +70,7 @@ Each of the six coils of the plastic tube produces a signal as the falling magne
 ```
 
 3. How do the six graphs compare to each other? Provide an explanation for the similarities and difference.
-4. Use the area determination under the Analysis/Processing option to show that the area under each peak of the coil graph gives the same value. The area value of such a peak is also equal to the area under a trough, see {numref}`Figure {number}<demo86_fig3>`.
+4. Use the area determination under the Analysis/Processing option to show that the area under each peak of the coil graph gives the same value. The area value of such a peak is also equal to the area under a trough, see @demo86_fig3.
 
 ```{figure} demo86_figure3.png
 ---

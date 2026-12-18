@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Leo te Brinke |
 | Time | 10 minutes |
@@ -21,7 +21,7 @@ authors:
 width: 70%
 align: center
 name: demo23_fig1
-alt: red laser shining on green led, led connected to digital multimeter indicating no voltage
+:alt: red laser shining on green led, led connected to digital multimeter indicating no voltage
 ---
 Red light shined on a green LED: no voltage.
 ``` 
@@ -48,20 +48,20 @@ Adhere to the regular safety rules when using with lasers!
 width: 70%
 align: center
 name: demo23_fig2
-alt: white light shining on green led connected to digital multimeter, output 1.38V
+:alt: white light shining on green led connected to digital multimeter, output 1.38V
 ---
 With white light, the DMM measures a voltage.
 ``` 
 
 (demo23_subsec_preparation)=
 ## Preparation
-For the first demonstration we make the LEDs shine by connecting each LED in forward direction in series with a resistor and a voltage source. Subsequent demonstrations are done without a voltage source, connecting  the LEDs directly to a Voltmeter and illuminated them with a laser pointer or other source ({numref}`Figures {number} <demo23_fig1>` and {numref}`{number} <demo23_fig2>`). Set the voltmeter to a range of 0 - 2V.
+For the first demonstration we make the LEDs shine by connecting each LED in forward direction in series with a resistor and a voltage source. Subsequent demonstrations are done without a voltage source, connecting  the LEDs directly to a Voltmeter and illuminated them with a laser pointer or other source ({numref}`Figures {number} <demo23_fig1 and {numref}`{number} <demo23_fig2). Set the voltmeter to a range of 0 - 2V.
 
 (demo23_subsec_procedure)=
 ## Procedure
 Here we use a red and a green LED but it could be other colors as long as one has a large wavelength and the other a much shorter wavelength. We connect both LEDs to the power supply and make them light. The LEDs convert electrical energy to light. *Would it be possible to do the opposite, to convert light into electrical energy? How can we investigate that?*
 
-We connect the red LED with the voltmeter and illuminate it with a red laser ({numref}`Figures {number} <demo23_fig1>`). *Would other colors of light such as white and green also generate a voltage over the LED?* Verify this with the white and green light sources ({numref}`Figures {number} <demo23_fig2>`).
+We connect the red LED with the voltmeter and illuminate it with a red laser ({numref}`Figures {number} <demo23_fig1). *Would other colors of light such as white and green also generate a voltage over the LED?* Verify this with the white and green light sources ({numref}`Figures {number} <demo23_fig2).
 
 *Would intensity influence the voltage? How can we investigate this?* Vary the distance between LED and laser pointer, or use a filter that reduces the intensity of the laser pointer. So a LED can act like a solar cell. 
 
@@ -83,7 +83,7 @@ To further support this idea we can also look again at the conversion of electri
 ---
 width: 70%
 align: center
-alt: a concept cartoon with four people stating their ideas of what is happening.
+:alt: a concept cartoon with four people stating their ideas of what is happening.
 ---
 A concept cartoon can be used to elicit students' ideas.
 ``` 

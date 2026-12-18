@@ -7,23 +7,18 @@ subtitle: Testing statements about electrostatics with a Van de Graaff generator
 (demo10)=
 # Does Van de Graaff not like a shower? 
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 15 minutes |
 | Age group | 15 - 18 |
 | Concepts | Charge, electrostatic induction, Coulomb force |
 
-
-
 ```{figure} demo10_figure1.jpg
----
-width: 80%
-align: center
-alt: soap bubbles above a Van de Graaff generator
----
+:width: 80%
+:align: center
+:alt: soap bubbles above a Van de Graaff generator
+
 The soap bubble gun and the Van de Graaff generator. In this picture, most bubbles move away from the generator. 
 ```
 
@@ -46,25 +41,25 @@ For the best visibility, the bubbles should be blown from above to the Van de Gr
 Blow the bubbles from above to the Van de Graaff generator (or let a student do this). Ask the students to write down their observations. You will probably get remarks such as 'the bubbles move away from the generator'. A good observer may have seen that initially the bubbles are moving towards the generator.
 
 ```{figure} demo10_figure2.jpg
----
-width: 70%
-align: center
-alt: soap bubbles above a Van de Graaff generator
----
+:width: 70%
+:align: center
+:alt: soap bubbles above a Van de Graaff generator
+:name: fig_demo10_fig2
+
 The bubbles on the left move towards the Van de Graaff generator, while the bubbles on the right move away from the generator. How is that possible?
 ```
 
-Then you start the process of developing explanations and testing these using (better) observations. The concept cartoon in {numref}`Figure {number} <demo10_fig3>` can be helpful as a start. It is important to determine what (observable) consequences each of the proposed explanations has. One can look for these in the experiment and help decide which explanation is the best one:
+Then you start the process of developing explanations and testing these using (better) observations. The concept cartoon in @demo10_fig3 can be helpful as a start. It is important to determine what (observable) consequences each of the proposed explanations has. One can look for these in the experiment and help decide which explanation is the best one:
 1.	The bubbles are neutral (carry no net charge) throughout the process: the bubbles will move towards the Van de Graaff generator just like small pieces of paper.
 2.	The bubbles are charged from the start: depending on the charge of the bubbles they will move towards the generator or away from it.
 3.	The bubbles get charged on the way: the bubbles will change their behavior halfway. First they move towards the generator (as in explanation 1) and then their behavior depends on the charge of the bubbles (as in explanation 2).
 
 ``` {figure} demo10_figure3.png
----
-width: 70%
-name: demo10_fig3
-alt: a cartoon with four different statements to express what is happening
----
+:width: 70%
+:name: demo10_fig3
+:alt: a cartoon with four different statements to express what is happening
+:name: fig_demo10_fig3
+
 The concept cartoon can be used to start the discussion.
 ```
 

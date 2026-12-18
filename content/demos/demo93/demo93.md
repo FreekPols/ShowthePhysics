@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 10 minutes |
@@ -36,7 +36,7 @@ Apply the safety measures required when using a laser.
 ---
 width: 100%
 align: center
-alt: laser - lens - lens - spring. Close up of laser shining on the spring
+:alt: laser - lens - lens - spring. Close up of laser shining on the spring
 ---
 The setup consists of a laser, a beam widener of two positive lenses and a spring. The inset below right shows the exposed spring in more detail. The screen is about 6.5 metres to the right of the feather.
 ```
@@ -63,17 +63,15 @@ Other concepts that could be addressed are:
 - The creation of natural scientific knowledge. Watson and Crick's use of the Wilkins and Franklin picture is controversial.
 
 ```{figure} demo93_figure2a.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 The interference pattern of a ballpoint pen spring in laser light. The pattern is a combination of a lattice pattern with a pattern of bending around a single thin wire. This image was in reality about 22 cm high. 
 ```
 
 ```{figure} demo93_figure4.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 Photo of the X-ray diffraction pattern of DNA. This picture, taken by Wilkins and Franklin, was used by Watson and Crick to confirm the double-helix structure of DNA. Find the similarities with the interference pattern of the ballpoint pen spring!
 ```
@@ -83,6 +81,6 @@ Photo of the X-ray diffraction pattern of DNA. This picture, taken by Wilkins an
 When radiation falls through an aperture, a diffraction pattern will be created. See further {cite:t}`Braun2011`.
 
 ```{admonition} Exercise
-A <a href="https://nvon.nl/examen/examen-2013-2-vwo-natuurkunde" target="_blank">Dutch national physics exam</a> question discusses this setup. They use a slightly different beam expander.
+A <a href="https://nvon.nl/examen/examen-2013-2-vwo-natuurkunde[Dutch national physics exam] question discusses this setup. They use a slightly different beam expander.
 ```
 

@@ -7,9 +7,7 @@ subtitle: Density of solids and floating and sinking
 (demo08)=
 # Magic Memory Balls
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Bart van Dalen |
 | Time | 10 minutes |
@@ -17,18 +15,8 @@ subtitle: Density of solids and floating and sinking
 | Concepts | Density, floating, sinking, buoyant force (Archimedes Law) |
 
 
-
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/PSft5KU3rjU?si=pou798Occ5HutTLp"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/PSft5KU3rjU?si=pou798Occ5HutTLp
+```
 
 (demo08_subsec_introduction)=
 ## Introduction
@@ -42,12 +30,11 @@ In this demonstration metal balls change into ping-pong balls. Of course that is
 * Small box or container
 
 ```{figure} demo08_figure1.jpg
----
-width: 50%
-align: center
-name: demo08_fig1
-alt: three iron balls on top of box with corn
----
+:width: 50%
+:align: center
+:name: demo08_fig1
+:alt: three iron balls on top of box with corn
+
 Balls before the transformation
 ```
 
@@ -59,15 +46,14 @@ Fill the container with the corn. Push the pingpong balls to the bottom of the c
 ## Procedure
 Show the metal balls to the audience, pass them along. Meanwhile tell them that they look like normal metal balls, but that they are made of a special memory metal. Put the balls on top of the corn and tell the audience they should assume these balls have similar properties as corn. Let the audience tell you what happens to corn when you make popcorn. *Seduce* the audience to use the terms “greater” and “white”. 
 
-Put the metal balls on top of the corn, then put the lid on the container and “heat” the corn by shaking the container. The metal balls will sink while the Ping-Pong balls will rise. Open the container: no more metal balls, but instead Ping-Pong balls ({numref}`Figure {number} <demo08_fig1>`)!
+Put the metal balls on top of the corn, then put the lid on the container and “heat” the corn by shaking the container. The metal balls will sink while the Ping-Pong balls will rise. Open the container: no more metal balls, but instead Ping-Pong balls (@demo08_fig1)!
 
 ```{figure} demo08_figure2.jpg
----
-width: 50%
-align: center
-name: demo08_fig2
-alt: three white balls on top of box with corn
----
+:width: 50%
+:align: center
+:name: demo08_fig2
+:alt: three white balls on top of box with corn
+
 Balls after the transformation
 ```
 
@@ -79,7 +65,7 @@ Everyone can see with their own eyes that the steel balls 'pop' into ping-pong b
 * If the conclusion is correct, the steel balls have sunk under the corn and the ping-pong balls have floated on top. Can you find an explanation based on that? (It is as if shaking the box is comparable to what happens when you put steel balls and ping-pong balls in water. Only you do not have to shake it. A bit about how logical reasoning and analogies are methods that scientists use in the construction of possible explanations.)
 * How would you test the assumptions and the possible explanation? (Two ways: explain from theory how corn kernels, water droplets and balls can move up or down using the concept of upward force, and for example perform measurements of that force on objects in water, or qualitative experiments.)
 * What have we not yet explained? (For example, in what way water droplets and corn kernels resemble and do not resemble each other, how shaking exactly explains how situations of 'popping' and sinking/floating differ and correspond.)
-* What does that have to do with science? (Summary, e.g.: in science, the idea is to find answers to questions about what you don’t know yet. Observations are very important in this, but not always reliable. The knowledge you already have is often also very important and useful: the analogy with floating and sinking in water helps, as does the idea that things don’t just come into being and disappear or change from metal to plastic. But that knowledge wasn’t enough: we’ve learned that corn kernels and water droplets sometimes apparently behave in a similar way. The concept of buoyancy shows how that works. But all sorts of questions remain: how exactly do those forces come about, what other situations can we understand with this approach? There are always things that scientists don’t know yet, and every answer they find raises new questions.
+* What does that have to do with science? (Summary, e.g.: in science, the idea is to find answers to questions about what you don’t know yet. Observations are very important in this, but not always reliable. The knowledge you already have is often also very important and useful: the analogy with floating and sinking in water helps, as does the idea that things don’t just come into being and disappear or change from metal to plastic. But that knowledge wasn’t enough: we’ve learned that corn kernels and water droplets sometimes apparently behave in a similar way. The concept of buoyancy shows how that works. But all sorts of questions remain: how exactly do those forces come about, what other situations can we understand with this approach? There are always things that scientists don’t know yet, and every answer they find raises new questions.)
 
 So science is producing more and more knowledge, but also more and more questions that haven’t been answered yet.
 

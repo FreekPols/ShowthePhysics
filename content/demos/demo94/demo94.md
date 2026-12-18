@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Leo te Brinke |
 | Time | 30-50 minutes |
@@ -20,7 +20,7 @@ authors:
 ---
 width: 80%
 align: center
-alt: the setup with a voltage source. Light bulb is off.
+:alt: the setup with a voltage source. Light bulb is off.
 ---
 No light without transformer
 ```
@@ -60,7 +60,7 @@ Know that this demonstration is carried out in the Netherlands (230V, DC)!
 ---
 width: 70%
 align: center
-alt: same setup but with transformer, light bulb is on.
+:alt: same setup but with transformer, light bulb is on.
 ---
 There is light with transformer
 ```
@@ -69,7 +69,7 @@ There is light with transformer
 ---
 width: 70%
 align: center
-alt: the same setup but with power lines
+:alt: the same setup but with power lines
 ---
 Possible in this way as well
 ```
@@ -121,14 +121,14 @@ Finally, discuss the whole circuit again: there are three separate circuits, eac
 If required, everything can then be measured and the whole circuit calculated. For this, the best strategy is to draw the whole circuit, put in all the data and then see where to start calculating.
 
 ```{admonition} Enhancing your story
-To enhance your story you can emphasize that the voltage supply compares to the nearest powerplant, the light at the other side is the school. In some countries (as in the Netherlands), the power lines can be clearly seen, {numref}`Figure {number} <demo94_fig5>`*left*. Smaller transformers are often visible in the streets {numref}`Figure {number} <demo94_fig5>`*right*, one can refer to these.
+To enhance your story you can emphasize that the voltage supply compares to the nearest powerplant, the light at the other side is the school. In some countries (as in the Netherlands), the power lines can be clearly seen, @demo94_fig5*left*. Smaller transformers are often visible in the streets @demo94_fig5*right*, one can refer to these.
 ```
 
 ```{figure} demo94_figure5.jpg
 ---
 width: 90%
 name: demo94_fig5
-alt: powerlines and transformer house as seen near cities.
+:alt: powerlines and transformer house as seen near cities.
 ---
 In the Netherlands you often can see the power lines and the transformers near a city (left). There are smaller transformers in each district (right).
 ```

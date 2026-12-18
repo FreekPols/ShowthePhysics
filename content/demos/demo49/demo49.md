@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 5 minutes |
@@ -21,9 +21,8 @@ authors:
 Why is there a turntable in a microwave? This seemingly simple question hides interesting physics. The dimensions of the microwave are chosen so that standing waves of microwave radiation occur. In the nodes, the food is not heated, and in the antinodes, the heating is maximal. To achieve somewhat even heating, the food must rotate. 
 
 ```{figure} demo49_figure1.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 Hotspots shown with Papadums in the microwave. The type plate is enlarged.
 ```

@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Maarten van Woerkom |
 | Time | 20 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/0npozz8oKH4?si=KISFssJzD5S2U7N5"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/0npozz8oKH4?si=KISFssJzD5S2U7N5
+```
 
 (demo32_subsec_introduction)=
 ## Introduction
@@ -38,7 +29,7 @@ The springs are connected by a 'hook'. Next to (or through) the springs hang two
 width: 70%
 align: center
 figclass: margin
-alt: two springs below each others, each spring has parallel to it a wire
+:alt: two springs below each others, each spring has parallel to it a wire
 ---
 What happens to the block when the hook is cut with pliers?
 ```
@@ -49,7 +40,7 @@ What happens if you cut the hook between the springs with a pair of pliers?
 ---
 width: 30%
 align: center
-alt: the schematic of the setup before and after the hook is released
+:alt: the schematic of the setup before and after the hook is released
 ---
 A schematic of the setup.
 ```
@@ -59,7 +50,7 @@ A schematic of the setup.
 width: 80%
 align: center
 figclass: margin
-alt: a close up of the hook connecting the springs and wires
+:alt: a close up of the hook connecting the springs and wires
 ---
 The two springs connected with a hook.
 ```

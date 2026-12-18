@@ -11,6 +11,6 @@ site:
 ---
 width: 90%
 align: center
-alt: cover with the title and names of the two editors, vs 2.0
+:alt: cover with the title and names of the two editors, vs 2.0
 ---
 ```

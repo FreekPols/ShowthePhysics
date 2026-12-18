@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Maarten van Woerkom |
 | Time | 15 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/vo9KLge8HAE?si=rjTc7p98o1h6ittM"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/vo9KLge8HAE?si=rjTc7p98o1h6ittM
+```
 
 (demo96_subsec_introduction)=
 ## Introduction
@@ -61,10 +52,9 @@ D.	do something different than the above.
 ```-->
 
 ```{figure} demo96_figure4.jpg
----
-width: 50%
-align: center
-alt: time lapse of the spring where one can see that the bottom of the spring stays at rest
+:width: 50%
+:align: center
+:alt: time lapse of the spring where one can see that the bottom of the spring stays at rest
 ---
 Time-lapse of the drop of a slinky.
 ```
@@ -92,6 +82,6 @@ You can take another photo of the class when everyone has raised their cards.
 
 (demo96_subsec_follow-up)=
 ## Follow-up
-There are several opportunities for follow-ups, for instance using an acceleration meter at various points attached to the slinky. Or have you noticed how the distance between each winding changes with height? See, for instance <a href="https://doi.org/10.1119/1.2343983" target="_blank">The suspended Slinky—A problem in static equilibrium</a> for an explanation.
+There are several opportunities for follow-ups, for instance using an acceleration meter at various points attached to the slinky. Or have you noticed how the distance between each winding changes with height? See, for instance <a href="https://doi.org/10.1119/1.2343983[The suspended Slinky—A problem in static equilibrium] for an explanation.
 
 There is also a great YT-clip on [rotational motion using a Slinky](https://www.youtube.com/watch?v=AL2Chc6p_Kk&t=461s).

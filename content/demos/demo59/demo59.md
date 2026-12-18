@@ -22,17 +22,8 @@ subtitle: "Not colliding photons but ... crawling gas molecules"
     </tr>
 </table>
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/6q4MZDgPy8I?si=A--qq_CQlIKZzKwg"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/6q4MZDgPy8I?si=A--qq_CQlIKZzKwg
+```
 
 (demo59_subsec_introduction)=
 ## Introduction
@@ -48,9 +39,8 @@ A Crookes radiometer, or light mill, can be found in many physics cabinets. If y
 - Black cloth
 
 ```{figure} demo59_figure1.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 A radiometer from Crookes
 ```
@@ -90,9 +80,9 @@ A commonly found explanation is the following: The black-coloured side of the bl
 This, however, this is not the latest state of science: The currently accepted explanation was formulated by Osborne Reynolds in 1879 {cite:p}`brush1969maxwell`. According to this explanation, an effect akin to thermal transpiration would be the cause of the movement: On average, gas molecules move from the hot side to the cold side. Due to the tangential force of the movement of the rarefied gas moving from the warmer to the colder side, you get a the pressure difference and the cold (reflective) side moves forward.
 
 ```{tip}
-* There is a <a href="https://newsroom.nvon.nl/files/default/na12v061vb.pdf" target="_blank">Dutch National Exam Question</a> that can be used when doing this demonstration. Have students write down or explain exactly what the difference is between the two effects for rotation by light. Discuss whether you could still rotate Crookes radiometer in the other direction under certain conditions.
+* There is a <a href="https://newsroom.nvon.nl/files/default/na12v061vb.pdf[Dutch National Exam Question] that can be used when doing this demonstration. Have students write down or explain exactly what the difference is between the two effects for rotation by light. Discuss whether you could still rotate Crookes radiometer in the other direction under certain conditions.
 
-* The English-language explanation on <a href="https://en.wikipedia.org/wiki/Crookes_radiometer" target="_blank">Wikipedia</a> (Crookes radiometer) shows the whole history of the different possible explanations.
+* The English-language explanation on <a href="https://en.wikipedia.org/wiki/Crookes_radiometer[Wikipedia] (Crookes radiometer) shows the whole history of the different possible explanations.
 ```
 
 

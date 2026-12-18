@@ -20,7 +20,7 @@ jupyter:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 20 minutes |
@@ -59,16 +59,15 @@ In many ways you can experimentally determine the acceleration due to gravity. B
 Inflate the balloon and hang the hammer with a string from the balloon. Hang the whole setup on the framework and ensure the wooden plank is directly beneath the hammer. Use the acoustic chronometer in the Phyphox app with a threshold value of 0.35 and a delay of ~0.3 s.
 
 ```{figure} demo73_figure2.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 The experimental setup.
 ```
 
 (demo73_subsec_procedure)=
 ## Procedure
-Start the demonstration by discussing what an accurate measurement entails and why an accurate value of $g$ can be <a href="https://science.howstuffworks.com/environmental/energy/oil-drilling2.htm" target="_blank">important</a>. Explain the experiment: With a single measurement and using the equation $H= \frac{1}{2}gt^2$ , we will determine $g$ as accurately as possible. Popping the balloon starts the acoustic chronometer, and the hammer's BANG on the ground stops the timer.
+Start the demonstration by discussing what an accurate measurement entails and why an accurate value of $g$ can be <a href="https://science.howstuffworks.com/environmental/energy/oil-drilling2.htm[important]. Explain the experiment: With a single measurement and using the equation $H= \frac{1}{2}gt^2$ , we will determine $g$ as accurately as possible. Popping the balloon starts the acoustic chronometer, and the hammer's BANG on the ground stops the timer.
 * *Is it necessary for a good measurement to have the largest or smallest possible falling height? Are there any conditions on the extreme values you choose?*
 * *Where should you hold the phone? At the top, bottom, middle, or does it not matter? Why?*
 * *How accurate do we measure the time and height?*
@@ -93,7 +92,7 @@ The uncertainty is always given with only one significant figure. The final answ
 
 (demo73_subsec_follow-up)=
 ## Follow-up
-A nice follow-up is to have students work with one of the various methods to determine g (e.g. with a pendulum, ball with magnetic switch, Ehrlig's drop method, acceleration along a slope with an air-cushioned track) and present the method (with its pros and cons). The University of Aachen has a video demonstrating this experiment: <a href="https://youtu.be/zRGh9_a1J7s" target="_blank">https://youtu.be/zRGh9_a1J7s</a>.
+A nice follow-up is to have students work with one of the various methods to determine g (e.g. with a pendulum, ball with magnetic switch, Ehrlig's drop method, acceleration along a slope with an air-cushioned track) and present the method (with its pros and cons). The University of Aachen has a video demonstrating this experiment: <a href="https://youtu.be/zRGh9_a1J7s[https://youtu.be/zRGh9_a1J7s].
 
 <!-- #endregion -->
 

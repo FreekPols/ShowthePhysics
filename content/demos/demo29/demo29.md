@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wim Sonneveld |
 | Time | 5 minutes |
@@ -16,27 +16,17 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/WlR6V-Y-qf4?si=Sir_P7GHYtM5JEF7"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/WlR6V-Y-qf4?si=Sir_P7GHYtM5JEF7
+```
 
 (demo29_subsec_introduction)=
 ## Introduction
 In this demonstration, you light a tea light candle and then extinguish it without water. The existence of a gas is difficult for lower-grade students to imagine. Almost all gases are invisible, so it's hard to conceive how a gas behaves. The demonstration illustrates the behavior of a gas.
 
 ```{figure} demo29_figure3.jpg
----
-width: 50%
-align: center
-alt: schematic, lit candle in beaker and a tube filled with carbondioxide, poured in beaker with candle
+:width: 50%
+:align: center
+:alt: schematic, lit candle in beaker and a tube filled with carbondioxide, poured in beaker with candle
 ---
 Diagram of a burning tea light candle and a glass with vinegar and baking soda.
 ```
@@ -57,24 +47,22 @@ Put vinegar and baking soda or soda in the jar. Not too much, as it will bubble 
 (demo29_subsec_procedure)=
 ## Procedure
 1. Place the candle in a glass and light it.
-2. Make a pouring motion with the jar just above the flame (see {numref}`Figure {number} <demo29_fig2>`). The flame goes out ({numref}`Figure {number} <demo29_fig1>`) because the carbon dioxide flows over it.
+2. Make a pouring motion with the jar just above the flame (see @demo29_fig2). The flame goes out (@demo29_fig1) because the carbon dioxide flows over it.
 
 ```{figure} demo29_figure2.jpg
----
-width: 50%
-align: center
-name: demo29_fig2
-alt: lit candle, carbondioxide poured in
+:width: 50%
+:align: center
+:name: demo29_fig2
+:alt: lit candle, carbondioxide poured in
 ---
 Pour the contents of the glass with vinegar and baking soda over the candle.
 ```
 
 ```{figure} demo29_figure1.jpg
----
-width: 50%
-align: center
-name: demo29_fig1
-alt: candle extinguished 
+:width: 50%
+:align: center
+:name: demo29_fig1
+:alt: candle extinguished 
 ---
 The tea light candle is extinguished by something invisible... what is it?
 ```

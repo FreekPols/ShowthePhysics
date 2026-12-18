@@ -18,7 +18,7 @@ jupyter:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 15-20 minutes |
@@ -32,9 +32,8 @@ jupyter:
 In this demonstration, we use a homemade panflute and take measurements of the lengths of the tubes and the corresponding frequency using the Phyphox app. The theory of standing waves in an open and closed tube then provides an accurate determination of the speed of sound.
 
 ```{figure} demo79_figure1.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 The demonstration requires minimal equipment: a few PVC tubes of different lengths and your phone.
 ```
@@ -87,9 +86,9 @@ Where $\Delta l$ is a systematic deviation. It is because of this deviation that
 
 ```{tip}
 * When blowing hard on the tube, you clearly hear one of the overtones. 
-* A <a href="https://newsroom.nvon.nl/files/default/nah172vb.pdf" target="_blank">Dutch national exam question</a> also addresses this demonstration and can be used for further practice. 
-* Instead of using tubes of different lengths, you can also submerge one end in a tall measuring cylinder. The effective length of the tube is then easily adjustable. An interesting variant of this demonstration can be seen here: <a href="https://youtu.be/eaeyIJAYsvo" target="_blank">https://youtu.be/eaeyIJAYsvo</a>.
-* {cite:t}`kok2021acoustic` have described this experiment in <a href="https://doi.org/10.1119/10.0003659" target="_blank">The Physics Teacher</a>.
+* A <a href="https://newsroom.nvon.nl/files/default/nah172vb.pdf[Dutch national exam question] also addresses this demonstration and can be used for further practice. 
+* Instead of using tubes of different lengths, you can also submerge one end in a tall measuring cylinder. The effective length of the tube is then easily adjustable. An interesting variant of this demonstration can be seen here: <a href="https://youtu.be/eaeyIJAYsvo[https://youtu.be/eaeyIJAYsvo].
+* {cite:t}`kok2021acoustic` have described this experiment in <a href="https://doi.org/10.1119/10.0003659[The Physics Teacher].
 ```
 
 

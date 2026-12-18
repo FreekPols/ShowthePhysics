@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ineke Frederik |
 | Time | 10 minutes |
@@ -26,9 +26,8 @@ authors:
 Wires are wound on a spool, cables on a reel. If you need a small piece of cable, you pull the cable. But what happens to the reel if it is on the ground or table? Which way does a wire spool move?
 
 ```{figure} demo56_figure1.JPG
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 Cables on a reel.
 ```
@@ -44,9 +43,8 @@ Cables on a reel.
 None
 
 ```{figure} demo56_figure2.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 class: margin
 ---
 Large wire spool. Which way will it roll?   
@@ -78,9 +76,9 @@ A concept cartoon may help students to make their thoughts explicit.
 
 (demo56_subsec_physics-background)=
 ## Physics background
-The wire spool can move to the left or right depending on the pull direction ({numref}`Figure {number}<fig:schematic>`). Logically, it seems that if you pull to the right on a horizontal wire, the wire spool will move to the right as well. Doesn't an object always move in the direction of the force?
+The wire spool can move to the left or right depending on the pull direction (@fig:schematic). Logically, it seems that if you pull to the right on a horizontal wire, the wire spool will move to the right as well. Doesn't an object always move in the direction of the force?
 
-For a simple explanation of the movement direction, look at the torque that the pulling force $F$ creates relative to the pivot point $P$. This torque depends on the angle the wire makes with the horizontal. A clockwise torque causes the spool to roll to the right, a counterclockwise torque causes it to roll to the left. The critical angle that determines whether the spool will move left or right is determined by checking if the extension of the force lies to the left or right of the pivot point $P$ (see {numref}`Figure {number}<fig:schematic>`).
+For a simple explanation of the movement direction, look at the torque that the pulling force $F$ creates relative to the pivot point $P$. This torque depends on the angle the wire makes with the horizontal. A clockwise torque causes the spool to roll to the right, a counterclockwise torque causes it to roll to the left. The critical angle that determines whether the spool will move left or right is determined by checking if the extension of the force lies to the left or right of the pivot point $P$ (see @fig:schematic).
 
 ```{figure} demo56_figure4.png
 ---

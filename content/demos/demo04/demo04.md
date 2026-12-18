@@ -5,23 +5,19 @@ authors:
 (demo04)=
 # Making a slanting tower stacking blocks
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Maarten van Woerkom |
 | Time | 20 minutes |
 | Age group | 12 and up |
 | Concepts | Center of mass, stable equilibrium |
 
-
-
 ```{figure} demo04_figure6.jpg
----
-width: 50%
-align: center
-alt: stacked blocks
----
+:width: 70%
+:align: center
+:alt: stacked blocks
+:name: fig_stacked_blocks
+
 A challenge: Building a slanting tower where the top block is not above the bottom block.
 ```
 
@@ -34,13 +30,13 @@ If you put two blocks on top of each other, then the upper one remains stable if
 (demo04_subsec_equipment)=
 ## Equipment
 * A number of equal blocks.
+
 ```{figure} demo04_figure1.jpg
----
-width: 50%
-align: center
-name: demo04_fig1
-alt: stacked blocks, evenly spaced.
----
+:width: 50%
+:align: center
+:name: demo04_fig1
+:alt: stacked blocks, evenly spaced.
+
 The demo requires only some blocks.
 ```
 
@@ -50,28 +46,26 @@ Pile some blocks on top of each other with the instruction: *how can you make th
 Is it possible that the back of the top block passes the front of the bottom block?
 
 ```{figure} demo04_figure2.jpg
----
-width: 50%
-align: center
-name: demo04_fig2
-alt: schematic of stacked blocks illustrating how top one is left of the lowest one
----
+:width: 50%
+:align: center
+:name: demo04_fig2
+:alt: schematic of stacked blocks illustrating how top one is left of the lowest one
+
 We can try to use the approach that first comes into mind... but probably won't succeed.
 ```
 
-Usually blocks are stacked one by one. See the 4 blocks in {numref}`Figure {number} <demo04_fig2>`. First the green block (1), then the orange block (2) that sticks out 1/3 of the block length, then another orange block (3) that also sticks out 1/3 of the block length.
+Usually blocks are stacked one by one. See the 4 blocks in @demo04_fig2. First the green block (1), then the orange block (2) that sticks out 1/3 of the block length, then another orange block (3) that also sticks out 1/3 of the block length.
 
 The center of mass of the orange blocks together is now exactly above the left side of the green block at the bottom. So if you would place another block sticking out, the red one, the pile would tip over...
 
-It is also possible to arrange the pile in reversed order: from top to bottom ({numref}`Figure {number} <demo04_fig5>`). Put block one on top of block 2 (counting from above), then blocks 1 and 2 on top of block 3, etc.
+It is also possible to arrange the pile in reversed order: from top to bottom (@demo04_fig5). Put block one on top of block 2 (counting from above), then blocks 1 and 2 on top of block 3, etc.
 
 ```{figure} demo04_figure5.jpg
----
-width: 50%
-align: center
-name: demo04_fig5
-alt: finger used to balance two block
----
+:width: 50%
+:align: center
+:name: demo04_fig5
+:alt: finger used to balance two block
+
 Building the pile in reversed order requires to find the center of mass each time.
 ```
 
@@ -84,26 +78,24 @@ When you use the reverse piling method, starting from the top, then very quickly
 All of that above block 5 and the overhang is already more than one block length.
 
 ```{figure} demo04_figure3.jpg
----
-width: 50%
-align: center
-name: demo04_fig3
-alt: schematic of correct way of stacking blocks
----
+:width: 50%
+:align: center
+:name: demo04_fig3
+:alt: schematic of correct way of stacking blocks
+
 The physics (and mathematics) behind stacking blocks
 ```
 
 ````{tip}
 * Instead of blocks of wood you can also use CD cases or big Lego blocks.
-* If you google with the term “markthal Rotterdam”, then you will see on the photographs that the 228 apartments were stacked in a way you will now understand. Teacher Eline Bijker actually started her demonstration of stacking blocks with a photograph of the market hall in Rotterdam ({numref}`Figure {number} <demo04_fig3>`) and asked her students which construction principle was used. The <a href="https://en.wikipedia.org/wiki/Market_Hall_(Rotterdam)" target="_blank">Rotterdam “markthal”</a> is an indoor market with apartments stacked into an arch shape overhead. It was opened in 2014.
+* If you google with the term “markthal Rotterdam”, then you will see on the photographs that the 228 apartments were stacked in a way you will now understand. Teacher Eline Bijker actually started her demonstration of stacking blocks with a photograph of the market hall in Rotterdam (@demo04_fig3) and asked her students which construction principle was used. The [Rotterdam “markthal”](https://en.wikipedia.org/wiki/Market_Hall_(Rotterdam)) is an indoor market with apartments stacked into an arch shape overhead. It was opened in 2014.
 
 ```{figure} demo04_figure4.jpg
----
-width: 50%
-align: center
-name: demo04_fig4
-alt: picture of the market hall in rotterdam, illustrating the practical use of stacked blocks
----
-The market hall in Rotterdam is stacked according to the principle above. Figure obtained from: <a href="https://commons.wikimedia.org/wiki/File:Markthal-Rotterdam.jpg" target="_blank">https://commons.wikimedia.org/wiki/File:Markthal-Rotterdam.jpg</a> (CC BY-SA)
+:width: 50%
+:align: center
+:name: demo04_fig4
+:alt: picture of the market hall in rotterdam, illustrating the practical use of stacked blocks
+
+The market hall in Rotterdam is stacked according to the principle above. Figure obtained from: [https://commons.wikimedia.org/wiki/File:Markthal-Rotterdam.jpg](https://commons.wikimedia.org/wiki/File:Markthal-Rotterdam.jpg) (CC BY-SA)
 ```
 ````

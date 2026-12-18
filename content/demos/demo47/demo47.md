@@ -40,7 +40,7 @@ Students are taught about charge and electric fields. In demonstrations, teacher
 width: 70%
 align: center
 name: demo47_fig2
-alt: cloth, pvc tube and charge sensor
+:alt: cloth, pvc tube and charge sensor
 ---
 The charge sensor, plastic rods, and a cloth used to charge the objects by rubbing.
 ```
@@ -63,7 +63,7 @@ The charge sensor is grounded via a CoachLabII+ interface. The red clip of the s
 
 (demo47_subsec_procedure)=
 ## Procedure
-1. Take two equal-length pieces of tape. Stick one piece onto the back of the other piece (see {numref}`Figure {number}<demo47_fig1>`, at the left). Rub over them with your finger. Verify that the charge is 0 nC.
+1. Take two equal-length pieces of tape. Stick one piece onto the back of the other piece (see @demo47_fig1, at the left). Rub over them with your finger. Verify that the charge is 0 nC.
 2. Pull the pieces of tape apart and measure the charge of each piece separately.
 3. Ask the students to make sense of the measurements.
 4. *What will we measure if the pieces of tape are stuck back together?*

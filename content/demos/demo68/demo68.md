@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 15-20 minutes |
@@ -46,23 +46,14 @@ Three Dutch physics teachers have reported on this demonstration in the Dutch Ma
 - Double-sided tape
 - Computer
 
-Information about using the IOLab can be found here: <a href="https://www.iolab.science/getting_started.html" target="_blank">https://www.iolab.science/getting_started.html</a> and an introductory video below (use automated translation):
+Information about using the IOLab can be found here: <a href="https://www.iolab.science/getting_started.html[https://www.iolab.science/getting_started.html] and an introductory video below (use automated translation):
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/PwPCHZAv_gs"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/PwPCHZAv_gs
+```
 
 (demo68_subsec_preparation)=
 ## Preparation
-Ensure that you are familiar with the IOlab, that you can read out sensors, and start and stop a measurement. Connect the spring to one of the IOlabs and attach the ring to the other, see {numref}`Figure {number} <demo68_fig1>`. Create a track so that the motion of the IOlabs before and after the collision remains linear. The IOlab tends to go around the corner during collisions.
+Ensure that you are familiar with the IOlab, that you can read out sensors, and start and stop a measurement. Connect the spring to one of the IOlabs and attach the ring to the other, see @demo68_fig1. Create a track so that the motion of the IOlabs before and after the collision remains linear. The IOlab tends to go around the corner during collisions.
 
 For the second part of demo, attach a weight to one of the IOlabs. Affix it with double-sided tape. 
 

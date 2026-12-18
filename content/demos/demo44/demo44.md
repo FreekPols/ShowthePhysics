@@ -9,7 +9,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 15 minutes |
@@ -18,17 +18,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/C9cByXAXkRw?si=nm_BLzKo5BOkISQT"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/C9cByXAXkRw?si=nm_BLzKo5BOkISQT
+```
 
 (demo44_subsec_introduction)=
 ## Introduction
@@ -56,7 +47,7 @@ Place a dropper, similar to the one used for pipetting, on the table. Position t
 width: 70%
 align: center
 name: demo44_fig1
-alt: the setup, functiongenerator connected to LED strip, water dropper at front.
+:alt: the setup, functiongenerator connected to LED strip, water dropper at front.
 ---
 The setup.
 ```

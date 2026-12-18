@@ -9,7 +9,7 @@ subtitle: "Falling magnet and Newton's third law"
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 10-15 minutes, extendable |
@@ -18,17 +18,8 @@ subtitle: "Falling magnet and Newton's third law"
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/hYlq2HMkrM0?si=HUAXCpHpXXuHU-KC"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/hYlq2HMkrM0?si=HUAXCpHpXXuHU-KC
+```
 
 (demo16_subsec_introduction)=
 ## Introduction
@@ -44,15 +35,14 @@ A magnet falling slowly through a copper tube (showing Lenz' law) is a well-know
 
 (demo16_subsec_preparation)=
 ## Preparation
-Build the experimental set-up as pictured in {numref}`Figure {number} <demo16_fig1>`. Test the force sensor and the required settings (software).
+Build the experimental set-up as pictured in @demo16_fig1. Test the force sensor and the required settings (software).
 
 ```{figure} demo16_figure1.jpg
----
-width: 50%
-align: center
-name: demo16_fig1
-alt: a copper tube hanging on a digital scale. A hand, just released the magnet.
----
+:width: 50%
+:align: center
+:name: demo16_fig1
+:alt: a copper tube hanging on a digital scale. A hand, just released the magnet.
+
 The experimental setup with the copper tube attached to the force sensor. The tube can be both closed and open. In this picture the tube is open ended.
 ```
 
@@ -63,21 +53,19 @@ The students are probably familiar with a magnet falling slowly through a copper
 The next step is attach the tube to the force sensor and show a measurement of the force for a couple of seconds (without the magnet). It will show the weight of the tube, which equals the gravitational force on the tube.
 
 Next, you ask your students what will happen to the measured force when you drop the magnet in the tube. Ideally all students should get a chance to draw a graph, e.g. by using small white-boards. Instruct them to draw three distinct parts: 
-<ol type="a">
-  <li>before the magnet has been dropped in the tube,</li>
-  <li>while the magnet is falling, and</li>
-  <li>after the magnet has left the tube. </li>
-</ol>
+1. before the magnet has been dropped in the tube,
+2. while the magnet is falling, and
+3. after the magnet has left the tube. 
+
 
 This will result in different graphs. Only after a thorough discussion, you show the experiment. Then you can ask your students to explain the result using a free body diagram showing all the forces on the magnet and on the tube, while the magnet has a constant velocity. During the closing discussion you can emphasize the importance of the constant speed.
 
 ```{figure} demo16_figure2.jpg
----
-width: 70%
-align: center
-name: demo16_fig2
-alt: two Force times graphs in one diagram showing that the 'extra' Force equals the gravitational force acting on the magnet.
----
+:width: 70%
+:align: center
+:name: demo16_fig2
+:alt: two Force times graphs in one diagram showing that the 'extra' Force equals the gravitational force acting on the magnet.
+
 The force-time diagram when the magnet falls through the tube. The blue line is the closed tube, the red the open tube. The 'additional' measured force is in both cases the same and equal to the gravitational force acting on the magnet.
 ```
 

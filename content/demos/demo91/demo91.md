@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 10-15 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/fu660TdR4Q8?si=b1SrAnQxQOw56oZW"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/fu660TdR4Q8?si=b1SrAnQxQOw56oZW
+```
 
 (demo91_subsec_introduction)=
 ## Introduction
@@ -45,24 +36,22 @@ In this 'black box' demonstration, the 'tap' starts to flow once you pour some l
 The delicate tube that acts as the 'tap' can also be made of rubber. Use a transparent hose to connect the two bottles. Preferably use water of different colors in the cup and the container on the right to contribute to the mystery. 
 
 ```{figure} demo91_figure1.jpg
----
-width: 50%
-align: center
-alt: A laboratory setup featuring two large cylindrical containers wrapped in colored paper—one yellow (left) and one red (right)—connected by a transparent plastic tube. A glass funnel is inserted into the yellow container, with the tube extending from the funnel to the red container. The red container is elevated on a metallic lab jack with a scissor-lift mechanism.
+:width: 50%
+:align: center
+:alt: A laboratory setup featuring two large cylindrical containers wrapped in colored paper—one yellow (left) and one red (right)—connected by a transparent plastic tube. A glass funnel is inserted into the yellow container, with the tube extending from the funnel to the red container. The red container is elevated on a metallic lab jack with a scissor-lift mechanism.
 ---
 The mysterious fountain.
 ```
 
 (demo91_subsec_preparation)=
 ## Preparation
-Construct the setup according to {numref}`Figure {number}<demo91_fig2>`. Place the bottles in the large paper tubes, which cover the bottles up to the stoppers, so that the contents of the bottles remain invisible. Note: both bottles and all tubes must be sealed airtight by the stoppers, the connection between the bottles as well. The connecting tube should protrude into these bottles as little as possible. The end of the tube below the funnel as well as that of the tube on the right in {numref}`Figure {number}<demo91_fig2>` should be placed as deep as possible, close to the bottom of each bottle. The 'tap' should extend as little as possible above the bottle on the right, the funnel should extend as much as possible above the one on the left.
+Construct the setup according to @demo91_fig2. Place the bottles in the large paper tubes, which cover the bottles up to the stoppers, so that the contents of the bottles remain invisible. Note: both bottles and all tubes must be sealed airtight by the stoppers, the connection between the bottles as well. The connecting tube should protrude into these bottles as little as possible. The end of the tube below the funnel as well as that of the tube on the right in @demo91_fig2 should be placed as deep as possible, close to the bottom of each bottle. The 'tap' should extend as little as possible above the bottle on the right, the funnel should extend as much as possible above the one on the left.
 
 ```{figure} demo91_figure2.jpg
----
-width: 50%
-align: center
-name: demo91_fig2
-alt: the schematic of the setup showing how the cilinders are connected with a tube.
+:width: 50%
+:align: center
+:name: demo91_fig2
+:alt: the schematic of the setup showing how the cilinders are connected with a tube.
 ---
 Sketch of the setup
 ```
@@ -72,11 +61,11 @@ Sketch of the setup
 ## Procedure
 Pour the liquid from the cup into the funnel. Then, liquid will rise in the tap tube on the right: as soon as it 'rounds the corner,' the tap starts to run and keeps running (as long as the liquid flows into the funnel and the liquid level in the container on the left is high enough). Yet, 'nothing' (visible) goes through the connecting hose between the bottles.
 
-The discussion during the experiment is more interesting than the execution and the events. Some questions to ask and tasks to be performed (see a possible 'scenario' in the {ref}`worksheet<worksheet>`):
+The discussion during the experiment is more interesting than the execution and the events. Some questions to ask and tasks to be performed (see a possible 'scenario' in the {ref}`worksheet<worksheet):
 * *How do you think it works?* (Add a sketch to your explanation, compare with your neighbor.)
 * *Will the tap keep on running forever? Why or why not?*
 * *Nothing seems to be happening in the connecting tube. Will it still work if we remove it?*
-* *What do you think will happen if...* (see the {ref}`worksheet<worksheet>` for possibilities)
+* *What do you think will happen if...* (see the {ref}`worksheet<worksheet for possibilities)
 If food coloring is used the experiment becomes more visible and more interesting. *Could the explanation involve chemical processes?*
 
 
@@ -84,7 +73,7 @@ If food coloring is used the experiment becomes more visible and more interestin
 ## Physics background
 (demo91_subsec_lower-grades)=
 ### Lower grades
-Use {numref}`Figure {number}<demo91_fig2>`, when you pour a little water into the funnel, the level in the bottle on the left rises. Air is pushed through the hose into the bottle on the right. The water level there is pushed down so that water comes up inside the 'tap' tube on the right. The tube of the 'tap' is narrow, and soon the water rounds the bend and falls into the funnel. After that, the water flowing from the tap ensures that the process continues. The water stops running when the difference in water level (from the top of the water column in a tube to the liquid level in its bottle) is the same in both bottles, or when the bottle on the right is empty.
+Use @demo91_fig2, when you pour a little water into the funnel, the level in the bottle on the left rises. Air is pushed through the hose into the bottle on the right. The water level there is pushed down so that water comes up inside the 'tap' tube on the right. The tube of the 'tap' is narrow, and soon the water rounds the bend and falls into the funnel. After that, the water flowing from the tap ensures that the process continues. The water stops running when the difference in water level (from the top of the water column in a tube to the liquid level in its bottle) is the same in both bottles, or when the bottle on the right is empty.
 
 (demo91_subsec_more-precisely)=
 ### More precisely

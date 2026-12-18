@@ -7,16 +7,12 @@ subtitle: Stable equilibrium using small bottles
 (demo17)=
 # Who dares?
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 5 minutes |
 | Age group | 14+ |
 | Concepts | (Stable) equilibrium, gravity, normal force, line of force |
-
-
 
 (demo17_subsec_introduction)=
 ## Introduction
@@ -29,14 +25,16 @@ This demonstration demonstrates the stability of an equilibrium when the center 
 * Extra bottle-opener (of any design)
 * Cleaning utensils (if desirable) 
 
+````{aside}
 ```{figure} demo17_figure1.jpg
----
-width: 50%
-align: center
-alt: a bottle hanging on an opener at the end of a table and a bottle standing on the opener
----
+:width: 100%
+:align: center
+:alt: a bottle hanging on an opener at the end of a table and a bottle standing on the opener
+:name: fig_demo17_1
+
 The setup. Who can drink the contents of the top bottle without touching the bottle opener or the bottom bottle?
 ``` 
+````  
 
 (demo17_subsec_preparation)=
 ## Preparation
@@ -49,11 +47,11 @@ While setting up the experiment, emphasize the importance of the upper bottle by
 Now you have everyone’s attention, it is time to put up the challenge: drink from the upper bottle without touching the lower bottle or the bottle opener and without using any other equipment except for one extra bottle opener (only to be used to open the top bottle). Pretty soon a student will say something like: ‘you can just grab it’. The teacher’s challenge than becomes to test this student’s self-assurance. Is (s)he sure enough about this possibility to try it? Is the student willing to clean up the mess (s)he might make? Of course, you also ask why the student thinks (s)he can take the top bottle without breaking anything. When you feel the time is appropriate, the student can actually try the envisioned solution (and thus collect the reward).
 
 ```{figure} demo17_figure2.jpg
----
-width: 70%
-align: center
-alt: at the left same figure as before, at the right the bottle on top of the opener is removed. Two Force vectors are shown.
----
+:width: 70%
+:align: center
+:alt: at the left same figure as before, at the right the bottle on top of the opener is removed. Two Force vectors are shown.
+:name: fig_demo17_2
+
 The top bottle is not necessary for balance. The lines of the normal force and the gravitational force can be aligned. In other words, the center of gravity is located below the support.
 ``` 
 

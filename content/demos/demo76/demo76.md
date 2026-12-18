@@ -9,7 +9,7 @@ subtitle: "Sinking, floating, and hovering balloon"
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 min |
@@ -22,17 +22,8 @@ subtitle: "Sinking, floating, and hovering balloon"
 ## Introduction
 Dutch students learn about density in the eighth grade. Sinking and floating are phenomena they have experienced. Hovering is something they have often not consciously observed. This demonstration illustrates all three phenomena.
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/6AzWn5dPtbg?si=I29lMAGmZXHrCm8q"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/6AzWn5dPtbg?si=I29lMAGmZXHrCm8q
+```
 
 (demo76_subsec_equipment)=
 ## Equipment

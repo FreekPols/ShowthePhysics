@@ -10,7 +10,7 @@ Physics demonstrations are fascinating, inspiring, and educational - they truly 
 ---
 width: 100%
 figclass: margin
-alt: a teacher balancing a stick on his finger
+:alt: a teacher balancing a stick on his finger
 ---
 A teacher demonstrating [stability](#demo12)
 ```
@@ -27,7 +27,7 @@ So... should we abandon those demonstrations? That at least would save time... a
 ```{figure} ../demos/demo98/demo98_figure2.JPG
 ---
 width: 70%
-alt: a crumbled can.
+:alt: a crumbled can.
 ---
 Who will forget a great demonstration, one that comes with a BANG?!
 ```

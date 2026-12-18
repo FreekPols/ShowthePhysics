@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ineke Frederik |
 | Time | 15 minutes |
@@ -16,27 +16,17 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/Jryw6ot9SV0?si=BCocz9sLwoL4FZPI"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/Jryw6ot9SV0?si=BCocz9sLwoL4FZPI
+```
 
 (demo98_subsec_introduction)=
 ## Introduction
 Here you demonstrate the force that can be exerted by the outside air. As a bit of water just is evaporated in a vessel and is then cooled down, an enormous force acts on the outside resulting in a spectacular implosion. A classic and spectacular demonstration! 
 
 ```{figure} demo98_figure1.JPG
----
-width: 50%
-align: center
-alt: a soda can is heated using a bunzenburner
+:width: 50%
+:align: center
+:alt: a soda can is heated using a bunzenburner
 ---
 Heating a can with a layer of water.
 ```
@@ -54,7 +44,7 @@ Heating a can with a layer of water.
 ---
 width: 70%
 align: center
-alt: a sodacan heated with an electric stove
+:alt: a sodacan heated with an electric stove
 ---
 Heating a can with a layer of water, without the need for gas.
 ```
@@ -71,7 +61,7 @@ Put a bit of water in the can and heat it. *What happens to the air in the can?*
 ---
 width: 70%
 align: center
-alt: the soda can is crumbled after the experiment
+:alt: the soda can is crumbled after the experiment
 ---
 The outcome of this experiment: a crumpled can.
 ```

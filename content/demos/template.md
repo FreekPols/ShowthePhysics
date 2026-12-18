@@ -13,7 +13,7 @@ align: right
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | NAME |
 | Time | TIME |
@@ -32,10 +32,9 @@ align: right
 ## Procedure
 
 ```{figure} demo02_figure2.JPG
----
-width: 50%
-align: center
-name: demo02_figX
+:width: 50%
+:align: center
+:name: demo02_figX
 ---
 some caption
 ```

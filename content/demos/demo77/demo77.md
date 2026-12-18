@@ -17,7 +17,7 @@ jupyter:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Karel Langendonck |
 | Time | 20-40 minutes |
@@ -51,7 +51,7 @@ The setup with the toothbrush as frequency generator.
 
 (demo77_subsec_preparation)=
 ## Preparation
-1.  Construct the setup as shown in {numref}`Figure {number} <demo77_fig1>`. An electric toothbrush is clamped in a tripod, and an elastic band is attached to it. The other end is passed over a pulley, and one or more mass blocks are attached to it.
+1.  Construct the setup as shown in @demo77_fig1. An electric toothbrush is clamped in a tripod, and an elastic band is attached to it. The other end is passed over a pulley, and one or more mass blocks are attached to it.
 2. Adjust the length of the elastic band to get a good standing wave.
 3. Determine the linear mass density of the elastic band.
 
@@ -82,13 +82,12 @@ $\sqrt{\frac{F_s}{\rho_L}}=\lambda f$
 The variables in the experiment are the wavelength and the tension in the cord. By relating these two quantities to each other within this experiment, we can express the above relationship as follows:
 $\lambda^2=\frac{F_s}{\rho_L f^2}$
 
-By plotting the square of the wavelength against the tension in the cord in a diagram, a proportional relationship arises. The slope of the graph is equal to $\frac{1}{\rho_L f^2}$ and from this, you can then calculate the frequency. An example of a graph is shown in {numref}`Figure {number} <demo77_fig2>`.
+By plotting the square of the wavelength against the tension in the cord in a diagram, a proportional relationship arises. The slope of the graph is equal to $\frac{1}{\rho_L f^2}$ and from this, you can then calculate the frequency. An example of a graph is shown in @demo77_fig2.
 
 ```{figure} demo77_figure2.jpg
----
-width: 50%
-align: center
-name: demo77_fig2
+:width: 50%
+:align: center
+:name: demo77_fig2
 ---
 The square of the wavelength plotted against the tension in the cord.
 ```
@@ -98,7 +97,7 @@ The square of the wavelength plotted against the tension in the cord.
 *	The best results of the standing wave occur when the setup is on a stable surface, such as a demonstration table.
 *  Searching for a proportional relationship is a method common in physics. However, for students, this is not easy. Let them first experience that directly plotting the variables against each other does not result in a proportional relationship. This clarifies the relevance of the coordinate transformation. Let the students first think about the necessary coordinate transformation themselves.
 *  It is important for the students to actively follow the experiment and process the obtained measurement results themselves. This way, a certain level of skill is developed. Processing measurement results, drawing graphs, and arriving at a set of data for a proportional relationship are then the learning objectives.
-* This context has been used in a <a href="https://www.examenblad.nl/system/files/2018/ex2018/VW-1023-a-18-1-o.pdf" target="_blank">national Dutch physics exam</a>.
+* This context has been used in a <a href="https://www.examenblad.nl/system/files/2018/ex2018/VW-1023-a-18-1-o.pdf[national Dutch physics exam].
 ```
 
 (demo77_subsec_follow-up)=

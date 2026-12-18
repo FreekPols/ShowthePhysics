@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Karel Langendonck |
 | Time | 10-20 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/TO12nMJIjoE?si=nKuzAPe8lSzo8Cst"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/TO12nMJIjoE?si=nKuzAPe8lSzo8Cst
+```
 
 (demo78_subsec_introduction)=
 ## Introduction
@@ -42,13 +33,12 @@ For many students the centripetal force is difficult to grasp. The misconception
 
 (demo78_subsec_preparation)=
 ## Preparation
-Fill a balloon with dark-colored liquid. Inflate the balloon partially and tie it closed. Attach a cord to the balloon to hang it up freely. An example of a setup is shown in {numref}`Figure {number} <demo78_fig1>`.
+Fill a balloon with dark-colored liquid. Inflate the balloon partially and tie it closed. Attach a cord to the balloon to hang it up freely. An example of a setup is shown in @demo78_fig1.
 
 ```{figure} demo78_figure1.JPG
----
-width: 50%
-align: center
-name: demo78_fig1
+:width: 50%
+:align: center
+:name: demo78_fig1
 ---
 The setup.
 ```

@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/ZdEByRSKYNw?si=Z0RYTCK39rAsKiF_"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/ZdEByRSKYNw?si=Z0RYTCK39rAsKiF_
+```
 
 (demo88_subsec_introduction)=
 ## Introduction
@@ -44,9 +35,8 @@ Clouds captivate children's imagination. On a beautiful day, or when looking dow
 Set the bell jar and vacuum pump on a table clearly visible to all students. Heat some water in a beaker or use hot tap water, ensuring it's not too hot (between 50°C and 70°C).
 
 ```{figure} demo88_figure1.jpg
----
-width: 50%
-align: center
+:width: 50%
+:align: center
 ---
 Vacuum bell jar, pump, match, and beaker with hot water
 ```

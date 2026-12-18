@@ -9,7 +9,7 @@ subtitle: Total internal reflection in a water jet
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 5 minutes |

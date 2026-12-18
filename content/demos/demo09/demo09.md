@@ -7,27 +7,22 @@ subtitle: Reasoning about flames and vapor
 (demo09)=
 # Can it be air?
 
-
-
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 5-10 minutes |
 | Age group | 12 - 14 |
 | Concepts | Phases of water, evaporation, condensation, combustion, air, oxygen |
 
-
-
 (demo09_subsec_introduction)=
 ## Introduction
 Just above the bubbling surface of boiling water, nothing unusual seems to be happening. Slightly higher, however, a kind of fog is visible, and rising. An object placed in that fog gets wet: the fog consists of water droplets. But then, what fills the space between the bubbling water and the fog? Is that hot air, or not? How could we find out?
 
 ```{figure} demo09_figure1.jpg
----
-width: 80%
-align: center
-alt: boiling water and a small tealight which is lit
----
+:width: 80%
+:align: center
+:alt: boiling water and a small tealight which is lit
+
 The required materials
 ```
 
@@ -60,11 +55,10 @@ Bring the burning candle down into the kettle, and note that the flame dies. Sum
 * Water droplets float above the kettle.
 
  ```{figure} demo09_figure2.png
----
-width: 70%
-align: center
-alt: tealight in the cooker
----
+:width: 70%
+:align: center
+:alt: tealight in the cooker
+
 *left:* Above the kettle, the flame burns somewhat weaker.\
 *right:* Inside the kettle, above the water, the flame extinguishes
 ```
@@ -75,7 +69,7 @@ Draw a conclusion together. It may well be that the conclusion is not: *there is
 *	It is not air, because a candle does not keep burning in it.
 *	This substance turns into water droplets when it rises higher.
  
-The substance concerned has a name: <a href="https://en.wikipedia.org/wiki/Steam" target="_blank">steam</a>. Often the fog is said to be made of steam, but that is not scientifically correct. You could conclude the demonstration together through establishing a proper name for the droplets hanging above the kettle. ‘Cloud’, ‘mist’ and ‘fog’ are acceptable names, but your students may think of more imaginative ones. 
+The substance concerned has a name: [steam](https://en.wikipedia.org/wiki/Steam). Often the fog is said to be made of steam, but that is not scientifically correct. You could conclude the demonstration together through establishing a proper name for the droplets hanging above the kettle. ‘Cloud’, ‘mist’ and ‘fog’ are acceptable names, but your students may think of more imaginative ones. 
 
 (demo09_subsec_physics-background)=
 ## Physics background

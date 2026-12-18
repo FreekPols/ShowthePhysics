@@ -10,7 +10,7 @@ kernelspec:
   language: python
   name: python3
 ---
-
+(python)=
 # Python summary
 
 In this book, at several instances we use Python to collect, process, analyze and visualize data. We also use Python for some simulations. As not all are familiar with Python programming language, here are some basics.
@@ -74,7 +74,7 @@ def prod_function(i1, i2): #this prod_function requires two input variables and 
 
 ## Plotting
 
-Often we want a visual representation of our data. In Python we can easily plot our data using the library matplotlib. This library support various plots, where we will show a few below. However, many more examples can be found <a href="https://matplotlib.org/stable/tutorials/introductory/pyplot.html" target="_blank">here</a>.
+Often we want a visual representation of our data. In Python we can easily plot our data using the library matplotlib. This library support various plots, where we will show a few below. However, many more examples can be found <a href="https://matplotlib.org/stable/tutorials/introductory/pyplot.html[here].
 
 +++
 

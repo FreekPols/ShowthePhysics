@@ -9,7 +9,7 @@ subtitle: Simulating planet transits
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 minutes |
@@ -53,7 +53,7 @@ There are great [simulations](https://astro.unl.edu/naap/esp/animations/transitS
 (demo82_subsec_procedure)=
 ## Procedure
 1. Start the measurement. Move the rider with the sphere past the lamp at a constant speed. Stop the measurement.
-2. Enlarge the light dip in the graph by zooming in with the mouse. See {numref}`Figure {number} <demo82transit>`.
+2. Enlarge the light dip in the graph by zooming in with the mouse. See @demo82transit.
 3. How can you determine the duration of the transit?
 4. Ask the students to sketch how the transit curve would look if the planet moved slower/faster.
 5. Ask the students to sketch how the transit curve would look if the planet were larger/smaller.

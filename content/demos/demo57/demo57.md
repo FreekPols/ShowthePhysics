@@ -9,7 +9,7 @@ subtitle: "Coandă Effect"
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Ineke Frederik |
 | Time | 10 minutes |
@@ -18,17 +18,8 @@ subtitle: "Coandă Effect"
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/X1OT1r2HBnk?si=_eyVipInriH2_2q9"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/X1OT1r2HBnk?si=_eyVipInriH2_2q9
+```
 
 (demo57_subsec_introduction)=
 ## Introduction
@@ -76,21 +67,12 @@ The light ball should fit inside the tube and have enough friction with the inne
 
 A bit more explanation can be found in this [video](https://www.youtube.com/watch?v=23f1jvGUWJs).
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/E_CeJJF4mmc?si=V-epjBBW-Om33nCd"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/E_CeJJF4mmc?si=V-epjBBW-Om33nCd
+```
 
 (demo57_subsec_physics-background)=
 ## Physics background
-The observed phenomena can be explained by the Coandă effect {cite}`Veld2009`. Flowing water that runs along the convex side of a spoon adheres to the curved surface ({numref}`Figure {number}<demo57_fig2>`, left). The jet no longer goes straight but is drawn towards the convex surface. Conversely, and according to Newton's third law, the fluid jet also pulls on the spoon. Flowing water along one side of a table tennis ball follows the curved side of the ball. The water stream bends away from its original direction. According to Newton, the ball is then also pulled into the stream. A table tennis ball on a string will be drawn into a water jet ({numref}`Figure {number}<demo57_fig2>`, right). Similarly, a table tennis ball can be drawn into an airstream. 
+The observed phenomena can be explained by the Coandă effect {cite}`Veld2009`. Flowing water that runs along the convex side of a spoon adheres to the curved surface (@demo57_fig2, left). The jet no longer goes straight but is drawn towards the convex surface. Conversely, and according to Newton's third law, the fluid jet also pulls on the spoon. Flowing water along one side of a table tennis ball follows the curved side of the ball. The water stream bends away from its original direction. According to Newton, the ball is then also pulled into the stream. A table tennis ball on a string will be drawn into a water jet (@demo57_fig2, right). Similarly, a table tennis ball can be drawn into an airstream. 
 
 ```{figure} demo57_figure23_together.jpg
 ---
@@ -103,13 +85,12 @@ The Coandă effect explained using a wat jet.\
 *Right:* A ping pong ball is pulled into the water jet.
 ```
 
-The rolled-up A4 paper tube rolls down the plank. It leaves the plank with both velocity and rotation. Because of its speed, the cylinder experiences a kind of counter-wind, just like a cyclist feels the wind in their face when riding fast. The air flowing past is deflected more on the side of the paper cylinder that rotates with the air than on the other side. The air experiences an upward force, and the cylinder experiences an equal and opposite force downward. The cylinder experiences a force perpendicular to the axis of rotation downward. See {numref}`Figure {number}<demo57_fig3>`. The ball rolling down the slope also experiences this force. However, in comparison to the gravitational force on the rolling object, this force is too small to significantly alter its trajectory.
+The rolled-up A4 paper tube rolls down the plank. It leaves the plank with both velocity and rotation. Because of its speed, the cylinder experiences a kind of counter-wind, just like a cyclist feels the wind in their face when riding fast. The air flowing past is deflected more on the side of the paper cylinder that rotates with the air than on the other side. The air experiences an upward force, and the cylinder experiences an equal and opposite force downward. The cylinder experiences a force perpendicular to the axis of rotation downward. See @demo57_fig3. The ball rolling down the slope also experiences this force. However, in comparison to the gravitational force on the rolling object, this force is too small to significantly alter its trajectory.
 
 ```{figure} demo57_figures5.png
----
-width: 50%
-align: center
-name: demo57_fig3
+:width: 50%
+:align: center
+:name: demo57_fig3
 ---
 The paper rotates counterclockwise in its fall, causing the effect to move downwards and to the right.
 ```

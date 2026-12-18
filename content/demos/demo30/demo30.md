@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 15-30 minutes |
@@ -20,7 +20,7 @@ authors:
 ---
 width: 70%
 align: center
-alt: inflated and empty balloon on balanced rod indicating air has weight. 
+:alt: inflated and empty balloon on balanced rod indicating air has weight. 
 ---
 The inflated balloon moves downward.
 ```
@@ -38,7 +38,7 @@ For young children, 'air' is not really a concept they can grasp. After all, an 
 
 (demo30_subsec_preparation)=
 ## Preparation
-Construct a sensitive weighing device by threading the needle through the straws, attach loops of fishing line to the ends of the horizontal straw in such a way that there is balance when you attach empty balloons to them. See {numref}`Figure {number} <demo30_fig1>`.
+Construct a sensitive weighing device by threading the needle through the straws, attach loops of fishing line to the ends of the horizontal straw in such a way that there is balance when you attach empty balloons to them. See @demo30_fig1.
 
 (demo30_subsec_procedure)=
 ## Procedure
@@ -55,7 +55,7 @@ Explain what you expect, and why you expect that.
 width: 70%
 align: center
 name: demo30_fig1
-alt: same experiment, both balloons deflated, equally balanced.
+:alt: same experiment, both balloons deflated, equally balanced.
 ---
 Two empty balloons weigh the same.
 ```

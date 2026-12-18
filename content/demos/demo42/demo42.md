@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10-20 minutes |
@@ -21,7 +21,7 @@ authors:
 width: 70%
 align: center
 name: demo42_fig1
-alt: the setup, left a soda can wrapped in water paper, right without. In both can a thermometer is inserted
+:alt: the setup, left a soda can wrapped in water paper, right without. In both can a thermometer is inserted
 ---
 The two cans contain hot water (same initial temperature) and a temperature sensor. The temperature measurements are displayed on a digital board. Which one cools faster? 
 ```
@@ -41,7 +41,7 @@ This very simple experiment shows students that the cooling of objects is influe
 
 (demo42_subsec_preparation)=
 ## Preparation
-Set up the apparatus as shown in {numref}`Figure {number} <demo42_fig1>`. Connect the two temperature sensors to your device (if possible) and show the output on the digital schoolboard. 
+Set up the apparatus as shown in @demo42_fig1. Connect the two temperature sensors to your device (if possible) and show the output on the digital schoolboard. 
 
 Ensure that hot water is available, as well as a handkerchief that can be soaked in cold water. Pour the hot water into the cans and place the temperature sensors in the cans. Wrap one of the cans in a wet handkerchief. Start the measurement. Optionally: provide graph paper to the students to draw the graph by hand.
 
@@ -65,7 +65,7 @@ Ensure that hot water is available, as well as a handkerchief that can be soaked
 width: 80%
 align: center
 name: demo42_fig2
-alt: two graphs of temperature in single diagram clearly showing the wrapped can cools faster
+:alt: two graphs of temperature in single diagram clearly showing the wrapped can cools faster
 ---
 We immediately see the difference in cooling between the two cans. The can with the wet handkerchief (green) cools much faster than the can without.
 ```

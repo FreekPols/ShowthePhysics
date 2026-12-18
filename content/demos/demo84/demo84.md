@@ -7,7 +7,7 @@ authors:
 
 
 
-| Property | Value |
+|  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 10 - 15 minutes |
@@ -16,17 +16,8 @@ authors:
 
 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/QgCxSk_qRM4?si=CUNkOnCx0E6snkVy"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/QgCxSk_qRM4?si=CUNkOnCx0E6snkVy
+```
 
 (demo84_subsec_introduction)=
 ## Introduction
@@ -43,7 +34,7 @@ The Lorentz force on charged particles is more abstract and difficult to visuali
 
 (demo84_subsec_preparation)=
 ## Preparation
-Set up the arrangement without the dye (see {numref}`Figure {number} <demo84_fig1>`) and let it rest for over a minute. Add the dye just before turning on the power. A camera enhances visibility.
+Set up the arrangement without the dye (see @demo84_fig1) and let it rest for over a minute. Add the dye just before turning on the power. A camera enhances visibility.
 
 ```{figure} demo84_figure1.jpg
 ---
@@ -63,9 +54,8 @@ This demonstration is not suited for the students to make predictions before the
 Answering this question requires a lot of thinking-back-and-forth. You perceive the direction of the Lorentz force and know where the positive and negative poles are connected (hands-on domain). You must link this to the direction of a magnetic field using the left hand rule for the Lorentz force and then translate it back to how the magnets are positioned.
 
 ```{figure} demo84_figure2.jpg
----
-width: 50%
-align: center 
+:width: 50%
+:align: center 
 name: demo84_fig2
 ---
 The situation immediately after the current has been switched on for about one second. A force perpendicular to the direction of the current is generated above the magnets, causing a vortex. The magnets have become visible.
@@ -75,24 +65,14 @@ Students will likely answer that question based on the direction of the Lorentz 
 
 To assess students' understanding you can provide a sketch of the result and ask the students to figure out how to achieve that with these materials. Much thinking-back-and-forth is guaranteed here.
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/NFaxzS9x4OU?si=KtAj052A9xX0u6e3"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/NFaxzS9x4OU?si=KtAj052A9xX0u6e3
+```
 
 (demo84_subsec_physics-background)=
 ## Physics background
 ```{figure} demo84_figure3.png
+:width: 50%
+:align: center 
 ---
-width: 50%
-align: center 
----
-Force diagram for a positive and a negative ion for the upper magnet from {numref}`Figure {number} <demo84_fig1>` and {numref}`{number} <demo84_fig1>`. The sequence of reasoning is: direction of $F_L$ is observed, direction of $v$ follows from potential direction, direction of $I$ follows from $v$ and particle charge, combining and applying left hand rule gives direction of $B$ (upward out of the water).
+Force diagram for a positive and a negative ion for the upper magnet from @demo84_fig1 and {numref}`{number} <demo84_fig1. The sequence of reasoning is: direction of $F_L$ is observed, direction of $v$ follows from potential direction, direction of $I$ follows from $v$ and particle charge, combining and applying left hand rule gives direction of $B$ (upward out of the water).
 ```
