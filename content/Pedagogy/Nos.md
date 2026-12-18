@@ -1,3 +1,9 @@
+---
+authors:
+  - Peter Dekkers
+  - Kirsten Stadermann
+---
+(nos)=
 # Nature of Science 
 
 As a physics teacher, you are responsible for imparting knowledge to your students, but also for conveying an idea of what natural sciences are and what scientists are trying to accomplish. In an era when (social) media sometimes spread nonsense about science, it is important that as a teacher you counterbalance that. Indeed, wrong ideas about science carry risks, as we saw during the recent corona crisis in which science was sometimes dismissed as "just another opinion" and scientists were even threatened. A good understanding of Ohm's law is important for passing a test, but a correct understanding of the meaning and purpose of science are just as important.
@@ -5,10 +11,9 @@ As a physics teacher, you are responsible for imparting knowledge to your studen
 But what image of the natural sciences should you convey as a physics teacher? What characterizes science? How is science different from art or religion, for example? And how do you handle that in your physics lesson? Such questions are discussed in the professional literature under the label "*Nature of Science*" (NoS).
 
 ```{figure} Figures/nos.PNG
----
-width: 70%
-alt: an AI generated picture with students standing around a black box in a physics classroom.
----
+:width: 70%
+:alt: an AI generated picture with students standing around a black box in a physics classroom.
+
 Nature of Science activities often include decontextualised Black Box experiments {cite:p}`stadermann2021don`. 'What is inside?' is then the central question, addressing learning goals like 'our knowledge is limited and we cannot always be certain about everything' {cite:p}`pols2021s`.
 Figure created with AI.
 ```
@@ -20,23 +25,13 @@ For the vast majority of students, this "*scientific literacy*" is more importan
 
 Teaching with attention for NoS may be easier than you think. It often merely requires that you avoid doing things you are used to doing. For example, one thing to put off for as long as possible is to give the "right answer". At school ‘knowing the right answer’ often seems to be what is most important, and "wrong answers" are quickly dismissed. In science, however, scientists are constantly searching for possible explanations and seek to convince others of the correctness of their methods and answers. *'Having'* correct answers when doing science is less important than being able to search for answers and to defend the ones you find. To clarify this to students it is better to delay giving the "right answer" at first and focus instead on the process of searching for the most acceptable or best defensible answer. 
 
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-        <iframe
-            src="https://www.youtube.com/embed/V96T3VjjuIc?si=4srWF8VcXYkpJ9mv"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-        ></iframe>
-    </div>
-</div>
-<div style="text-align: center;">
-  <i>One of the 'black box' experiments from this book.</i>
-</div>
+```{iframe} https://www.youtube.com/embed/V96T3VjjuIc?si=4srWF8VcXYkpJ9mv
+
+One of the 'black box' experiments from this book.
+```
 
 ## Thoughts and insights
-Customary education often produces conceptions of science that are unrealistic or even detrimental for how students view and value science {cite:p}`mccomas2020principal`. Including NoS in education is meant to address this problem. {numref}`Table {number} <tab:undesirable_conclusions>` provides some examples of messages that customary education may convey and the undesirable conceptions of science that may ensue.
+Customary education often produces conceptions of science that are unrealistic or even detrimental for how students view and value science {cite:p}`mccomas2020principal`. Including NoS in education is meant to address this problem. @tab:undesirable_conclusions provides some examples of messages that customary education may convey and the undesirable conceptions of science that may ensue.
 
 ```{list-table} Common undesirable conclusions and beliefs about natural sciences.
 :header-rows: 1
@@ -56,7 +51,7 @@ Customary education often produces conceptions of science that are unrealistic o
 
 While the above views of science are clearly not desirable, it is not easy to find a suitable alternative in your lesson. It is important, of course, to show that scientists work in a systematic and structured way and that this has enormous advantages. Students also need to know that there are reliable models for carefully describing, explaining and predicting processes and events. There is no need to hide scientists' commitment to consensus and objectivity. But it is truly a shame if we do not also show students that science is, in principle, always open to criticism and improvement. This is not a weakness, but a strength! It is precisely this that makes the growth and development of scientific knowledge possible, and distinguishes the natural sciences from dogmatic and rigid explanatory models.
 
-{numref}`Table {number} <tab:char_of_nos>` shows examples of some of the characteristics of NoS about which much has been written in the science educational literature. It includes examples of desired and undesired views for each characteristic. The desirable views reflect the current state of the scientific literature on NoS. The table is not exhaustive, nor is it intended to be given to students, but it is very suitable for reflecting on your own view of NoS.
+@tab:char_of_nos shows examples of some of the characteristics of NoS about which much has been written in the science educational literature. It includes examples of desired and undesired views for each characteristic. The desirable views reflect the current state of the scientific literature on NoS. The table is not exhaustive, nor is it intended to be given to students, but it is very suitable for reflecting on your own view of NoS.
 
 ```{list-table} Characteristics of NoS and undesirable and desirable attitudes.
 :header-rows: 1
@@ -94,15 +89,14 @@ physics. It is only for boys.
 ```
 
 ## How can you pay attention to NoS in your teaching?
-An excellent start are *Black-Box* activities, especially if they evoke immediate surprise and confusion. In these, you perform some small experiments with a certain object (the *Black- box*). The result is some kind of *output* produced by the *Black-Box*. But the mechanism that produces that output remains hidden. Students should feel that they ought to understand "how it works" and immediately feel the urge to investigate. In a demonstration, you then have excellent opportunities to direct their inquiry and explore together. See for example the NoS activities ['Cylinder puzzle'](../demos/demo70/demo70.md) and [Magic, trick or physics?](../demos/demo71/demo71.md) in this book (both adapted from {cite:t}`lederman1998avoiding`), or check out this English-language website of the <a href="https://edu.rsc.org/resources/black-box/1275.article" target="_blank">Royal Society of Chemistry</a>.
+An excellent start are *Black-Box* activities, especially if they evoke immediate surprise and confusion. In these, you perform some small experiments with a certain object (the _Black-box_). The result is some kind of _output_ produced by the _Black-Box_. But the mechanism that produces that output remains hidden. Students should feel that they ought to understand "how it works" and immediately feel the urge to investigate. In a demonstration, you then have excellent opportunities to direct their inquiry and explore together. See for example the NoS activities ['Cylinder puzzle'](#demo70) and [Magic, trick or physics?](#demo71) in this book (both adapted from {cite:t}`lederman1998avoiding`), or check out this English-language website of the <a href="https://edu.rsc.org/resources/black-box/1275.article" target="_blank">Royal Society of Chemistry</a>.
 
 ```{figure} Figures/cylinder_puzzle.jpg
----
-width: 40%
-name: fig:cylinder_puzzle
-align: center
-alt: a yellow cilinder with four knots sticking out
----
+:width: 40%
+:name: fig:cylinder_puzzle
+:align: center
+:alt: a yellow cilinder with four knots sticking out
+
 Cylinder puzzle as an example of a model of the universe.
 ```
 
@@ -126,8 +120,8 @@ An explanation has no value unless it fits the observations. It is stronger if i
 The concept of scientific proof is tricky. You cannot prove Hooke's law in the same way as the Pythagorean theorem: the latter requires no observations. Moreover, from a finite number of observations you can never logically draw an inference about all the observations yet to come: this is called the 'problem of induction'. Nevertheless, the validity and reliability of the observations in a study contribute to the quality of the conclusion.
 
 As a teacher, the art is in properly assessing when and with which students you can go deeper into a particular feature of NoS. If you are open to it, very useful conversations can arise. For example, discuss that an "experiment" is by definition an investigation in which variables are controlled (i.e., held constant). Such experiments are crucial in physics and chemistry, but in astronomy or paleontology there are other methods of investigation as well. Students may think that scientific knowledge can only be gained from experimental research, but there are all kinds of acceptable scientific research, experiments are only one form. 
-Especially for those who command Dutch: For more engaging and often philosophical questions about NoS that you can use directly in the classroom, check out the Flemish website <a href="http://www.wetenschapsreflex.be/" target="_blank">http://www.wetenschapsreflex.be</a>.
+Especially for those who command Dutch: For more engaging and often philosophical questions about NoS that you can use directly in the classroom, check out this [Flemish website](http://www.wetenschapsreflex.be).
 
-And if you want to talk to your students about stereotypes (Why do so many people think science is mainly for white men?), <a href="https://www.nieuwezijds.nl/boek/ongekend/auteur/" target="_blank">Margriet van der Heijden's book "Ongekend"</a> gives fascinating insights into how women were often systematically opposed and how their important contributions to science were forgotten.
+And if you want to talk to your students about stereotypes (Why do so many people think science is mainly for white men?), [Margriet van der Heijden's book "Ongekend"](https://www.nieuwezijds.nl/boek/ongekend/auteur/) gives fascinating insights into how women were often systematically opposed and how their important contributions to science were forgotten.
 
 

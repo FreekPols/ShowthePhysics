@@ -2,10 +2,12 @@
 author:
   - Freek Pols
 ---
-
+(about)=
 # Show the Physics
 
-This book presents a selection of the 99 best, most beautiful physics demonstrations from the Dutch book series "Show*de*Fysica" {cite:p}`showdefysica1,showdefysica2,showdefysica3` as published by the <a href="https://nvon.nl" target="_blank">Dutch Association for Science Education</a>. The three original volumes are cherished in the Netherlands by physics teachers and are used as a useful resource for many lectures. We hope that this translated and updated open access book will be just as valuable to a wider range of physics teachers. Where most physics demonstration books cover a large range of demonstrations, we included  strategies to make the most of these - making the demonstrations both magical and educational! Moreover, we included videos and opportunities to live code and use python simulations without the need for any software installation.
+This book presents a selection of the 99 best, most beautiful physics demonstrations from the Dutch book series "Show*de*Fysica" {cite:p}`showdefysica1,showdefysica2,showdefysica3` as published by the <a href="https://nvon.nl" target="_blank">Dutch Association for Science Education</a>. The three original volumes are cherished in the Netherlands by physics teachers and are used as a useful resource for many lectures. We hope that this translated and updated open access book will be just as valuable to a wider range of physics teachers. 
+
+Where most physics demonstration books cover a large range of demonstrations, we included  strategies to make the most of these - making the demonstrations both magical and educational! Moreover, we included videos and opportunities to live code and use python simulations without the need for any software installation. For the second edition of this book, we switched to Jupyter Book 2, included a set of 200+ _pocketdemos_, updated references, included new videos, pictures and tools.
 
 ```{figure} Figures/olivelaser.jpg
 ---
@@ -26,7 +28,7 @@ So, whether you want to deepen students' understanding of a specific topic, want
 
 ```{tip}
 :class: dropdown
-Your name can be amongst the list of contributors. If you have suggestions, you can open an issue using the git button `{icon}akar-icons:github-fill` at the top right of this page.
+Your name can be amongst the list of contributors. If you have suggestions, you can open an issue using the git button {icon}`akar-icons:github-fill` at the top right of this page.
 ```
 
 ## About this book
@@ -50,13 +52,13 @@ This book is published under the CC-BY-NC, what means that you are allowed to us
 ```
 
 ## How to use the book
-Demonstrations are fantastic. They offer so many wonderful possibilities to show the beauty of physics and amaze pupils, that we really should do at least one in every physics class. That may not always be feasible, but the objection "which demo then?" no longer applies. After all, this book provides 99 examples!
+Demonstrations are fantastic. They offer so many wonderful possibilities to show the beauty of physics and amaze pupils, that we really should do at least one in every physics class. That may not always be feasible, but the objection "_which demo then?_" no longer applies. After all, this book provides 99 examples!
 
 Surely you can read this book from cover to cover, but that was not our intention. Our main idea was to help provide teachers with ample demonstrations that could be readily used in the classroom, thereby helping students to grasp physics. Therefore, we choose and developed the demonstrations that really add value to the physics lessons. Hence, rather than reading the whole book, you can use the search function of the book and look for the topic that you are teaching next week to find a demonstration that suits well.
 
 ```{tip}
 :class: dropdown
-The different chapters on the pedagogy of physics demonstrations provide an excellent start as well!
+The different chapters on the pedagogy of physics demonstrations provide an excellent start!
 ```
 
 ```{figure} Figures/soapbells.jpg
@@ -107,14 +109,10 @@ plt.show()                      # show plot
 
 Do you need more explanation? See our chapter on [Python](./Python%20summary.ipynb).
 
-+++
++++{"no-pdf":true}
 
 ## Your contribution?
-An absolute advantages of Jupyter Online Books is the ability to have readers contribute. If you see a typo, if something is not clear, or anything needs to be adjusted, click the {icon}`akar-icons:github-fill` button at the top of the screen and open an issue ({fa}`lightbulb`) (you need to have a github account though). 
-
-## Two hundred backpocket demos
-
-Interested in smaller demo's? We now have [200 backpocket demos available](../200demos.pdf).
+An absolute advantages of Jupyter Book is the ability to have readers contribute. If you see a typo, if something is not clear, or anything needs to be adjusted, click the Feedback button at the top of the screen and open an issue - (you need to have a github account though). 
 
 +++
 

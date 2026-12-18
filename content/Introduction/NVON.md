@@ -22,4 +22,9 @@ Previously published in the NVON series (titles translated from Dutch):
 16. Better knowledge about food
 17. Plan Beta: STEM education for sustainable development
 18. Showing chemistry 3: effective demonstrations
-19. Show the Physics 3 
+19. Show the Physics 3
+20. Water: just special
+21. Handbook Physics Pedagogy
+22. Pocketdemo's (NL)
+23. The wild class
+24. Pocketdemos (EN)

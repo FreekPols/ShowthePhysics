@@ -18,7 +18,7 @@ project:
     - references.bib
 
   plugins:
-    - https://github.com/choldgraf/myst-iconify/releases/latest/download/index.mjs
+    - https://github.com/myst-contrib/myst-iconify/releases/latest/download/index.mjs
     - plugins/pyodide.mjs
     - plugins/lightbox.mjs
   # downloads:

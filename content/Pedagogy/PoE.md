@@ -1,3 +1,7 @@
+---
+authors:
+  - Ed van den Berg
+---
 # Predict Explain Observe Explain
 In many phenomena, students and laypeople come up with predictions in which they have a lot of confidence, that yet turn out to be wrong. Our intuition is often off the mark. It is precisely in these cases that demonstrations can be extra motivating and useful. But then it all comes down to the proper approach and your role as a teacher. You must optimally emphasize the contrast between prediction and outcome and try to stimulate the thinking of all students instead of that of just a few smart ones.
 

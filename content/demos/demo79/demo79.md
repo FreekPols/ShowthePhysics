@@ -99,6 +99,10 @@ Where $\Delta l$ is a systematic deviation. It is because of this deviation that
 
 ```python
 #Loading libraries
+from pyodide_js import loadPackage
+
+await loadPackage("scipy")
+
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import curve_fit

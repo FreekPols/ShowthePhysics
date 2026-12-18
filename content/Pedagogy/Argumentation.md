@@ -9,8 +9,12 @@ kernelspec:
   display_name: base
   language: python
   name: python3
----
 
+authors:
+  - Freek Pols
+  - Peter Dekkers
+---
+(Argumentation)=
 # Argumentation 
 
 ## Development of inquiry skills through demonstrations
@@ -20,57 +24,55 @@ Conducting scientific research is a matter of making targeted and careful observ
 * If I change something, what will happen? 
 * And if the outcome changes or not, what will I learn from that?
 
-This [thinking-back-and-forth](./BackAndForthThinking.md) between practice and theory characterizes research {cite:p}`van2013pck`. *In demonstrations, you can stimulate that thinking, guide it, and help improve it in a pleasant, motivating and safe way.* As always, the art here is in maintaining the balance between challenging students, providing them with the autonomy to think and do for themselves on the one hand, and supporting, scaffolding, encouraging and guiding their thought and action on the other. Allow students to choose and do by themselves where they are already capable. But as a teacher, provide examples and support with what is still too difficult. Select the learning objectives for your demonstration from the range where students show cognitive readiness. Limit the number of objectives, and peg them at a level that they can achieve with some effort. Provide your students with a route using guiding questions and assignments, but also with challenges and opportunities for their own input and personal contributions.
+This [thinking-back-and-forth](#backandforththinking) between practice and theory characterizes research {cite:p}`van2013pck`. _In demonstrations, you can stimulate that thinking, guide it, and help improve it in a pleasant, motivating and safe way._ As always, the art here is in maintaining the balance between challenging students, providing them with the autonomy to think and do for themselves on the one hand, and supporting, scaffolding, encouraging and guiding their thought and action on the other. Allow students to choose and do by themselves where they are already capable. But as a teacher, provide examples and support with what is still too difficult. Select the learning objectives for your demonstration from the range where students show cognitive readiness. Limit the number of objectives, and peg them at a level that they can achieve with some effort. Provide your students with a route using guiding questions and assignments, but also with challenges and opportunities for their own input and personal contributions.
 
 ```{figure} Figures/sdf.jpg
----
-width: 70%
-alt: Freek with a heavy rod in his hand during a workshop.
----
-The [signing rod](../demos/demo81/demo81.ipynb), how many measurements do we need before we have a 'convincing' value for Young's modulus for a specific material?
+:width: 70%
+:alt: Freek with a heavy rod in his hand during a workshop.
+
+The [signing rod](#demo81), how many measurements do we need before we have a 'convincing' value for Young's modulus for a specific material?
 ```
 
-*Learning physics* requires *doing physics*. But is that possible by participating in demonstrations? After all, demonstrations do not serve to actually solve scientific problems, nor do students manipulate the materials by themselves... They should suggest to students that with a little effort they too can eventually understand the surprising phenomena - a guarantee that is not provided in real physics research. As a teacher you know the outcome and conclusion in advance, all you have to do (difficult as that may be) is to produce the intended observations. It suffices to then present the accepted corresponding explanation, basically confirming what scientists already know. While this is a viable approach, it need not stop there. In your demonstration you may use the opportunity to contribute to the development of inquiry skills, which is not difficult at all.
+_Learning physics_ requires _doing physics_. But is that possible by participating in demonstrations? After all, demonstrations do not serve to actually solve scientific problems, nor do students manipulate the materials by themselves... They should suggest to students that with a little effort they too can eventually understand the surprising phenomena - a guarantee that is not provided in real physics research. As a teacher you know the outcome and conclusion in advance, all you have to do (difficult as that may be) is to produce the intended observations. It suffices to then present the accepted corresponding explanation, basically confirming what scientists already know. While this is a viable approach, it need not stop there. In your demonstration you may use the opportunity to contribute to the development of inquiry skills, which is not difficult at all.
 
 To that end, make the research problems manageable before confronting your students with them. Reenact the solving of those problems, as it were, during your demonstration, because there is a lot to learn from that. The easiest way to do this is to ask your students questions like:
 
-* What do you think will happen?
-* What do you know about the set up?
-* What exactly did you see? What did you notice?
-* How would you describe your observations as accurately as possible?
-* Was what happened what you expected to happen?
-* If we would repeat the demonstration, what would you pay special attention to?
-* How can we improve our observations?
-* Can you explain what happened and why it happened?
-* Did we learn something from what was observed? How does that fit with what we already know? What remains unknown so far and how can we find out?
+- What do you think will happen?
+- What do you know about the set up?
+- What exactly did you see? What did you notice?
+- How would you describe your observations as accurately as possible?
+- Was what happened what you expected to happen?
+- If we would repeat the demonstration, what would you pay special attention to?
+- How can we improve our observations?
+- Can you explain what happened and why it happened?
+- Did we learn something from what was observed? How does that fit with what we already know? What remains unknown so far and how can we find out?
 
-By finding the answers together, valuing them, testing them where possible, students practice the skills they need when they "learn physics" and "do physics" on their own later on. The demonstrations in Part [Demos on scientific inquiry](../demos/Inquirydemos.md) of this book focus explicitly on these skills, but in principle all the other demonstrations are suitable as well. Of course, you will have to adapt them to your own needs and include your own ideas. Furthermore, you would not ask all of the questions suggested above in a single demo as that would be far too strenuous for both students and teacher. Choose a clear, well-defined learning goal and give it some extra attention using a few appropriate questions. Examples follow below.
+By finding the answers together, valuing them, testing them where possible, students practice the skills they need when they "learn physics" and "do physics" on their own later on. The demonstrations in Part _Demos on scientific inquiry_ of this book focus explicitly on these skills, but in principle all the other demonstrations are suitable as well. Of course, you will have to adapt them to your own needs and include your own ideas. Furthermore, you would not ask all of the questions suggested above in a single demo as that would be far too strenuous for both students and teacher. Choose a clear, well-defined learning goal and give it some extra attention using a few appropriate questions. Examples follow below.
 
 ```{figure} Figures/SI.PNG
----
-width: 90%
-name: argu_figSI
-alt: an AI figure with students doing inquiry in a physics classroom.
----
+:width: 90%
+:name: argu_figSI
+:alt: an AI figure with students doing inquiry in a physics classroom.
+
 By finding the answers together, valuing them, testing them where possible, students practice inquiry skills.
 Figure created with AI. 
 ```
 
-We distinguish three levels of difficulty that depend on what learning we aim for. In the simplest demonstration, a surprising phenomenon is shown and your students practice scientifically "observing" and "interpreting". At the second level, observations are not merely interpreted explicitly, a conclusion is drawn as well and substantiated through arguments based on the observations. The third level demonstration involves skills that address the limits of the knowledge found. Guiding questions are, for example, *What assumptions have been made?’* Or: *‘In what situation is the conclusion no longer valid?”* Part of exploring these limits is also a consideration of knowledge-extension beyond those limits. *Can the conclusion be generalized? Does the conclusion raise new questions, and how can they be answered?* 
+We distinguish three levels of difficulty that depend on what learning we aim for. In the simplest demonstration, a surprising phenomenon is shown and your students practice scientifically "observing" and "interpreting". At the second level, observations are not merely interpreted explicitly, a conclusion is drawn as well and substantiated through arguments based on the observations. The third level demonstration involves skills that address the limits of the knowledge found. Guiding questions are, for example, _What assumptions have been made?’_ Or: _‘In what situation is the conclusion no longer valid?”_ Part of exploring these limits is also a consideration of knowledge-extension beyond those limits. _Can the conclusion be generalized? Does the conclusion raise new questions, and how can they be answered?_ 
 
 In inquiry beyond these three levels students need all their investigative skills combined. As a teacher, you may realize that you no longer have all answers available. After all, at this most beautiful but most difficult level, students engage in real physics research.
 
 ## Argumentation
-In scientific research, merely finding an answer to the research question does not suffice, as only the most scientifically convincing answer is satisfactory. In the classroom setting, then, you are faced with at least two different challenges. *First*, how do you get students to strive for finding the most convincing answer? And *second*, how do you teach what counts as convincing in the natural sciences, and more specifically in physics?
+In scientific research, merely finding an answer to the research question does not suffice, as only the most scientifically convincing answer is satisfactory. In the classroom setting, then, you are faced with at least two different challenges. _First_, how do you get students to strive for finding the most convincing answer? And _second_, how do you teach what counts as convincing in the natural sciences, and more specifically in physics?
 
-'Argumentation' is understood here to be the *production and critical evaluation of an optimally convincing answer to a scientific research question*. Many demonstrations focus on showing connections with practice and visualizing concepts. Many other practicals focus on *enabling students to do inquiry* and contribute to developing investigative skills to produce convincing data. However, demonstrations can also be focused - if you frame them a little differently - on understanding *why* the data are convincing. On understanding of the nature of evidence and the need to convince yourself and others that the explanation you have found for your observations is the best explanation possible.
+'Argumentation' is understood here to be the _production and critical evaluation of an optimally convincing answer to a scientific research question_. Many demonstrations focus on showing connections with practice and visualizing concepts. Many other practicals focus on _enabling students to do inquiry_ and contribute to developing investigative skills to produce convincing data. However, demonstrations can also be focused - if you frame them a little differently - on understanding _why_ the data are convincing. On understanding of the nature of evidence and the need to convince yourself and others that the explanation you have found for your observations is the best explanation possible.
 
 ### Example: the most convincing conclusion
-With Grade 10 students, the class jointly measured on one setup to determine the relationship between the length and resistance of a constantan wire. Students were asked to use the values found (wire lengths *l* and the determined resistance) to write down a conclusion about the relationship between length *l* and resistance *R* of the wire. Some typical answers (after weeding out unusable ones) are listed below, numbered 1 to 4. The teacher collected and ordered them from *weak* to *stronger* before discussing them with the class. First the weakest:
+With Grade 10 students, the class jointly measured on one setup to determine the relationship between the length and resistance of a constantan wire. Students were asked to use the values found (wire lengths $l$ and the determined resistance) to write down a conclusion about the relationship between length $l$ and resistance $R$ of the wire. Some typical answers (after weeding out unusable ones) are listed below, numbered 1 to 4. The teacher collected and ordered them from _weak_ to _stronger_ before discussing them with the class. First the weakest:
 
 1. **As the length changes, so does the resistance.**
 
-Students were asked if they thought this is a proper conclusion, why or why not, and if they could think of an even better conclusion. When thinking about the quality of the conclusion, a context may help. For example: *suppose that the wire is part of the circuit in a device that explodes if too much current flows. The research task: determine the length of wire needed for a maximum but safe current of $X$ amperes.* 
+Students were asked if they thought this is a proper conclusion, why or why not, and if they could think of an even better conclusion. When thinking about the quality of the conclusion, a context may help. For example: _suppose that the wire is part of the circuit in a device that explodes if too much current flows. The research task: determine the length of wire needed for a maximum but safe current of $X$ amperes._ 
 
 The context serves to make the quality of the conclusion tangible and important, as it should help to create a safe device that works well.
 
@@ -87,35 +89,33 @@ Students in Grade 10 can usually identify the fourth answer as the best. But wha
 * gives more detail ('twice as large' is more detailed than 'increase')
 * contains numbers in addition to words (only when you know the ratio can you calculate the length).
 
-A nice final conclusion to this activity could be: *the answer to the research question should be consistent with the measurements and be as informative, complete and useful as possible*. The concepts of 'informative, complete and useful' should have become more concrete and clear. They should provide a practical stepping stone towards developing the overarching, but abstract concepts of *validity* and *reliability* (of measurement results, interpretations and conclusions) {cite:p}`pols2022would`.
+A nice final conclusion to this activity could be: _the answer to the research question should be consistent with the measurements and be as informative, complete and useful as possible_. The concepts of 'informative, complete and useful' should have become more concrete and clear. They should provide a practical stepping stone towards developing the overarching, but abstract concepts of *validity* and *reliability* (of measurement results, interpretations and conclusions) {cite:p}`pols2022would`.
 
 ## 'Rebuilding a demonstration'
-Argumentation is important not only in drawing conclusions; it plays a central role in *every* phase of an investigation {cite:p}`pols2022defining`. Below, some examples illustrate how the demonstrations on this site can easily be adapted for "learning to do argumentation" in other phases of research. We show this first based on the demonstration [Up and down the hill](../demos//demo69/demo69.md) from this collection and then with another demonstration. These practical examples can later be used at one's discretion to convert other demonstrations.
+Argumentation is important not only in drawing conclusions; it plays a central role in *every* phase of an investigation {cite:p}`pols2022defining`. Below, some examples illustrate how the demonstrations on this site can easily be adapted for "learning to do argumentation" in other phases of research. We show this first based on the demonstration [Up and down the hill](#demo69) from this collection and then with another demonstration. These practical examples can later be used at one's discretion to convert other demonstrations.
 
 ``` {figure} Figures/wheelvelocity.JPG
----
-width: 80%
-name: fig_wheel
-alt: a velocity time graph with velocity first going up, then the velocity decreases (almost linear) and is abruptly stopped (v=0)
----
+:width: 80%
+:name: fig_wheel
+:alt: a velocity time graph with velocity first going up, then the velocity decreases (almost linear) and is abruptly stopped (v=0)
+
 In the ($v,t$)-diagram, the direction coefficient of upward motion is different from that of downward motion. 
 ```
 
-Demonstration [Up and down the hill](../demos//demo69/demo69.md) focuses on the idea that the acceleration of an up-and-down movement at the highest point is not necessarily 0. So the focus is on developing conceptual knowledge. How can we focus this same demonstration on argumentation?
+Demonstration [Up and down the hill](#demo69) focuses on the idea that the acceleration of an up-and-down movement at the highest point is not necessarily 0. So the focus is on developing conceptual knowledge. How can we focus this same demonstration on argumentation?
 
-If you look closely at the ($v,t$)-diagram in {numref}`Figure {number} <fig_wheel>`, you can see that the inclination of the graph is not constant. When the trolley rolls upward, the acceleration seems to be greater than when it rolls downward. Is that a measurement error? Is the friction different? Is there some physical phenomenon that provides a possible explanation? After the students suggest some possibilities the question becomes, what can we do to investigate this? For example, one could turn the cart around and see if the graph remains the same. Should we perhaps look at other quantities than the acceleration to get a better view of what exactly is happening? Suppose someone suggests that the direction of the frictional force reverses at the top and could cause a kink in the ($v,t$)-graph. How could they convince others of this? For example, what graph could they use to argue the point?
+If you look closely at the ($v,t$)-diagram in @fig_wheel, you can see that the inclination of the graph is not constant. When the trolley rolls upward, the acceleration seems to be greater than when it rolls downward. Is that a measurement error? Is the friction different? Is there some physical phenomenon that provides a possible explanation? After the students suggest some possibilities the question becomes, what can we do to investigate this? For example, one could turn the cart around and see if the graph remains the same. Should we perhaps look at other quantities than the acceleration to get a better view of what exactly is happening? Suppose someone suggests that the direction of the frictional force reverses at the top and could cause a kink in the ($v,t$)-graph. How could they convince others of this? For example, what graph could they use to argue the point?
 
 In a demonstration, identify the different goals and then select one goal to focus on. Keep it manageable for your students and yourself, focus on one or two aspects of argumentation, and expand to other aspects next time, gradually expanding the issue. You don't have to cover everything in a real investigation all at once.
 
 ### Example: The swinging pirate
-After {cite:t}`pols2022would`, students first watch an <a href="https://www.youtube.com/watch?v=SfyePrFKvVA&t=6s" target="_blank">exciting clip from a pirate movie</a> in which the hero swings from one ship to another on a long rope, while swords flash and explosions go off everywhere. The assignment: design a new stunt for such a movie, in which the hero lands on the second ship at exactly the right moment. To do this, do research using a model: a mass piece hanging from a string. The first step in the research is an orientation to the situation and determining the research question.
+After {cite:t}`pols2022would`, students first watch an [exciting clip from a pirate movie](https://www.youtube.com/watch?v=SfyePrFKvVA&t=6s) in which the hero swings from one ship to another on a long rope, while swords flash and explosions go off everywhere. The assignment: design a new stunt for such a movie, in which the hero lands on the second ship at exactly the right moment. To do this, do research using a model: a mass piece hanging from a string. The first step in the research is an orientation to the situation and determining the research question.
 
 ```{figure} Figures/pirate.jpg
----
-width: 80%
-name: fig_pirate
-alt: a combination of a drawing of a pirate swinging and a picture of a pendulum.
----
+:width: 80%
+:name: fig_pirate
+:alt: a combination of a drawing of a pirate swinging and a picture of a pendulum.
+
 The context of a pirate swing is taken from {cite:t}`pols2023development`.
 ```
 
@@ -142,18 +142,65 @@ Once a good research question is available it is time to start thinking about ho
 
 Before you then start measuring, you can ask students: how are we going to do this? Make that question concrete, for example as follows: *I have prepared tables to fill in the readings. Which of these do you think is best, which is worst, and why?*
 
-``` {figure} Figures/VariableTabels.PNG
----
-width: 100%
-align: center
-name: fig_table
----
-Tables at 'controlling variables
+````{grid} 2
+```{grid-item}
+:::{table} Mass varies, length constant
+:label: table_1
+:align: center
+|Mass (g)|Length (m)|Swingtime (s)|
+|---|---|---|
+|100|1.5||
+|101|1.5||
+|102|1.5||
+|103|1.5||
+|104|1.5||
+:::
 ```
+```{grid-item}
+:::{table} Mass constant, length varies
+:label: table_2
+:align: center
+|Mass (g)|Length (m)|Swingtime (s)|
+|---|---|---|
+|200|0.25||
+|200|0.5||
+|200|1||
+|200|1.25||
+|200|1.5||
+:::
+```
+```{grid-item}
+:::{table} Mass and lenght vary
+:label: table_3
+:align: center
+|Mass (g)|Length (m)|Swingtime (s)|
+|---|---|---|
+|100|.25||
+|200|.5||
+|300|.75||
+|400|1||
+|500|1||
+:::
+```
+```{grid-item}
+:::{table} Mass and lenght vary
+:label: table_4
+:align: center
+|Mass (g)|Length (m)|Swingtime (s)|
+|---|---|---|
+|100|.75||
+|200|.76||
+|300|.77||
+|400|1.49||
+|500|1.5||
+:::
+```
+````
+
 
 Based on the tables shown here, you can encourage students to think about the interval between measurements, the range in the independent variable(s), and the concept of fair measurement. This is meant to have them consider in advance the consequences of the choices to be made during the collection of data, and their impact on the quality of the answer that is yet to be found. This can help them to plan a step they very easily skip in independent work. After the discussion, the class can prepare its own tables for use in the demonstration, and think as a team about why these tables are satisfactory. 
 
-Another option is to deliberately (allow them to) choose an unsuitable table (e.g., {numref}`Table {number} <fig_table>`) in your demonstration, have the students experience its awkwardness and discuss that after doing a few measurements. In this particular example this approach is less suitable if the influence of mass is investigated, since it has no systematic influence on the swing time, which would complicate the discussion. In the investigation of the influence of the length however the approach with an unsuitable table can be very instructive.
+Another option is to deliberately (allow them to) choose an unsuitable table (e.g., @table_4) in your demonstration, have the students experience its awkwardness and discuss that after doing a few measurements. In this particular example this approach is less suitable if the influence of mass is investigated, since it has no systematic influence on the swing time, which would complicate the discussion. In the investigation of the influence of the length however the approach with an unsuitable table can be very instructive.
 
 Next ask the class to draw a conclusion, and to check carefully whether that conclusion can be defended on the basis of the data. Make the meaning of ‘checking carefully' clear and concrete, with questions such as:
 * Could the change also have been caused by something else? 
@@ -178,7 +225,7 @@ One option is to show graphs 1-4 and present the following questions to the clas
 * Choose a graph yourself and determine the relationship between period $T$ and length $L$ from it.
 * If you have chosen your graph wisely in question 2, how did you make your choice?
 
-```{code-cell} ipython3
+```{pyodide} 
 :tags: [hide-input, thebe-init]
 
 import numpy as np

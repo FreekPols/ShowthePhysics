@@ -22,12 +22,14 @@ We use some libraries with inbuilt functions which makes our script easier to co
 * **scipy** for least square regression
 
 ## Save and process data
-We can 'store' data in an array. Each of the values in that array can be processed, plotted, printed and so on. In the example below we have an array named $a$. Some values are stored. We print these values, change one of them and print again the values (you can run the code cell by clicking on the {icon}`rocket` at the top right cornet and click on live code).
+We can 'store' data in an array. Each of the values in that array can be processed, plotted, printed and so on. In the example below we have an array named $a$. Some values are stored. We print these values, change one of them and print again the values.
 
 ```{pyodide}
 import numpy as np
+
 a = np.array([0.0, 1.0, 1.2, 0.8, 0.5]) #making an array with some values.
 print(a)                                #printing the values.
+
 a[1] = 2.0                              #changing the value of the second element.
 print(a)                                #printing the values.
 ```
@@ -37,35 +39,37 @@ As shown above, to print values, we use the `print` command.
 With an array filled with data, we can do some statistic calculations:
 
 ```{pyodide}
-a_mean = np.mean(a)                          #Calculating the mean value of  a
-a_std = np.std(a,ddof=1)                     #Calculating the standard deviation of a 
-a_unc = np.std(a,ddof=1)/np.sqrt(len(a))     #Calculating the standard error of a
+#Calculating:
+a_mean = np.mean(a)                                    #the mean value of  a
+a_std = np.std(a,ddof=1)                               #the standard deviation of a 
+a_unc = np.std(a,ddof=1)/np.sqrt(len(a))               #the standard error of a
 
-print("Mean value of a is: ",a_mean)         #printing the mean value of a
-print("Standard deviation of a is: ",a_std)  #printing the standard deviation of a
-print("Standard error of a is: ",a_unc)      #printing the standard error of a
+#Printing:
+print("Mean value of $a$ is: ",a_mean)                   #the mean value of a
+print("Standard deviation of $a$ is: ",a_std)            #the standard deviation of a
+print("Standard error of $a$ is: ",a_unc)                #the standard error of a
 
 #more neatly:
-print("Standard error of a is: ", round(a_unc,1))      #printing the standard error of a
+print("Standard error of $a$ is: ", round(a_unc,1))      #printing the standard error of a
 ```
 
 ## Functions
 You often use a piece of code several times. Sometimes with different values. If that happens, it is useful to write a function yourself. You must define a **function** and it is given a specific name. After the function name you specify the input variables. The variables inside the function are only temporarily stored inside the function temp_var and therefore cannot be used outside the function. This is called a local variable.
 
 ```{pyodide}
-def sum_function(i1, i2): #this sum_function requires two input variables
-    temp_var = i1 + i2    #these input variables are added together and stored in a temporary variable
-    return  temp_var      #that stored value is returned.
+def sum_function(i1, i2):    #this sum_function requires two input variables
+    temp_var = i1 + i2       #these input variables are added together and stored in a temporary variable
+    return  temp_var         #that stored value is returned.
 
 x = sum_function(3, 5) 
 
-print(x) # Dit print 8
+print(x)                     #and prints 8
 ```
 
 Now try it yourselves using a product function...
 
 ```{pyodide}
-def prod_function(i1, i2): #this prod_function requires two input variables
+def prod_function(i1, i2): #this prod_function requires two input variables and returns the product of the two values
 ```
 
 ## Plotting
@@ -83,14 +87,14 @@ import matplotlib.pyplot as plt #Importing the matplotlib library
 
 # Making a data set with a normal distribution
 data = np.random.normal(0,5,1000)
-plt.figure(num='histfig')   # Create a new figure
+plt.figure(num='histfig')                                  #Creating a new figure
 
-plt.hist(data,bins='auto',density=1, label='Occurence') # Plot the data
+plt.hist(data,bins='auto',density=1, label='Occurence')    #Plotting the data
 
-plt.xlabel('Values')        #Label for the x-as
-plt.ylabel('Probability')   #Label for the y-as
-plt.legend()                #Including a legend
-plt.show()                  #Show the plot
+plt.xlabel('Values')                                       #Label for the x-as
+plt.ylabel('Probability')                                  #Label for the y-as
+plt.legend()                                               #Including a legend
+plt.show()                                                 #Showing the plot
 ```
 
 ### Scatterplot
@@ -126,6 +130,10 @@ The `curve_fit` returns two variables, the values and covariance. The variable v
 covariance is a 2d array containing the covariance of the fitted parameters. The values ​​on the diagonal indicate the variation of the fitted parameters. The standard error of the function with fitted parameters can be calculated as follows: `np.sqrt(np.diag(covariance))`. (Note! This is only a crash course Python. More information on data-analysis, measurement uncertainties and Python can be easily found on the web).
 
 ```{pyodide}
+from pyodide_js import loadPackage
+
+await loadPackage("scipy")
+
 from scipy.optimize import curve_fit
 
 def fit_function(x,a,b):
