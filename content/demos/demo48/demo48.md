@@ -1,42 +1,29 @@
 ---
 authors:
-  - Norbert van Veen and Freek Pols
+  - Norbert van Veen 
+  - Freek Pols
+subtitle: Quick computer measurements to measure alternating voltage and luminosity
 ---
 (demo48)=
 # Alternating voltage across a lamp
 
-<span style="font-size: 25px; color: gray;">Quick computer measurements to measure alternating voltage and luminosity</span>
-
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen and Freek Pols</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Level:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 9 and up</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Alternating voltage, direction of electric current, power, luminosity, frequency</td>
-    </tr>
-</table>
+|  |      |
+| --- | --- |
+|Author: |Norbert van Veen and Freek Pols        |
+|Time:        | 10-20 minutes|
+|Level:       | Grade 9 and up|
+|Concepts:      | Alternating voltage, direction of electric current, power, luminosity, frequency |
 
 (demo48_subsec_introduction)=
 ## Introduction
 This demonstration shows the alternating voltage across a (incandescent-bicycle) lamp and the changing luminosity of the lamp. Is the frequency the same? Are the voltage and luminosity in phase? 
 
 ```{figure} demo48_figure1.JPG
----
-width: 70%
-align: center
-name: demo48_fig1
+:width: 70%
+:align: center
+:name: demo48_fig1
 :alt: the setup with light bulbs in series and a voltage meter
----
+
 The setup includes a voltage sensor (range -10 to 10 V) and a luminosity sensor.
 ```
 
@@ -50,9 +37,8 @@ The setup includes a voltage sensor (range -10 to 10 V) and a luminosity sensor.
 * Optional: table top set of fluorescent light, see @demo48_fig3
 
 ```{figure} demo48_figure3.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo48_fig3
 :alt: a setup with a incandescent lamp and a photodiode
 ---
@@ -68,9 +54,8 @@ Secure the luminosity sensor in a stand to keep it at the correct height above t
 ```
 
 ```{figure} demo48_figure2.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo48_fig2
 :alt: the graphs in one diagram showing the applied and measured voltage. Frequency of measured voltage across light is twice as high.
 ---
@@ -90,9 +75,8 @@ Two measurements in one diagram: the alternating voltage across the lamp and the
 9. Extend the demonstration with measurements on LED lighting. You can discuss why it is important in various workplaces that special lighting is used, see also our [demonstration on sampling](../demo44/demo44.md).
 
 ```{figure} demo48_figure4.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo48_fig4
 :alt: oscilloscope showing the actual measurement
 ---

@@ -5,8 +5,6 @@ authors:
 (demo24)=
 # Writing with a laser using phosphorescence
 
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
@@ -14,14 +12,11 @@ authors:
 | Age group | 14 - 18 |
 | Concepts | Phosphorescence, laser, photon energy, excitation, emission |
 
-
-
 ```{figure} demo24_figure2.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: The letters NVON written using a laser and a phosphorescent surface
----
+
 The phosphorescent surface after illumination with a laser (405 nm). 
 ``` 
 
@@ -50,11 +45,10 @@ Paint a wooden board (any size) a few times with "glow in the dark" paint. Make 
 ```
 
 ```{figure} demo24_figure1.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: a white phosphorescent surface
----
+
 The phosphorescent surface without excitation.
 ``` 
 
@@ -70,12 +64,11 @@ The phosphorescent surface without excitation.
 8.	Presents the four energy schemes of @demo24_fig3 one-by-one and ask: *could this be the proper energy diagram? Why (not?) Which property fits and which one does not?* The alternative is that students in duo’s or trio’s discuss diagrams **A**, **B**, **C**, and **D** and consider to what extent these diagrams can or cannot explain the phenomena.
 
 ```{figure} demo24_figure3.jpg
----
-width: 70%
-align: center
-name: demo24_fig3
+:width: 70%
+:align: center
+:name: demo24_fig3
 :alt: three different energy schemes showing a photon may fall back to ground state.
----
+
 Different energy schemes to explain the experiment, only one is correct.
 ``` 
 

@@ -7,16 +7,12 @@ subtitle: "Falling magnet and Newton's third law"
 (demo16)=
 # Does the magnet challenge gravity?
 
-
-
 |  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 10-15 minutes, extendable |
 | Age group | 16+ |
 | Concepts | Newton's first, second and third law, constant velocity, Lenz |
-
-
 
 ```{iframe} https://www.youtube.com/embed/hYlq2HMkrM0?si=HUAXCpHpXXuHU-KC
 ```

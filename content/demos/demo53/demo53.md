@@ -19,9 +19,8 @@ subtitle: Total internal reflection in a water jet
 
 
 ```{figure} demo53_figure4.png
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo32_fig4
 ---
 This demonstration shows how fibers allow even sharp corners
@@ -48,9 +47,8 @@ Since you are working with a laser, it is important to ensure that the laser bea
 The setup must be well aligned. It is easiest to do this with a plug in the opening of the filled water tank. You can then aim the laser precisely at the plug. The demonstration works best in a darkened room, but it is not necessary.
 
 ```{figure} demo53_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 The setup where we used a water cooler tank as water reservoir. The hole in the tank has a diameter of about 8 mm; slightly smaller could also work. You can adjust the lab lifts' heights to set how far the water jet reaches into the sink.
 ```
@@ -60,9 +58,8 @@ The setup where we used a water cooler tank as water reservoir. The hole in the 
 For visibility, gather all students around the setup. Darken the room and immediately show the demo. Put the plug in the water tank and start the conversation with the students. 
 
 ```{figure} demo53_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 The laser beam follows the water jet into the (white) sink. The inset in the top left shows a detail of the opening and the first total internal reflection.
 ```
@@ -70,9 +67,8 @@ The laser beam follows the water jet into the (white) sink. The inset in the top
 As an introduction, this demo is well suited to explain internal reflection. Do we see a kink of the light beam somewhere? What happens? If you have a small aquarium, you can expand this demonstration by showing how light reflects at different angles, see figure . 
 
 ```{figure} demo53_figure3.png
----
-width: 90%
-align: center
+:width: 90%
+:align:  center
 name: demo32_fig3
 ---
 Using an aquarium with chalk dissolved in it to investigate internal reflection.

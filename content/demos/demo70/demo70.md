@@ -34,9 +34,8 @@ This demonstration is described earlier in {cite:t}`lederman1998avoiding`.
 * about 50 cm of sturdy rope or cord.
 
 ```{figure} demo70_figure1.jpg
----
-width: 40%
-align: center
+:width: 40%
+:align:  center
 name: fig:cylinder_puzzle1
 ---
 The cylinder puzzle - A model of the universe
@@ -46,9 +45,8 @@ The cylinder puzzle - A model of the universe
 ## Preparation
 Make four holes in the cylinder. Use two pieces of cord, thread them through the holes, with one passing over the other inside the cylinder, for example as shown at the top left of @demo70_figure2. Adjust them: both strings should loosely fit inside the cylinder. Tie knots at the ends and cut to size. Then, pull on one of the knots: this should result in something like @fig:cylinder_puzzle1. Each time a knot is pulled, a few centimeters of rope should come out there, while the protruding piece is pulled inward.
 ```{figure} demo70_figure2.png
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 name: demo70_figure2
 ---
 All these models of the contents of the cylinder are consistent with all observations.

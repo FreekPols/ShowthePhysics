@@ -10,14 +10,11 @@ jupyter:
     display_name: base
     language: python
     name: python3
+subtitle: How do you verify a physical law?
 ---
 
 (demo37)=
 # Boyle's law 
-
-<span style="font-size: 25px; color: gray;">How do you verify a physical law?</span>
-
-
 
 |  |  |
 | --- | --- |
@@ -34,12 +31,11 @@ jupyter:
 Experimentally verifying a formula might seem trivial, but when you ask students in a concrete case - such as Boyle's Law - how to do it, problems arise. What do you want to measure? How do you measure it? When do you consider results to sufficiently match theory? With Boyle's law, results often don't align. Where does it go wrong? This demonstration lets students consider what goes wrong and how to adapt the model to compensate for incorrect assumptions.
 
 ```{figure} demo37_figure1.jpg
----
-width: 70%
-align: center
-name: demo37_fig1
+:width: 70%
+:align: center
+:name: demo37_fig1
 :alt: the setup, a syringe connected to a pressure sensor.
----
+
 The experimental setup, with a syringe and a pressure sensor.
 ```
 

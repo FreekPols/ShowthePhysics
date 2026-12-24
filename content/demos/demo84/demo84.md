@@ -37,9 +37,8 @@ The Lorentz force on charged particles is more abstract and difficult to visuali
 Set up the arrangement without the dye (see @demo84_fig1) and let it rest for over a minute. Add the dye just before turning on the power. A camera enhances visibility.
 
 ```{figure} demo84_figure1.jpg
----
-width: 80%
-align: center 
+:width: 80%
+:align:  center 
 name: demo84_fig1
 ---
 Setup with a salt solution in an aquarium tank with two electrodes connected to a DC power source. Two disk magnets are placed under the aquarium. The dye is located directly above the magnets. No current is flowing yet.

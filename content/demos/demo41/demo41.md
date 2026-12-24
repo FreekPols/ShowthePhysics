@@ -15,8 +15,6 @@ jupyter:
 (demo41)=
 # A battle between two bottles
 
-
-
 |  |  |
 | --- | --- |
 | Author | Freek Pols |
@@ -25,11 +23,13 @@ jupyter:
 | Concepts | Bernoulli, fluid pressure |
 
 
-
 ```{figure} demo41_figure2.jpg
 :width: 90%
 :align: center
 :alt: concept cartoon on students' predictions
+:name: fig_demo41_x
+
+SOME CAPTION
 ```
 
 (demo41_subsec_introduction)=
@@ -58,12 +58,11 @@ Let students predict and explain which bottle they think will empty faster. Enco
 The bottle with the longer tube empties first (see {numref}`Figure {number} (right) <demo41_fig1).
 
 ```{figure} demo41_figure1.png
----
-width: 90%
-align: center
-name: demo41_fig1
+:width: 90%
+:align: center
+:name: demo41_fig1
 :alt: three side by side pictures of the water level in the two bottles at various stages
----
+
 The various stages of the demonstration.\
 *left* The setup just before conducting the experiment.\
 *middle:* Immediately after removing the fingers, the bottles start to empty.\

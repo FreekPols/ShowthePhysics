@@ -5,32 +5,20 @@ authors:
 (demo46)=
 # Floating pearls
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Peter Dekkers</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Level:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 10</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Free fall, projectile motion, horizontal launch</td>
-    </tr>
-</table>
+| | |
+|---|---|
+|Author: |Peter Dekkers|
+|Time: |30 minutes|
+|Level: |Grade 10 |
+|Concepts:  |Free fall, projectile motion, horizontal launch|
+
 
 ```{figure} demo46_figure2.jpg
----
-width: 80%
-align: center
-name: demo46_fig2
+:width: 80%
+:align: center
+:name: demo46_fig2
 :alt: parabolic orbit illustrated by water dropplets 
----
+
 Ticker (height 2.4 cm, frequency 100 drops/s) and parabola of drops.
 ```
 
@@ -40,17 +28,23 @@ This demonstration beautifully shows the independence of motion in mutually perp
 
 (demo46_subsec_equipment)=
 ## Equipment
+````{grid} 2
+```{grid-item}
 * Dark room that can preferably be fully darkened
 * Overflow vessel (see @demo46_fig1)
 * Two stands
 * Height-adjustable table
 * Clamps
 * Ticker timer
+```
+```{grid-item}
 * Bicycle valve tube (> 80 cm)
 * Faucet with (about 1.5 m) flexible tube
 * Sink
 * Stroboscope
 * Ruler
+```
+````
 
 ```{warning}
 Stroboscopic lighting can trigger seizures in people with certain kinds of epilepsy; this demonstration is not suitable for them.
@@ -68,12 +62,11 @@ Stroboscopic lighting can trigger seizures in people with certain kinds of epile
 * Finally, set up the stroboscope to illuminate the falling water stream from the side.
 
 ```{figure} demo46_figure1.jpg
----
-width: 80%
-align: center
-name: demo46_fig1
+:width: 80%
+:align: center
+:name: demo46_fig1
 :alt: schematic setup
----
+
 The setup.
 ```
 
@@ -94,13 +87,12 @@ Your demonstration might proceed as follows, starting from when the audience see
 *"The pattern seems regular. What is regular about it?"*
   Not only the time taken but also the horizontal distance moved between successive droplets is equal (@demo46_fig3). You can measure this. From this, the horizontal speed of each droplet follows. It remains nearly constant during the fall.
 
-  ```{figure} demo46_figure3.JPG
----
-width: 80%
-align: center
-name: demo46_fig3
+```{figure} demo46_figure3.JPG
+:width: 80%
+:align: center
+:name: demo46_fig3
 :alt: picture of water dropplets and parabolic orbit with small horizontal velocity of water dropplets.
----
+
 Small initial speed.
 ```
 
@@ -109,12 +101,11 @@ Small initial speed.
 
   
 ```{figure} demo46_figure4.JPG
----
-width: 80%
-align: center
-name: demo46_fig4
+:width: 80%
+:align: center
+:name: demo46_fig4
 :alt: picture of water dropplets and parabolic orbit with larger horizontal velocity of water dropplets.
----
+
 Large initial speed.
 ```
 

@@ -17,9 +17,8 @@ authors:
 
 
 ```{figure} demo94_figure1.jpg
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 :alt: the setup with a voltage source. Light bulb is off.
 ---
 No light without transformer
@@ -57,18 +56,16 @@ Know that this demonstration is carried out in the Netherlands (230V, DC)!
 7.	Have the current meter readily available as well.
 
 ```{figure} demo94_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 :alt: same setup but with transformer, light bulb is on.
 ---
 There is light with transformer
 ```
 
 ```{figure} demo94_figure3.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 :alt: the same setup but with power lines
 ---
 Possible in this way as well
@@ -103,9 +100,8 @@ Turn this demonstration into a story (a detailed example below); .
 * Measure the voltage 'across the line' and find that it is also much smaller.  So the voltage drop has become much smaller while the voltage is much larger. (discuss if the voltage is not across the line, where has it gone?) Relatively, that chops double...
 
 ```{figure} demo94_figure4ab.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 ---
 Schematics of both circuits. Top: without the transformers. Bottom: with the transformers.
 ```
@@ -125,8 +121,7 @@ To enhance your story you can emphasize that the voltage supply compares to the 
 ```
 
 ```{figure} demo94_figure5.jpg
----
-width: 90%
+:width: 90%
 name: demo94_fig5
 :alt: powerlines and transformer house as seen near cities.
 ---

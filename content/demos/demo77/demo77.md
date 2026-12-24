@@ -31,9 +31,8 @@ jupyter:
 When a vibration is applied to the end of a taut cord, under certain conditions, a standing wave can arise in the cord. The frequency of the vibration, the wave speed of the resulting wave in the cord, and the length of the cord must be in the correct proportions to each other. In the standard classroom experiment, the frequency is usually varied. But what if the frequency is kept constant and the wave speed and the length of the cord are taken as variables? We use an electric toothbrush as the vibration source.
 
 ```{figure} demo77_figure1.JPG
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 name: demo77_fig1
 ---
 The setup with the toothbrush as frequency generator.

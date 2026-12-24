@@ -66,9 +66,8 @@ Large wire spool. Which way will it roll?
 10. Discuss: *To the left or to the right? Is there a pull direction where the spool stays put when you pull the wire? Can you make the wire spool move any way you want? What factors may be relevant?*
 
 ```{figure} demo56_cc.png
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 name: demo56_cc
 ---
 A concept cartoon may help students to make their thoughts explicit.
@@ -81,9 +80,8 @@ The wire spool can move to the left or right depending on the pull direction (@f
 For a simple explanation of the movement direction, look at the torque that the pulling force $F$ creates relative to the pivot point $P$. This torque depends on the angle the wire makes with the horizontal. A clockwise torque causes the spool to roll to the right, a counterclockwise torque causes it to roll to the left. The critical angle that determines whether the spool will move left or right is determined by checking if the extension of the force lies to the left or right of the pivot point $P$ (see @fig:schematic).
 
 ```{figure} demo56_figure4.png
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: fig:schematic
 ---
 Schematic of the wire spool. The critical angle can be found when the line of the pulling force coincides with point P where the spool makes contact with the table.

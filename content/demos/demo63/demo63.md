@@ -21,9 +21,8 @@ authors:
 In this demonstration, you make a nanoscale process visible in a simple way. Due to continuous evaporation, water in a cup has a lower temperature than the room its in, even after hours of being in that room. We monitor the temperature of a sheet of paper as evaporated water condenses on it. With the measured temperature rise, we estimate the number (layers) of water molecules needed for this increase. This demonstration is described in detail by {cite}`Xie2011`. 
 
 ```{figure} demo63_figure1.png
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 Setup for this experiment: FLIR C5 camera connected to a computer. Clamped in a stand clamp perpendicular to the dish under the paper.
 ```
@@ -43,9 +42,8 @@ Setup for this experiment: FLIR C5 camera connected to a computer. Clamped in a 
 5. Set the distance (on the touchscreen) of the infrared camera to the correct value. Enter the emissivity value of paper (approximately 0.70) into the infrared camera.
 
 ```{figure} demo63_figure_2.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 name: demo63_fig2
 ---
 *a.* The surface of the paper on which water has condensed is clearly visible. At the edge of the paper, you see two water droplets where the water evaporates and causes a lower temperature.\

@@ -28,9 +28,8 @@ jupyter:
 
 
 ```{figure} demo83_figure1.png
----
-width: 100%
-align: center 
+:width: 100%
+:align:  center 
 figclass: margin
 ---
 Bouncing ball in a tube above a JBL speaker.

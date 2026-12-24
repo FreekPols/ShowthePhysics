@@ -111,9 +111,8 @@ The following aspects of Nature of Science can be clarified based on discussing 
 Looking at @demo71_fig2, initially, the siphon is almost filled to the top (left). With the little extra liquid from the small beaker, the liquid at A turns the corner. The upward and downward parts of the tube remains completely filled throughout the process. The force that drives the water out of the siphon and into the tube is due to the pressure difference between A (1 bar) and B (liquid pressure at depth AB). This becomes smaller as it empties, but is zero only when the siphon is completely empty (if the set-up accords with the diagram).
 
 ```{figure} demo71_figure2.png
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo71_fig2
 ---
 Diagram of the siphon, connected to one of the funnels. At the start, the siphon is almost completely filled with water and some dye.

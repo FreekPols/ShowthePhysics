@@ -52,9 +52,8 @@ For each prediction, ask a student that made it to explain, and do so for each o
     3. It is lower than the temperature of the water surrounding the balloon.
 
 ```{figure} demo76_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 The balloon is on its way up and hovers for a while in the warm water.
 ```

@@ -7,15 +7,12 @@ subtitle: Spectral lines
 (demo33)=
 # Shadow of a flame 1
 
-
-
 |  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 5 - 15 minutes |
 | Age group | 16-18 |
 | Concepts | absorption spectra, emission spectra, formation of Fraunhofer lines, stellar atmospheres |
-
 
 
 (demo33_subsec_introduction)=
@@ -26,7 +23,7 @@ This demonstration is highly suitable for clarifying the paradox surrounding the
 :width: 50%
 :align: center
 :alt: a yellow flame made with Bunsen burner, shadow at the wall
----
+
 Scattering, emission, and resulting absorption are visible.
 ```
 
@@ -47,11 +44,10 @@ Small amounts of sodium oxide and sodium peroxide can be formed. Both are irrita
 The setup is best built during the lesson. This to emphasize the sequence of events: first emission, then absorption, then observation. Turn on the sodium lamp in advance or utilize the warm-up time by discussing why the lamp needs to warm up. The classroom should be darkened for maximum effect, but the phenomenon is also visible in a non-darkened classroom.
 
 ```{figure} demo33_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: the setup, left white screen, middle Bunsen burner, right sodium lamp.
----
+
 The setup: a sodium lamp, a blue flame, and a semi-translucent screen (a lab coat was used here).
 ```
 
@@ -73,7 +69,7 @@ The connection to the formation of the absorption spectrum in stellar atmosphere
 :width: 50%
 :align: center
 :alt: the shadow of the flame at the white screen
----
+
 The shadow on the other side of the screen.
 ```
 

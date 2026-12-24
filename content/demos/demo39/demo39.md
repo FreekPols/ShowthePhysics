@@ -5,8 +5,6 @@ authors:
 (demo39)=
 # Investigating a devastating Flame
 
-
-
 |  |  |
 | --- | --- |
 | Author | Wouter Spaan |
@@ -14,13 +12,11 @@ authors:
 | Age group | 14 - 18 |
 | Concepts | Combustion, angular momentum, testing explanations, designing experiments, drawing conclusions |
 
-
-
 ```{figure} demo39_figure1.jpg
 :width: 50%
 :align: center
 :alt: a fire tornado in a rotating trash can
----
+
 The fire tornado in a rotating trash can.
 ```
 
@@ -40,11 +36,10 @@ A rare and devastating phenomenon in forest fires in warm, dry areas is a fire t
 * Various variations on this, for example, a smaller trash can (or other cylinder with holes), household foil to cover holes, small fans, chicken wire with larger holes, and so on.
 
 ```{figure} demo39_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: various items next to the trash bin
----
+
 Some items that can be useful if you want to investigate suggestions from students.
 ```
 
@@ -74,7 +69,7 @@ Explicitly invite them to come up with various suggestions how such a tornado co
 :align: center
 :name: demo39_fig3
 :alt: a concept cartoon with various statements on the explanation of the fire tornado
----
+
 The concept cartoon can help elicit ideas. You can go two ways with the statements shown: *what question is behind a statement* and *what experiment can you come up with for it?* By the way, all these people are somehow right.
 ```
 

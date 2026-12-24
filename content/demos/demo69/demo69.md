@@ -20,9 +20,8 @@ subtitle: Accelerating along a slope
 
 
 ```{figure} demo69_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 The setup consists of the IOlab and a slope.
 ```
@@ -32,9 +31,8 @@ The setup consists of the IOlab and a slope.
 Students often find interpreting and connecting position, velocity, and acceleration in diagrams challenging. In this demonstration, we create a ($v,t$) graph during the motion, making it clear that the cart at the highest point does not have an acceleration of 0 m/s²! We use the type of educational activity called *'think-pair-share'*. 
 
 ```{figure} demo69_figure2.JPG
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 ---
 Position, velocity, and acceleration
 ```
@@ -78,9 +76,8 @@ Shooting a ball
 The kink in the ($v,t$)-graph at $v$=0m/s (see @demo69_fig4 occurs because the friction force changes direction at the highest point reached.
 
 ```{figure} demo69_figure4.jpg
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 name: demo69_fig4
 ---
 The ($v,t$)-graph shows a kink at $v$=0m/s.

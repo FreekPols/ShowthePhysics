@@ -41,9 +41,8 @@ Heating a can with a layer of water.
 * Pair of gloves
 
 ```{figure} demo98_figure3.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 :alt: a sodacan heated with an electric stove
 ---
 Heating a can with a layer of water, without the need for gas.
@@ -58,9 +57,8 @@ Test the demonstration so that you know approximately how long it takes for the 
 Put a bit of water in the can and heat it. *What happens to the air in the can?* Let the water boil for some time, so that the water vapour can displace the air present. Close the - now hot - container with the cap tightly. Don't burn your hands! Turn off the gas. *What is now in the sealed vessel? What happens when the contents cool down?* Now bring a wet cloth over the vessel. Wet the cloth liberally with cold (ice) water. 
 
 ```{figure} demo98_figure2.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 :alt: the soda can is crumbled after the experiment
 ---
 The outcome of this experiment: a crumpled can.

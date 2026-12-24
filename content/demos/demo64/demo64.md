@@ -21,9 +21,8 @@ authors:
 You usually boil water by heating it. However, with this demonstration, you will make water boil by cooling it! Your students will be very surprised.
 
 ```{figure} demo64_figure2.jpg
----
-width: 40%
-align: center
+:width: 40%
+:align:  center
 name: demo64_figure2
 ---
 The setup after flipping the flask upside down and pouring cold water on it.
@@ -52,8 +51,7 @@ Set up the apparatus as shown in @demo64_figure1.
 4. Invert the flask and hold it under a cold water tap or pour cold water over it from a beaker as shown in @demo64_figure2
 
 ```{figure} demo64_figure1.JPG
----
-width: 90%
+:width: 90%
 figclass: margin
 name: demo64_figure1
 ---

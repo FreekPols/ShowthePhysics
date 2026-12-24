@@ -36,9 +36,8 @@ Everything that falls freely should experience an acceleration $g$? Or not? Are 
 Think how the visibility of observations can be maximized. For example, put a chair on top of a table and use that as one of the endpoints of the meter stick. Distribute the coins more or less equally across the length of the stick. 
 
 ```{figure} demo11_figure1.jpg
----
-width: 350%
-align: center
+:width: 350%
+:align:  center
 name: demo11_fig1
 :alt: a turning rod with dices on it at the right but at the left dices are above the rod 
 ---

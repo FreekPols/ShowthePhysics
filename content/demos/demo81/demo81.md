@@ -57,9 +57,8 @@ For the second part: mark the middle and a quarter length from the top of the ro
 1. Hold the rod in the middle and let it resonate by tapping it sideways against a table as in @fig:demo81_2_figure1
 
 ```{figure} demo81_2_figure1.jpg
----
-width: 70%
-align: center 
+:width: 70%
+:align:  center 
 name: fig:demo81_2_figure1
 ---
 The frequency produced depends on the point where you hold the rod.\ 
@@ -81,9 +80,8 @@ Hold the rod loosely in the middle. Rub the fine sandpaper along the rod until t
 Turn the rod around, pointing its tip towards students, and ask them where the sound of the rod is coming from exactly. Ask them also how you can stop the 'singing'? Let the students think with that information about whether the vibration of the rod is longitudinal or transverse and how to determine this.
 
 ```{figure} demo81_1_figure1.jpg
----
-width: 70%
-align: center 
+:width: 70%
+:align:  center 
 ---
 Again, the frequency produced depends on the point where you hold the rod.\ 
 *Left*: Hold the rod in the middle for the fundamental tone. \
@@ -129,9 +127,8 @@ Here, $E$ is the elastic modulus of the material used (71 GPa for aluminum) and 
 When 'playing' the overtone, the nodes are at a quarter and three-quarter length of the rod.
 
 ```{figure} demo81_1_figure4a.jpg
----
-width: 85%
-align: center 
+:width: 85%
+:align:  center 
 name: fig_demo81_result
 ---
 Results of audio spectrum measurement with phyphox and Fourier analysis in Coach 7 

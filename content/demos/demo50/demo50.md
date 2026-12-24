@@ -38,8 +38,7 @@ When introducing students to the concepts of light, you can conduct increasingly
 Connect three lamps in parallel. For convenience, you can use a switch to turn each lamp on/off individually. Ensure there is a 5 to 10 cm space between the lamps.
 
 ```{figure} demo50_figure5.png
----
-align: center
+---:align: center
 name: demo50_fig5
 ---
 A schematic of the setup clearly showing the similar triangle.
@@ -52,9 +51,8 @@ You start by showing shadows. Hold a piece of cardboard with a (square) hole abo
 Then, ask what determines the size of the illuminated rectangle. The students will quickly suggest that the distance from the cardboard to the lamp is important. With a bit of reasoning, they can also figure out that the distance between the lamp and the ceiling is significant. From there, it is a small step to the formula for the magnification factor ($N=\frac{L_B}{L_V} = \frac{b}{v} $).
 
 ```{figure} demo50_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo50_fig1
 ---
 Core and penumbra of three lamps. Made visible by three lamps, one cardboard with a rectangular hole, and displayed at the classroom's ceiling.
@@ -82,9 +80,8 @@ The demonstration should be conducted in a well-darkened room. The better the ro
 * The distance between the holder and the screen varies between 0 cm and 50 cm.
 
 ```{figure} demo50_figure3.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo50_fig3
 ---
 The setup.
@@ -101,8 +98,7 @@ In the lower right, blue is blocked, allowing only green and red to reach that s
 
 
 ```{figure} demo50_figure4.jpg
----
-align: center
+---:align: center
 name: demo50_fig4
 ---
 An example to make students think about the additive qualities of light. 
@@ -175,8 +171,7 @@ The mask in figure 7a is a combination of figures 2a, 4a, and 6a. This can be se
 The mask in figure 8a is the complement of figure 7a. Hence, its color effects are also complementary.
 
 ```{figure} demo50_figure6.jpg
----
-width: 100%
+:width: 100%
 name: demo50_fig6
 ---
 In this series of figures, various masks are shown.

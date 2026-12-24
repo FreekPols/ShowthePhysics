@@ -21,9 +21,8 @@ authors:
 Imagine a stick with headless nails or needles in each end, resting on fragile wine glasses. Then a hard hit with a club. The stick breaks, but the wine glasses do not. How is that possible?
 
 ```{figure} demo55_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 The demonstration as drawn in a publication from 1881. It was already known in 1532 {cite:t}`mamola1993breaking`. Figure taken from  https://commons.wikimedia.org/wiki/File:Scientific_amusements(1890)_Experiment_to_illustrate_inertia.jpg (public domain).
 ```

@@ -60,9 +60,8 @@ Determine which demonstration you want to do and prepare these materials.
 (demo89_subsec_procedure)=
 ## Procedure
 ```{figure} demo89_figure2.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 :alt: a diagram showing blue green and red graph.
 ---
 Spectra of the monochromatic RGB LEDs determined with a spectrometer.

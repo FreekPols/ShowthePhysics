@@ -45,9 +45,8 @@ This surprising demonstration makes the PTC (Positive Temperature Coefficient) b
 Set up and already connect the links between the light bulbs, showing clearly that the light bulbs are in series. Draw the circuit on the board. 
 
 ```{figure} demo85_figure1.JPG
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 ---
 During the demonstration, you continuously move the connection of the negative terminal from left to right, so that the first time only one bulb is switched on and the last time all bulbs are connected. An alternative approach is shown at the right.
 ```
@@ -65,9 +64,8 @@ To start, perform the demo by step-by-step connecting more light bulbs to the po
 - As you connect more bulbs, it takes increasingly longer for the last connected bulb to reach its final brightness.
 
 ```{figure} demo85_figure2.JPG
----
-width: 90%
-align: center
+:width: 90%
+:align:  center
 name: demo85_2
 ---
 The situation just after moving the connection. The third bulb is barely visible and needs some time to become as bright as the other two.
@@ -94,8 +92,7 @@ The following video shows how the temperature changes. You might want to play th
 The demonstration is suitable for further investigations, especially when senors (or an oscilloscope) are available. In the picture below one can observe [hysteresis](https://en.wikipedia.org/wiki/Hysteresis) when applying a AC signal to a series circuit with an Ohmic resistor and a light bulb. Using the description by {cite:t}`mooldijk2005`, we made a simulation of this below. Click the {icon}`rocket` at the top right corner. 
 
 ``` {figure} demo85_figure3.png
----
-width: 50%
+:width: 50%
 ---
 Hysteresis shown with an oscilloscope, signal 1 from the function generator set to 5 Hz, signal 2 from the measurement over the resistor (which is in series with the light bulb). Oscilloscope set to (X-Y)-mode.
 ```

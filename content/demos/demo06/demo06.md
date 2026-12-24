@@ -18,9 +18,8 @@ authors:
 
 
 ```{figure} demo06_figure1.png
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo06_fig1
 :alt: illuminated aquarium and a rainbow at the wall
 ---

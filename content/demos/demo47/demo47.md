@@ -5,24 +5,12 @@ authors:
 (demo47)=
 # Measuring charge
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-     <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Level:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 8 and up</td>
-    </tr>
-     <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Charge</td>
-    </tr>
-</table>
+| | |
+|---|---|
+|Author: |Norbert van Veen|
+|Time: |10 minutes|
+|Level: |Grade 8 and up |
+|Concepts:  |Charge|
 
 (demo47_subsec_introduction)=
 ## Introduction
@@ -36,9 +24,8 @@ Students are taught about charge and electric fields. In demonstrations, teacher
 * Various plastic rods
 
 ```{figure} demo47_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo47_fig2
 :alt: cloth, pvc tube and charge sensor
 ---
@@ -47,17 +34,16 @@ The charge sensor, plastic rods, and a cloth used to charge the objects by rubbi
 
 (demo47_subsec_preparation)=
 ## Preparation
-Connect the charge sensor to the interface and start Coach 7 or similar measuring program. Ensure that the sensor's value is displayed in a window. Set the sensor to a range of $\pm$ 25 nC using the adjustment knob.
+Connect the charge sensor to the interface and start Coach 7 or similar measuring program. Ensure that the sensor's value is displayed in a window. Set the sensor to a range of $\pm 25 \; \mathrm{nC}$ using the adjustment knob.
 
 Connect the black clip of the sensor to a ground. Reset the sensor using the reset button. Display the measurement on a large screen, such as a digital board.
 
 
 ```{figure} demo47_figure1.jpg
----
-width: 70%
-align: center
-name: demo47_fig1
----
+:width: 70%
+:align: center
+:name: demo47_fig1
+
 The charge sensor is grounded via a CoachLabII+ interface. The red clip of the sensor is held near the separated pieces of tape.
 ```
 

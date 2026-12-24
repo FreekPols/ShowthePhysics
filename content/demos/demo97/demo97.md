@@ -33,9 +33,8 @@ Radioactive decay is a statistical process. As the process of radioactive decay 
 You have at your disposal a large number of cubes, cubes, with a rib of about 1.5 cm. Assume, for example, 300 cubes. Each cube is painted blue on one side and red on two sides. The other three sides are blank. The statistical aspect of radioactive decay is simulated by throwing the colored cubes. If you throw the cubes on the table like dice, about 1/6 part will end up with the blue side up, 2/6 part red, 3/6 part white.
 
 ```{figure} demo97_figure1.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 ---
 *(a)* All cubes after the first roll. *(b)* The cubes whose blue side ended up on top after this first roll are set aside.
 ```

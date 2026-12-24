@@ -23,9 +23,8 @@ subtitle: Simulating planet transits
 Most students will not be familiar with the transit of an exoplanet, though exoplanets might fascinate them. With a relatively simple setup, you can give your students a glimpse of how such an observation works. The calculations can be extrapolated to real-life scenarios.
 
 ```{figure} demo82_figure1.jpeg
----
-width: 80%
-align: center 
+:width: 80%
+:align:  center 
 ---
 Setup to measure a transit.
 ```
@@ -63,9 +62,8 @@ There are great [simulations](https://astro.unl.edu/naap/esp/animations/transitS
 8. A question to check students' understanding: In what way(s) does this demonstration deviate from actual observations of exoplanets?
 
 ```{figure} demo82_figure2.png
----
-width: 70%
-align: center 
+:width: 70%
+:align:  center 
 name: demo82transit
 ---
 The light dip of the transit, measurements taken using the software Coach.

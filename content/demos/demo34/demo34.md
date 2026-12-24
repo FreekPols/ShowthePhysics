@@ -5,8 +5,6 @@ authors:
 (demo34)=
 # Playing with density
 
-
-
 |  |  |
 | --- | --- |
 | Author | Oda Warringa |
@@ -21,7 +19,7 @@ authors:
 :align: center
 :name: demo34_fig4
 :alt: various liquids stacked in a measuring cilinder. On top olive oil, below sunflower, water at the bottom.
----
+
 Various liquids stacked upon each other. Sunflower and olive oil have slightly different densities.
 ```
 
@@ -34,20 +32,28 @@ This demonstration can be performed as an introduction to or as practice with th
 :align: center
 :name: demo34_fig2
 :alt: Various liquids stacked upon each other.
----
+
 Various liquids stacked upon each other.
 ```
 
 (demo34_subsec_equipment)=
 ## Equipment
+````{grid} 2
+```{grid-item}
 * Transparent sealable bottle of approximately 1 L with a large opening
 * 250 g honey
 * 250 mL sunflower oil
 * 250 mL water; a cork
 * A cherry tomato
+```
+```{grid-item}
 * A coin
 * Possibly for supplement (see tip): three small measuring cylinders and a scale.
-* A plastic bottle cap. 
+* A plastic bottle cap.
+* ...
+```
+````
+
 ```{note} 
 Not every cap is suitable. The density should lie between that of water and sunflower oil. In the example (@demo34_fig2), a green cap from an AA bottle was used.
 ```
@@ -92,7 +98,7 @@ Below are step-by-step instructions with tasks and questions that can be adjuste
 :width: 50%
 :align: center
 :alt: a teacher preparing the demo
----
+
 An example of the demo
 ```
 
@@ -107,7 +113,7 @@ After just a few minutes, it is visible that the water changes color. This is be
 :align: center
 :name: demo34_fig3
 :alt: A schematic of the various liquids and 'objects'
----
+
 A schematic of the various liquids and 'objects'
 ```
 
@@ -116,7 +122,7 @@ A schematic of the various liquids and 'objects'
 
 * Leave the bottle for a few hours and then show it to the students again. If all goes well, some of the substances from the honey will have dissolved in the water by then, and the tomato will have floated on this 'sugar water' layer.
 
-* A beautiful follow-up demonstration on density is described [here](../demo28/demo28.md).
+* A beautiful follow-up demonstration on density is described [here](#demo28).
 ```
 
 (demo34_subsec_follow-up)=

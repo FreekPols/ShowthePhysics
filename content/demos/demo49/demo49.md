@@ -51,9 +51,8 @@ $$c = \lambda \cdot f = 2 \cdot 0.1 \cdot 2450*10^6 = 4.9*10^6 \mathrm{m/s}$$
 which clearly needs some more work to arrive at an acceptable value...
 
 ```{figure} demo49_figure2.jpeg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 Top view of the result with a measuring tape as a reference for scale.
 ```

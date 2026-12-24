@@ -1,24 +1,21 @@
+---
+authors:
+  - Ed van den Berg
+  - Loran de Vries
+  - Onne Slooten
+---
+
+
 (demo43)=
 # Force and motion with a bowling ball
+|  |  |
+| --- | --- |
+| Author | Ed van den Berg, Loran de Vries & Onne Slootenk |
+| Time | 15-20 minutes |
+| Age group | Grade 10 and up |
+| Concepts | Force, motion, Newton's laws |
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Authors:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Ed van den Berg, Loran de Vries & Onne Slooten</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-20 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 10 and up</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Force, motion, Newton's laws</td>
-    </tr>
-</table>
+
 
 ```{iframe} https://www.youtube.com/embed/ZH0U1InSbMQ?si=tg14Hp8TYEE07BD_
 ```
@@ -39,7 +36,7 @@ How can you experience force and motion in person without too much interference 
 :align: center
 :name: demo43_fig2
 :alt: a bowling ball near a cone, teacher with broom in hand
----
+
 A track including a pole to experience how 'easy' it is to make turns.
 ```
 
@@ -58,7 +55,7 @@ Students can gain similar experiences with a heavily loaded supermarket cart. Th
 :align: center
 :name: demo43_fig1
 :alt: large bowling ball
----
+
 As the ball is heavy, friction hardly plays a role allowing to investigate Newton's laws of motion.
 ```
 

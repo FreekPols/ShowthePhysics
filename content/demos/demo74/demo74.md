@@ -23,9 +23,8 @@ subtitle: Visualization of heat flow
 This is a demonstration that must be seen by everyone because it showcases such beautiful, quickly overlooked physics. Depending on the purpose you choose you can emphasize different aspects.
 
 ```{figure} demo74_fig1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 The density current is visible
 ```
@@ -52,9 +51,8 @@ It's nice to attach an ice cream to a stand. It also creates an airflow that you
 ***What direction does the flow have?***
 
 ```{figure} demo74_fig2.jpg
----
-width: 60%
-align: center
+:width: 60%
+:align:  center
 ---
 The shadow of a flame
 ```

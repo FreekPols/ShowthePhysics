@@ -36,9 +36,8 @@ This demo has been described earlier by {cite:t}`Veld2007`.
 Place three steel balls on the gutter.
 
 ```{figure} demo95_figure1.jpg
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 :alt: three balls aligned, one rolling towards the row of balls.
 ---
 A steel ball rolls down a row of balls; one of them is a magnetic ball

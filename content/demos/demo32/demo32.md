@@ -5,15 +5,12 @@ authors:
 (demo32)=
 # Two springs, series or parallel?
 
-
-
 |  |  |
 | --- | --- |
 | Author | Maarten van Woerkom |
 | Time | 20 minutes |
 | Age group | 15+ |
 | Concepts | elongation, spring constant, series, parallel |
-
 
 
 ```{iframe} https://www.youtube.com/embed/0npozz8oKH4?si=KISFssJzD5S2U7N5
@@ -24,36 +21,35 @@ authors:
 A block is hung from a set of two springs. See the left half of the drawing.
 The springs are connected by a 'hook'. Next to (or through) the springs hang two strings. The strings hang slack.
 
+````{margin}
 ```{figure} demo32_figure2.jpg
----
-width: 70%
-align: center
-figclass: margin
+:width: 70%
+:align: center
 :alt: two springs below each others, each spring has parallel to it a wire
----
+
 What happens to the block when the hook is cut with pliers?
 ```
+```` 
 
 What happens if you cut the hook between the springs with a pair of pliers?
 
 ```{figure} demo32_figure1.png
----
-width: 30%
-align: center
+:width: 30%
+:align: center
 :alt: the schematic of the setup before and after the hook is released
----
+
 A schematic of the setup.
 ```
 
+````{margin}
 ```{figure} demo32_figure4.jpg
----
-width: 80%
-align: center
-figclass: margin
+:width: 80%
+:align: center
 :alt: a close up of the hook connecting the springs and wires
----
+
 The two springs connected with a hook.
 ```
+````
 
 (demo32_subsec_equipment)=
 ## Equipment
@@ -91,10 +87,9 @@ However, the difference is not exactly 15 cm, as the strings were not initially 
 ```
 
 ```{figure} demo32_figure3.jpg
----
-width: 70%
-align: center
----
+:width: 70%
+:align: center
+
 The block will move up as the two springs are now parallel rather than in series.
 ```
 

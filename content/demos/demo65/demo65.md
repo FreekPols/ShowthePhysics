@@ -28,9 +28,8 @@ subtitle: A surprisingly revealing measurement
 All students have blown up a balloon at some point in their lives, but they usually don’t consider the physics of balloons and, for instance, what happens inside the balloon. In this demonstration, you can show various processes happening inside the balloon. Here you obtain some 'unexpected' results when measuring its weight.
 
 ```{figure} demo65_figure1.jpg
----
-width: 75%
-align: center
+:width: 75%
+:align:  center
 ---
 The balloon on the electronic scale connected to the computer. This way, you can display a graph with the value indicated by the scale.
 ```
@@ -57,9 +56,8 @@ Turn the scale on with the stand for the balloon on it. Set the scale to 0.00 g 
 7. Questions to check students' understanding: *Why does an object become heavier when you lift it out of the water? Why does a hot air balloon have more buoyant force when the air inside it is warmer? What are the pressure and temperature in the balloon before the start of the experiment (just after inflating) and after reaching the equilibrium mass?*
 
 ```{figure} demo65_figure2.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 ---
 Change in mass due to cooling of the balloon.
 ```

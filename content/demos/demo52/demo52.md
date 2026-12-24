@@ -21,9 +21,8 @@ authors:
 The power emitted by the sun can be reasonably well determined using a regular 100 W light bulb and the inverse square law.
 
 ```{figure} demo52_figure1.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 Feel with your hand at what distance the 100W lamp appears as hot as the sun.
 ```
@@ -63,9 +62,8 @@ Step 2 of the procedure is only carried out if it is summer and sunny; otherwise
 The essence of this experiment is that students calculate the sun's emitted power by applying the inverse square law. The lamp emits 100 watts in all directions, with 90-95% in the form of infrared radiation. What falls on your hand is only a part of it. The same situation applies to the sun. We assume that the light bulb radiates its light and heat evenly in all directions, just as the sun radiates its energy in all directions. We also assume that the light bulb's radiation is approximately similar to the sun's radiation. The amount of energy captured by a given surface decreases with distance from the sun. The relationship with distance is that the energy through a surface, as shown in the figure, decreases with the square of the distance. This is known as the inverse square law.
 
 ```{figure} demo52_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 Inverse Square Law.
 ```

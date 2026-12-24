@@ -24,9 +24,8 @@ authors:
 If you let a bunch of different round objects roll down a slope, some will be faster than others. Careful study will show that the mass and size do not matter, but the shape does. This is difficult to understand or infer from observations. However the observations can encourage students to propose systematic investigations to establish which objects roll faster. In this demonstration, the teacher can help students develop skills in planning of an investigation as well as systematic collection, representation and interpretation of data. The test is inspired by a question in an old old televised science quiz: if you let a boiled and a raw egg roll down a slope simultaneously, which will arrive at the bottom first? 
 
 ```{figure} demo92_figure1.jpg
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 :alt: several objects that can roll lined up
 ---
 Which rolling object reaches the bottom first?
@@ -58,9 +57,8 @@ Practice pulling away from the block so that all objects start rolling at the sa
 *A slightly altered version of the demo, the materials used in the video are shown in @demo92_figure3.*
 
 ```{figure} demo92_figure3.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo92_figure3
 :alt: three cilinders, one without center core
 ---
@@ -74,9 +72,8 @@ The materials as used in the video.
 **Observe** Next pull the block away. Ideally, as everything starts rolling, there are a clear differences in the way the objects roll, but it's not at all clear which kinds of object are faster. A more systematic and clearer approach is clearly needed. Your students can probably come up with that kind of plan if you help them a little, and will be happy to assist with its implementation.
 
 ```{figure} demo92_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 :alt: various objects rolling down a hill
 ---
 Can we create order?

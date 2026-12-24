@@ -5,16 +5,12 @@ authors:
 (demo36)=
 # Rich boiling phenomena
 
-
-
 |  |  |
 | --- | --- |
 | Author | Ron Vonk |
 | Time | 15 minutes |
 | Age group | 14 - 18 |
 | Concepts | Heating, expansion, boiling, condensation, pressure |
-
-
 
 ```{iframe} https://www.youtube.com/embed/8hTPYkltneI?si=AQajoukiTaT-gLeU
 ```
@@ -27,24 +23,29 @@ This demonstration is earlier described in {cite:t}`Vonk2015`.
 
 (demo36_subsec_equipment)=
 ## Equipment
+````{grid} 2
+```{grid-item}
 - Thick-walled Erlenmeyer flask
 - 500 mL beaker or water basin
 - 1 m rubber tubing
 - Sealing cork or rubber stopper with hole for tubing for the Erlenmeyer
 - Glass U-tube that fits the tubing
 - Burner
+```
+```{grid-item}
 - Tripod
 - Stand with male connectors and clamps
 - Slightly colored water
 - Matches or lighter
 - Safety goggles
+```
+````
 
 ```{figure} demo36_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: the setup consisting of a heater with a flask on it, an aquarium filled with blue colored water, flask and water are connected with a tube
----
+
 The setup of the experiment.
 ```
 
@@ -84,17 +85,16 @@ Phase| Predict                                | Explain                         
 When the Erlenmeyer flask is heated, the air inside it expands. This means you see large bubbles in the beaker. As the water becomes hot, proportionately more water vapor enters the air at the top of the Erlenmeyer flask. The air bubbles in the beaker become smaller because the water vapor part condenses as soon as it arrives in the beaker. When the water in the Erlenmeyer flask boils, the last air is pushed  through the tube (small bubbles) and replaced by water vapor. This condenses along the way through the tube. There are now much smaller bubbles or no bubbles anymore.
 
 ```{figure} demo36_figure2.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: the flask is fully filled with the blue colored water from the aquarium
----
+
 The flask is fully filled with water at the end of the demonstration. 
 ```
 
 After the burner is turned off, the boiling stops; the water vapor in the Erlenmeyer flask condenses quickly. Due to the sharp drop in pressure, the water starts to boil again. In addition, cold water is drawn in from the beaker. The Erlenmeyer flask fills up easily. In this phase, large forces act on the Erlenmeyer flask. 
 
 ```{tip}
-A complete description (Dutch) can be found <a href="https://www.natuurkunde.nl/artikelen/3007/water-koken-bij-30-c[here].
+A complete description (Dutch) can be found [here](https://www.natuurkunde.nl/artikelen/3007/water-koken-bij-30-c).
 ```
 

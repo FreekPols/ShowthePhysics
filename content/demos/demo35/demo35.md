@@ -5,16 +5,12 @@ authors:
 (demo35)=
 # Falling candle
 
-
-
 |  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 5 - 10 minutes |
 | Age group | 15 - 18 |
 | Concepts | heat transfer by convection, buoyancy, weightlessness, combustion |
-
-
 
 ```{iframe} https://www.youtube.com/embed/g4DKfaDsO2Y?si=U4ahRIoy9bbvfPPj
 ```
@@ -40,7 +36,7 @@ Glue the tealight candle onto the lid of the jar. Screw the jar upside down on t
 :width: 50%
 :align: center
 :alt: Tealight candle in a closed jar.
----
+
 Tealight candle in a closed jar.
 ```
 
@@ -88,7 +84,7 @@ And what happens to the parabolic trajectory of a water jet from a bottle when t
 ```
 
 ```{tip}
-There are some marvelous movie clips on <a href="https://www.youtube.com/watch?v=9zdD7lfB0Fs[candles burning in space].
+There are some marvelous movie clips on [candles burning in space](https://www.youtube.com/watch?v=9zdD7lfB0Fs).
 ```
 
 

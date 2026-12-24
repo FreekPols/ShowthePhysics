@@ -5,8 +5,6 @@ authors:
 (demo30)=
 # Air is not nothing: weighing air
 
-
-
 |  |  |
 | --- | --- |
 | Author | Peter Dekkers |
@@ -15,13 +13,11 @@ authors:
 | Concepts | properties of matter, weight, buoyant force, gravity |
 
 
-
 ```{figure} demo30_figure2.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: inflated and empty balloon on balanced rod indicating air has weight. 
----
+
 The inflated balloon moves downward.
 ```
 
@@ -51,12 +47,11 @@ Ask: *What do you think will happen then? Will the balance*:
 Explain what you expect, and why you expect that.
 
 ```{figure} demo30_figure1.JPG
----
-width: 70%
-align: center
-name: demo30_fig1
+:width: 70%
+:align: center
+:name: demo30_fig1
 :alt: same experiment, both balloons deflated, equally balanced.
----
+
 Two empty balloons weigh the same.
 ```
 

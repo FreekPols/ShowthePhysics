@@ -22,9 +22,8 @@ authors:
 Extra virgin olive oil comes from the first pressing of olives and is more expensive than later pressings. This oil contains chlorophyll that fluoresces, aiding in determining whether olive oil is truly extra virgin. You can describe this phenomenon with a simple energy level diagram and explain the surprising observations.
 
 ```{figure} demo87_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo87_fig1
 :alt: three jars, straight laser beam going from green to red to green again.
 ---
@@ -46,9 +45,8 @@ Avoid shining laser light into eyes, beware of reflections on the olive oil bott
 ```
 
 ```{figure} demo87_figure3.jpg
----
-width: 60%
-align: center
+:width: 60%
+:align:  center
 name: demo87_fig3
 :alt: the setup with lights on.
 ---
@@ -74,9 +72,8 @@ Build a row of bottles with water, olive oil and water. Shine the red laser poin
 Explain to the students that you are going to do the same with a green laser pointer. Let students *predict* what they will see. Have them write down, describe, and compare their observations. Now perform the experiment. They will see an orange beam of light in the bottle of olive oil, however, the spot on the wall is still green. Spray water mist left and right of the row of bottles to show that the laser beam is green before and after the row of bottles.
 
 ```{figure} demo87_figure4.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 name: demo87_fig4
 :alt: the same picture with lights of, showing the changing colors in the various jars.
 ---
@@ -88,9 +85,8 @@ Students may write something like: **"The light is green at first, turns orange 
 Discuss with the (qualitative) energy level diagram of chlorophyll (@demo87_fig2): a photon with sufficient energy can be absorbed, and then another photon is emitted. This is called fluorescence. The emitted photon can have at most the energy of the absorbed photon. There is no source that can provide extra energy.
 
 ```{figure} demo87_figure2.png
----
-width: 40%
-align: center
+:width: 40%
+:align:  center
 name: demo87_fig2
 ---
 Energy level diagram for fluorescence in olive oil

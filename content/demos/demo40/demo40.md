@@ -5,8 +5,6 @@ authors:
 (demo40)=
 # The returning can
 
-
-
 |  |  |
 | --- | --- |
 | Author | Peter Dekkers |
@@ -14,14 +12,12 @@ authors:
 | Age group | 14 - 18 |
 | Concepts | Torque, spring energy, kinetic energy, equilibrium |
 
-
-
 ```{iframe} https://www.youtube.com/embed/1V6Y9DVfD0g?si=RkpwUQ2hLUdFN4js
 ```
 
 (demo40_subsec_introduction)=
 ## Introduction
-This demonstration is meant to evoke fascination and amazement while simultaneously illustrating aspects of [nature of science](../../Pedagogy/Nos.md). Physics in school may seem like a subject where all the answers are already known, and where imagination or creativity have little relevance. But in this 'black box' demonstration, it's about the suggestions, ideas, and solutions that the students come up with. The correct answer is less important.
+This demonstration is meant to evoke fascination and amazement while simultaneously illustrating aspects of [nature of science](#Nos). Physics in school may seem like a subject where all the answers are already known, and where imagination or creativity have little relevance. But in this 'black box' demonstration, it's about the suggestions, ideas, and solutions that the students come up with. The correct answer is less important.
 
 (demo40_subsec_equipment)=
 ## Equipment
@@ -35,7 +31,7 @@ This demonstration is meant to evoke fascination and amazement while simultaneou
 :align: center
 :name: demo40_fig1
 :alt: a large can, an elastic band at the side can be seen
----
+
 This can comes back when rolled away.
 ```
 
@@ -49,7 +45,7 @@ This can comes back when rolled away.
 :align: center
 :name: demo40_fig2
 :alt: schematic of inside of the can
----
+
 Inside of the can: schematic.
 ```
 
@@ -81,7 +77,7 @@ Scientists are never entirely sure of their solutions. Your class can be sure of
 :align: center
 :name: demo40_fig3
 :alt: the schematic illustrating how torque provides the explanation of the can rolling back
----
+
 Explanation - torque explains the return.
 ```
 

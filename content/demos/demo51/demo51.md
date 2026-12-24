@@ -140,9 +140,8 @@ Determining the focal points can also be part of the demonstration.
 In a classic experiment to illustrate the focal point phenomenon, you use the same two mirrors. A very bright lamp (or heating element) is placed at one focal point, and three matches are placed in front of the other mirror: one with its head precisely at the focal point, and the others a few centimeters in front or behind it. When the lamp is turned on, only the middle match ignites.
 
 ```{figure} B43_LtB03_conceptcartoon.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 name: demo51_fig8
 ---
 An illustration to show the students, to let them think about the demonstration. 

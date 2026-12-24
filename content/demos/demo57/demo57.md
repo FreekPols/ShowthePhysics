@@ -26,9 +26,8 @@ subtitle: "Coandă Effect"
 You can demonstrate the important concept of a curve ball in sports using simple materials. This experiment provides a qualitative understanding of the Coandă effect. How does it work? It’s a challenge to predict the direction of the curve and to think of possible applications.
 
 ```{figure} demo57_figure1whole.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 name: demo57_fig1
 ---
 A paper tube rolls down a slope.
@@ -75,9 +74,8 @@ A bit more explanation can be found in this [video](https://www.youtube.com/watc
 The observed phenomena can be explained by the Coandă effect {cite}`Veld2009`. Flowing water that runs along the convex side of a spoon adheres to the curved surface (@demo57_fig2, left). The jet no longer goes straight but is drawn towards the convex surface. Conversely, and according to Newton's third law, the fluid jet also pulls on the spoon. Flowing water along one side of a table tennis ball follows the curved side of the ball. The water stream bends away from its original direction. According to Newton, the ball is then also pulled into the stream. A table tennis ball on a string will be drawn into a water jet (@demo57_fig2, right). Similarly, a table tennis ball can be drawn into an airstream. 
 
 ```{figure} demo57_figure23_together.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 name: demo57_fig2
 ---
 The Coandă effect explained using a wat jet.\

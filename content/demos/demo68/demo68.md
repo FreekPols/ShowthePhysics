@@ -17,9 +17,8 @@ authors:
 
 
 ```{figure} demo68_figure1.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo68_fig1
 ---
 Two carts colliding. Forces acted upon by each of the carts is measured.
@@ -30,9 +29,8 @@ Two carts colliding. Forces acted upon by each of the carts is measured.
 Students find Newton's third law difficult to grasp, as it is counterintuitive. This demonstration specifically addresses that aspect: in collisions, there are force pairs, where forces are equal (independent of masses) but opposite in direction. We use two didactic principles in this demonstration: think-pair-share and then P(E)OE. 
 
 ```{figure} demo68_figure2.JPG
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 ---
 The forces on the IOlabs are equal in magnitude but opposite in direction. These forces also act for the same duration.
 ```
@@ -79,9 +77,8 @@ For the second part of demo, attach a weight to one of the IOlabs. Affix it with
     - *$F_{\mathrm{car}}$ > ${F_{v,w}}$ in situation 1 but not in situation 2* 
 
 ```{figure} demo68_figure3.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 ---
 The car pushes the truck to the nearest garage.
 ```

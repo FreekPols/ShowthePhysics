@@ -17,9 +17,8 @@ authors:
 
 
 ```{figure} demo86_figure4.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo86_fig4
 ---
 Measurement of the induced voltage using an oscilloscope.
@@ -30,9 +29,8 @@ Measurement of the induced voltage using an oscilloscope.
 A magnet falling through a coil generates an induced voltage. In this demonstration, we observe a magnet falling through a plastic tube and an aluminum tube. Both tubes have the same number of identical coils arranged at equal intervals along the tube. We examine the measured induced voltage over time.
 
 ```{figure} demo86_figure1.png
----
-width: 90%
-align: center
+:width: 90%
+:align:  center
 figclass: margin
 ---
 Setup with the aluminum tube on the left and the plastic tube on the right
@@ -61,9 +59,8 @@ Move a magnet through a coil and demonstrate that it generates a voltage. (Sketc
 2. Display the ($U$,$t$) diagram of the magnet falling through the plastic tube (see @demo86_fig2).
 
 ```{figure} demo86_figure2.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 name: demo86_fig2
 ---
 Each of the six coils of the plastic tube produces a signal as the falling magnet passes. The differences between the graphs per coil allow for discussion.
@@ -73,9 +70,8 @@ Each of the six coils of the plastic tube produces a signal as the falling magne
 4. Use the area determination under the Analysis/Processing option to show that the area under each peak of the coil graph gives the same value. The area value of such a peak is also equal to the area under a trough, see @demo86_fig3.
 
 ```{figure} demo86_figure3.png
----
-width: 560%
-align: center
+:width: 560%
+:align:  center
 name: demo86_fig3
 ---
 Most measurement software allow you to determine the value of the area in $V_s$.

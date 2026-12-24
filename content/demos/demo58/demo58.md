@@ -32,9 +32,8 @@ Students often find concepts linked to circular motion difficult. Examples inclu
 - Ruler
 
 ```{figure} demo58_figure1.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: fig:turntable
 ---
 The turntable with LEGO bricks

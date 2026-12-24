@@ -17,9 +17,8 @@ subtitle: Differences between heating and cooling
 
 
 ```{figure} demo99_figure1.jpeg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 :alt: a light bulb shining near a black and a white tubes, a thermometer inserted in the tubes.
 ---
 The white and black test tube in the holder both heated by the light bulb. 
@@ -67,9 +66,8 @@ Heat water in a kettle. Pour the hot water into the measuring cylinder. Pour 20 
 3.	Discuss the results with the students.
 
 ```{figure} demo99_figure3.jpeg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 :alt: an IR picture of the two tubes showing the difference in temperature of the two tubes.
 ---
 The cooling test tube tubes radiating equally in the infrared.
@@ -84,9 +82,8 @@ The cooling test tube tubes radiating equally in the infrared.
 8.	A question that can be asked to assess students' understanding: *Does it matter what colour the radiators in a house are? Why (not)?* 
 
 ```{figure} demo99_figure4.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align:  center
 name: demo99_fig4
 :alt: a diagram with both the graph of cooling and heating
 ---

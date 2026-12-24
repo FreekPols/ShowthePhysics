@@ -1,13 +1,10 @@
 ---
 authors:
   - Freek Pols
+subtitle: Sampling
 ---
 (demo44)=
 # Upward dripping
-
-<span style="font-size: 25px; color: gray;">Sampling</span>
-
-
 
 |  |  |
 | --- | --- |
@@ -15,8 +12,6 @@ authors:
 | Time | 15 minutes |
 | Age group | Grade 11 |
 | Concepts | Frequency, sampling, NyQuist |
-
-
 
 ```{iframe} https://www.youtube.com/embed/C9cByXAXkRw?si=nm_BLzKo5BOkISQT
 ```
@@ -43,12 +38,11 @@ Some people are sensitive for flashing light... check beforehand!
 Place a dropper, similar to the one used for pipetting, on the table. Position the collection tray underneath to catch the droplets. Place a stroboscope next to the setup. Try beforehand what the dripping rate and frequency for the stroboscope should be. Also, prepare the pendulum setup, ensuring that the pendulum length is not too long (measure beforehand what the period is!).
 
 ```{figure} demo44_figure1.JPG
----
-width: 70%
-align: center
-name: demo44_fig1
+:width: 70%
+:align: center
+:name: demo44_fig1
 :alt: the setup, functiongenerator connected to LED strip, water dropper at front.
----
+
 The setup.
 ```
 

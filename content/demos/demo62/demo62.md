@@ -35,9 +35,8 @@ jupyter:
 Modern smartphones have a LiDAR sensor. This sensor allows you to measure the distance to objects. The LiDAR sensor is designed to measure only in air. As the speed of light in a transparent substance is slightly different than the speed of light in air, the measured distance is different. You can use this 'measurement error' to determine the speed of light in a transparent liquid.
 
 ```{figure} demo62_figure1.png
----
-width: 90%
-align: center
+:width: 90%
+:align:  center
 name: demo62_fig1
 ---
 The LiDar used in this experiment.\
@@ -105,9 +104,8 @@ $$ c_{water} = \frac{S3}{t_{water}} $$
 Depending on the measurements, we find deviations from the literature value for $c_{water}$ ($225\cdot10^6$ m/s) between 0.5 - 10%.
 
 ```{figure} demo62_figure3.jpg
----
-width: 90%
-align: center
+:width: 90%
+:align:  center
 name: demo62_fig3
 ---
 The experimental setup

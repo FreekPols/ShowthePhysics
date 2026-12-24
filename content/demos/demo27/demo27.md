@@ -5,8 +5,6 @@ authors:
 (demo27)=
 # Why does the water rise?
 
-
-
 |  |  |
 | --- | --- |
 | Author | Peter Dekkers |
@@ -14,19 +12,8 @@ authors:
 | Age group | Grade 10 and up |
 | Concepts | Heating and expansion of air, pressure, combustion |
 
-
-
-<div style="display: flex; justify-content: center;">
-    <div style="position: relative; width: 70%; height: 0; padding-bottom: 56.25%;">
-            <iframe
-            src="https://www.youtube.com/embed/iiqLECiDG5w?si=_WJuqOQgLj-QJd-9"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-            ></iframe>
-    </div>
-</div>
+```{iframe} https://www.youtube.com/embed/iiqLECiDG5w?si=_WJuqOQgLj-QJd-9
+```
 
 (demo27_subsec_introduction)=
 ## Introduction
@@ -47,11 +34,10 @@ The teacher performs the experiment but is meant to mainly direct the discussion
 * Matches
 
 ```{figure} demo27_figure1.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: a candle in a bowl with water, a jar at the side.
----
+
 Place the glass or jar over the burning candle.
 ```
 
@@ -71,11 +57,10 @@ If you place the glass over the burning candle, it will extinguish after a while
 Let students brainstorm arguments for and against each explanation, exchange them, and come to a conclusion. The teacher can also ultimately contribute his or her own input.
 
 ```{figure} demo27_figure2.JPG
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: the jar on top of the candle, water in the jar has risen.
----
+
 The candle is extinguished. What made the liquid level rise?
 ```
 
@@ -90,11 +75,10 @@ The candle is extinguished. What made the liquid level rise?
 More important than the 'correct' explanation here is that students themselves come up with, defend, and evaluate arguments for and against the explanations. Another important aspect is that a need arises for empirical evidence.
 
 ```{figure} demo27_figure3.jpg
----
-width: 70%
-align: center
+:width: 70%
+:align: center
 :alt: left beaker with hot water and bottle closed with. right bottle in the beaker, balloon is somewhat inflated.
----
+
 The balloon on the bottle inflates when you place the bottle in hot water.
 ```
 
@@ -108,20 +92,17 @@ Illustration of explanation 3: bring some water in an empty soda can to a boil, 
 ## Follow-up
 With three candles instead of one, the final water level is higher {cite:p}`liem1991invitations`. Which of the explanations does this observation correspond to?
 
-
 ```{warning}
 Hold the can in the illustration of explanation 3 with tongs or oven mitts.
 ```
 
-
-
 (demo27_subsec_worksheet)=
 ## Worksheet
 
-``` {admonition} Why Does the Water Rise?
+```{admonition} Why Does the Water Rise?
 :name: demo27_worksheet
 
-**Scenario for a [POE Approach](../../Pedagogy/PoE.md)**
+**Scenario for a [POE Approach](#PoE)**
 
 **Predict**\
 Pour some (colored) water into the dish, place the candle in it, and light it. Get the glass ready. Explain that you are about to place the glass over the candle.

@@ -38,9 +38,8 @@ A burning candle is an everyday phenomenon, but the physical and chemical effect
 Make a 1-2 cm long spiral from the copper wire by wrapping it around a pencil. The coils should not be too tight together, otherwise, you won't see the flame, but if the coils are too far apart, the effect is lessened. Test in advance!
 
 ```{figure} demo60_figure1.jpg
----
-width: 100%
-align: center
+:width: 100%
+:align:  center
 ---
 The visible flame of a candle disappears near a copper spiral.
 ```
@@ -71,9 +70,8 @@ For combustion, activation energy (heat) is needed. A burning candle provides th
 That the flame in the coil can turn blue is surprising to many because we know from the gas burner that the blue or transparent flame (complete combustion) is hotter than the yellow flame (incomplete combustion). With a candle, it is more complicated. The natural gas from the gas burner can react directly with oxygen in the air. With a candle, the liquid wax must first evaporate, which requires a lot of energy, leading to a relatively low temperature (600°C). Subsequently, long chains of wax vapor (e.g., palmitic acid $\mathrm{CH}_3[\mathrm{CH}_2]_{14}\mathrm{COO}[\mathrm{CH}_2]_{29}\mathrm{CH}_3$) are thermally broken down, which again costs energy (temperature in this area: 800-1000°C). Only then does an exothermic reaction with oxygen (oxidation) occur. The temperature is around 1200°C. The copper spiral removes heat and creates an area where the molecular chains still need to be broken down over a longer distance.
 
 ```{figure} demo60_figure2.jpg
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 name: demo60_fig2
 ---
 A measurement of the temperature in (a) the invisible part and (b) the visible part of the flame.

@@ -5,34 +5,22 @@ authors:
 (demo45)=
 # Twice as much isn't twice as big
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Freek Pols</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Level:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Grade 4 </td>
-    </tr>
-    <tr style="background-color: var(--background-color);">
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Concepts:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Force, Newton's third law</td>
-    </tr>
-</table>
+| | |
+|---|---|
+|author:| Freek Pols|
+|Time:|5 minutes|
+|Level:|Grade 10 |
+|Concepts:|Force, Newton's third law|
 
 ```{figure} demo45_figure1.JPG
----
-width: 70%
-align: center
-name: demo45_fig1
+:width: 70%
+:align: center
+:name: demo45_fig1
 :alt: the setup, three weights attached to wire connected to a spring scale, and further connected to a pole
----
+
 The basic setup.
 ```
+
 (demo45_subsec_introduction)=
 ## Introduction
 Students often think that when you have related quantities and you increase one, the other will also increase. More of **A** results in more of **B**. In a series of experiments, {cite:t}`Tsakmaki2016` attempted to dispel this students' misconception. Using the context of the Magdeburg hemispheres, we explore whether twice as much is really twice as much with regards to Newton's third law. You can direct this demonstrations towards various goals, depending on what you want to achieve.
@@ -59,12 +47,11 @@ Have a student read the value on the spring scale in @demo45_fig1. Explain that 
 Replace the stand with the equivalent mass blocks, as shown in @demo45_fig2. Have the student read the value on the spring scale again. Discuss with them the result. Here, twice as much weight attached to the string does not imply a twice as big force exerted...
 
 ```{figure} demo45_figure2.JPG
----
-width: 70%
-align: center
-name: demo45_fig2
+:width: 70%
+:align: center
+:name: demo45_fig2
 :alt: same setup except pole is replace by string through pulley with weights attached
----
+
 The modified setup; the result is the same.
 ```
 

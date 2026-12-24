@@ -9,17 +9,12 @@ subtitle: "Warm & cold, salty & fresh"
 (demo28)=
 # Ocean currents
 
-
-
-
 |  |  |
 | --- | --- |
 | Author | Ed van den Berg, Liliane Bouma and Maria Antonia Jiminez Ruiz |
 | Time | 15 minutes |
 | Age group | 14 - 18 |
 | Concepts | temperature, density, convection, salt concentration |
-
-
 
 ```{iframe} https://www.youtube.com/embed/k7ladspvMBc?si=cef2XD3-7jDIwIJT
 ```
@@ -31,12 +26,11 @@ The Gulf Stream flows like a 100 - 200 km wide river across the Atlantic Ocean f
 This series of demonstrations will sequentially show that warm water 'floats' on cold water, fresh water on salt water, and that differences in temperature and salt concentration can cause currents. In the aquarium, we see the beginning of such a conveyor belt system that can transport a lot of energy due to the high specific heat capacity of water.
 
 ```{figure} demo28_figure4.jpg
----
-name: demo28_figure4
-width: 50%
-align: center
+:name: demo28_figure4
+:width: 50%
+:align: center
 :alt: schematic of the gulfstream
----
+
 Gulfstream, figure obtained from <a href="https://www.flickr.com/photos/gridarendal/31551868273[https://www.flickr.com/photos/gridarendal/31551868273] (CC BY-NC-SA 2.0)
 ```
 
@@ -73,12 +67,11 @@ Watch the videos how to put the two jars on top of each other, and practice a fe
 13. Now execute, ensure a clear background. We see a convection cell.
 
 ```{figure} demo28_figure1.png
----
-width: 70%
-align: center
-name: demo28_figure1
+:width: 70%
+:align: center
+:name: demo28_figure1
 :alt: at left, jars with red and blue water; at right same jars stacked; colors not mixed
----
+
 In the demo, warm and cold water are 'mixed'.\
 **left:** Red-colored warm water and blue cold water.\
 **right:** Warm above and cold below do not mix.
@@ -92,12 +85,11 @@ In the demo, warm and cold water are 'mixed'.\
 Water expands when heated, except between 0 and 4 degrees (anomaly of water). So, cold water has a greater density than warm water and will sink while warm water will rise. The same applies to salty versus fresh water. These mechanisms play a role in ocean currents, alongside the influence of wind and the rotation of the earth. Ponce de Leon, a successor of Columbus, had already noticed the Gulf Stream. As head of the American postal service, <a href="https://blog.scistarter.org/2022/04/ben-franklin-founding-father-citizen-scientist/[Benjamin Franklin became interested in the time differences between postal ships taking different routes], and through interviews with captains, he mapped out the Gulf Stream ({cite:t}`winchester2010qualitative`). Because of the large specific heat capacity of water and the huge amount, the effect of the Gulf Stream on the climate in Western Europe is significant.
 
 ```{figure} demo28_figure5.jpg
----
-width: 90%
-align: center
-name: demo28_figure5
+:width: 90%
+:align: center
+:name: demo28_figure5
 :alt: aquarium with blue and green water showing the flow of heat / cold spots.
----
+
 The aquarium after cooling with blue ice and warming with red hot water.
 ```
 

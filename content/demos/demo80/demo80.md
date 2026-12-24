@@ -21,9 +21,8 @@ authors:
 In this activity, astronomical observations are simulated in the classroom. By observing light bulbs using various methods, the goal is to make students understand how to obtain temperature information from stars. This method can also lead to information about the luminosity of a star and therefore to information about their distance to the observer. Using [thinking-back-and-forth](../../Pedagogy/BackAndForthThinking.md) student can infer such 'conclusions' themselves.
 
 ```{figure} demo80_figure1.jpg
----
-width: 90%
-align: center
+:width: 90%
+:align:  center
 ---
 The demonstration investigates 'distance' stars by comparing the brightness of light bulbs through filters.\
 *left:* The two light bulbs photographed through a red filter held in front of the camera. The inset shows the original color image.\
@@ -52,9 +51,8 @@ Although the solution of which photos to take is simple, providing a coherent an
 During the debriefing, you can ask probing questions so that  students have to think back and forth firmly, ensuring they understand how to interpret observations using Wien's Displacement Law and Stefan-Boltzmann Law. To support their reasoning, you can show a diagram of spectra from black bodies, see @demo80BBD. This helps to extract the temperature from the observations and helps to convey the idea that an object (star) with a higher temperature emits more power in all wavelength ranges.
 
 ```{figure} demo80_figure2.png
----
-width: 90%
-align: center
+:width: 90%
+:align:  center
 name: demo80BBD
 ---
 Black body spectrum, figure taken from <a href="https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg[https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg] (public domain).

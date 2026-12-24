@@ -67,9 +67,8 @@ Start the Phyphox app and load the Python in browser tool by clicking the rocket
 Verify this frequency with a measurement.
 
 ```{figure} demo79_figure2.jpg
----
-width: 80%
-align: center
+:width: 80%
+:align:  center
 ---
 The data presented with coordinate transformation. Based on the function fit, the speed of sound in air is determined.
 ```

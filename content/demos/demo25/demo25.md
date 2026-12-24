@@ -7,8 +7,6 @@ subtitle: Center of mass demonstrations
 (demo25)=
 # Feeling physics with your own body!
 
-
-
 |  |  |
 | --- | --- |
 | Author | Ed van den Berg |
@@ -17,19 +15,17 @@ subtitle: Center of mass demonstrations
 | Concepts | center of mass, distribution of mass, stability |
 
 
-
 ```{figure} demo25_figure3.png
----
-width: 70%
-name: demo25_fig3
+:width: 70%
+:name: demo25_fig3
 :alt: students standing with heels against wall trying to pick up money in front of them.
----
+
 It is 'impossible' to pick up the money.
 ```
 
 (demo25_subsec_introduction)=
 ## Introduction
-Learning to recognize *physics in the everyday environment*, visualizing physics and “feeling” it with your own body, and then [thinking back-and-forth](../../Pedagogy/BackAndForthThinking.md) between phenomena and concepts, that is the object of this series of demonstrations. That is possible with a class of 30 students, but also with a conference room of 500 students and parents. And it is fun! 
+Learning to recognize *physics in the everyday environment*, visualizing physics and “feeling” it with your own body, and then [thinking back-and-forth](#backandforththinking) between phenomena and concepts, that is the object of this series of demonstrations. That is possible with a class of 30 students, but also with a conference room of 500 students and parents. And it is fun! 
 
 (demo25_subsec_equipment)=
 ## Equipment

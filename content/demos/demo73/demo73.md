@@ -30,9 +30,8 @@ jupyter:
 
 
 ```{figure} demo73_figure1.jpg
----
-width: 40%
-align: center
+:width: 40%
+:align:  center
 figclass: margin
 ---
 The hammer is suspended at a great height with a string attached to a balloon.
