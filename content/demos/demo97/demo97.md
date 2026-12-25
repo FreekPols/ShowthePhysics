@@ -95,7 +95,7 @@ The demonstration can also be done with dices. There are dices with less than 6 
 
 
 
-```python
+```{code-cell} python 
 # loading required libraries
 import numpy as np
 import matplotlib.pyplot as plt
@@ -152,6 +152,6 @@ plt.show()
 
 
 
-```python
+```{code-cell} python 
 
 ```

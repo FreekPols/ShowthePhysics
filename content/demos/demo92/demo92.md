@@ -59,7 +59,7 @@ Practice pulling away from the block so that all objects start rolling at the sa
 ```{figure} demo92_figure3.jpg
 :width: 70%
 :align:  center
-name: demo92_figure3
+:name: demo92_figure3
 :alt: three cilinders, one without center core
 ---
 The materials as used in the video.

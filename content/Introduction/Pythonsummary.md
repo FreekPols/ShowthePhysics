@@ -74,7 +74,7 @@ def prod_function(i1, i2): #this prod_function requires two input variables and 
 
 ## Plotting
 
-Often we want a visual representation of our data. In Python we can easily plot our data using the library matplotlib. This library support various plots, where we will show a few below. However, many more examples can be found <a href="https://matplotlib.org/stable/tutorials/introductory/pyplot.html[here].
+Often we want a visual representation of our data. In Python we can easily plot our data using the library matplotlib. This library support various plots, where we will show a few below. However, many more examples can be found [here](https://matplotlib.org/stable/tutorials/introductory/pyplot.html).
 
 +++
 

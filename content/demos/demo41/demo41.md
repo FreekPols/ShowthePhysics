@@ -87,7 +87,7 @@ It is possible to simulate the process of emptying the bottles. Below we have ma
 
 
 
-```python
+```{code-cell} python 
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -135,6 +135,6 @@ plt.show()
 
 ```
 
-```python
+```{code-cell} python 
 
 ```

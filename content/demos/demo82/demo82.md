@@ -64,7 +64,7 @@ There are great [simulations](https://astro.unl.edu/naap/esp/animations/transitS
 ```{figure} demo82_figure2.png
 :width: 70%
 :align:  center 
-name: demo82transit
+:name: demo82transit
 ---
 The light dip of the transit, measurements taken using the software Coach.
 ```

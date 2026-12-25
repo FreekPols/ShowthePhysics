@@ -66,7 +66,7 @@ To start, perform the demo by step-by-step connecting more light bulbs to the po
 ```{figure} demo85_figure2.JPG
 :width: 90%
 :align:  center
-name: demo85_2
+:name: demo85_2
 ---
 The situation just after moving the connection. The third bulb is barely visible and needs some time to become as bright as the other two.
 ```
@@ -97,7 +97,7 @@ The demonstration is suitable for further investigations, especially when senors
 Hysteresis shown with an oscilloscope, signal 1 from the function generator set to 5 Hz, signal 2 from the measurement over the resistor (which is in series with the light bulb). Oscilloscope set to (X-Y)-mode.
 ```
 
-```python
+```{code-cell} python 
 import numpy as np
 import matplotlib.pyplot as plt
 from ipywidgets import interact, FloatSlider
@@ -183,6 +183,6 @@ def run_simulation(f):
 interact(run_simulation, f=FloatSlider(value=10, min=1, max=50, step=1, description='f in (Hz)'));
 ```
 
-```python
+```{code-cell} python 
 
 ```

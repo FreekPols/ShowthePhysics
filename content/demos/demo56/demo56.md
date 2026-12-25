@@ -68,7 +68,7 @@ Large wire spool. Which way will it roll?
 ```{figure} demo56_cc.png
 :width: 80%
 :align:  center
-name: demo56_cc
+:name: demo56_cc
 ---
 A concept cartoon may help students to make their thoughts explicit.
 ```
@@ -82,7 +82,7 @@ For a simple explanation of the movement direction, look at the torque that the 
 ```{figure} demo56_figure4.png
 :width: 70%
 :align:  center
-name: fig:schematic
+:name: fig:schematic
 ---
 Schematic of the wire spool. The critical angle can be found when the line of the pulling force coincides with point P where the spool makes contact with the table.
 ```

@@ -113,7 +113,7 @@ Looking at @demo71_fig2, initially, the siphon is almost filled to the top (left
 ```{figure} demo71_figure2.png
 :width: 70%
 :align:  center
-name: demo71_fig2
+:name: demo71_fig2
 ---
 Diagram of the siphon, connected to one of the funnels. At the start, the siphon is almost completely filled with water and some dye.
 ```

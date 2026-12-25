@@ -31,7 +31,7 @@ This series of demonstrations will sequentially show that warm water 'floats' on
 :align: center
 :alt: schematic of the gulfstream
 
-Gulfstream, figure obtained from <a href="https://www.flickr.com/photos/gridarendal/31551868273[https://www.flickr.com/photos/gridarendal/31551868273] (CC BY-NC-SA 2.0)
+Gulfstream, figure obtained from [https://www.flickr.com/photos/gridarendal/31551868273](https://www.flickr.com/photos/gridarendal/31551868273) (CC BY-NC-SA 2.0)
 ```
 
 (demo28_subsec_equipment)=
@@ -82,7 +82,7 @@ In the demo, warm and cold water are 'mixed'.\
 
 (demo28_subsec_physics-background)=
 ## Physics background
-Water expands when heated, except between 0 and 4 degrees (anomaly of water). So, cold water has a greater density than warm water and will sink while warm water will rise. The same applies to salty versus fresh water. These mechanisms play a role in ocean currents, alongside the influence of wind and the rotation of the earth. Ponce de Leon, a successor of Columbus, had already noticed the Gulf Stream. As head of the American postal service, <a href="https://blog.scistarter.org/2022/04/ben-franklin-founding-father-citizen-scientist/[Benjamin Franklin became interested in the time differences between postal ships taking different routes], and through interviews with captains, he mapped out the Gulf Stream ({cite:t}`winchester2010qualitative`). Because of the large specific heat capacity of water and the huge amount, the effect of the Gulf Stream on the climate in Western Europe is significant.
+Water expands when heated, except between 0 and 4 degrees (anomaly of water). So, cold water has a greater density than warm water and will sink while warm water will rise. The same applies to salty versus fresh water. These mechanisms play a role in ocean currents, alongside the influence of wind and the rotation of the earth. Ponce de Leon, a successor of Columbus, had already noticed the Gulf Stream. As head of the American postal service, [Benjamin Franklin became interested in the time differences between postal ships taking different routes](https://blog.scistarter.org/2022/04/ben-franklin-founding-father-citizen-scientist/), and through interviews with captains, he mapped out the Gulf Stream ({cite:t}`winchester2010qualitative`). Because of the large specific heat capacity of water and the huge amount, the effect of the Gulf Stream on the climate in Western Europe is significant.
 
 ```{figure} demo28_figure5.jpg
 :width: 90%
@@ -95,7 +95,7 @@ The aquarium after cooling with blue ice and warming with red hot water.
 
 (demo28_subsec_follow-up)=
 ## Follow-up
-If you the warm water is at the top and you heat the cold water, you may see a thermal column: convection due to temperature difference. In the video below (play it twice the normal speed) you can see what happens. However, the water at the top is still warm, thus the thermal column stops there. That is also what happens when clouds reach the so-called <a href="https://en.wikipedia.org/wiki/Inversion_(meteorology)[inversion].
+If you the warm water is at the top and you heat the cold water, you may see a thermal column: convection due to temperature difference. In the video below (play it twice the normal speed) you can see what happens. However, the water at the top is still warm, thus the thermal column stops there. That is also what happens when clouds reach the so-called [inversion](https://en.wikipedia.org/wiki/Inversion_(meteorology)).
 
 ```{iframe} https://www.youtube.com/embed/byGobp4RHO8?si=kh98ieC1JMI7ylyK
 ```

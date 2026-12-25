@@ -142,7 +142,7 @@ In a classic experiment to illustrate the focal point phenomenon, you use the sa
 ```{figure} B43_LtB03_conceptcartoon.jpg
 :width: 100%
 :align:  center
-name: demo51_fig8
+:name: demo51_fig8
 ---
 An illustration to show the students, to let them think about the demonstration. 
 ```

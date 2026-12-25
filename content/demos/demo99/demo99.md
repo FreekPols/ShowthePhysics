@@ -84,7 +84,7 @@ The cooling test tube tubes radiating equally in the infrared.
 ```{figure} demo99_figure4.jpg
 :width: 70%
 :align:  center
-name: demo99_fig4
+:name: demo99_fig4
 :alt: a diagram with both the graph of cooling and heating
 ---
 Heating and cooling of the two test tubes. When cooling down, the white test tube is slightly warmer, but the cooling curve is almost identical to that of the black test tube. To clearly show the difference of cooling, the ($T$,$t$) graph of the white tube is started slightly earlier.

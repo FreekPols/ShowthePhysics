@@ -44,7 +44,7 @@ Setup for this experiment: FLIR C5 camera connected to a computer. Clamped in a 
 ```{figure} demo63_figure_2.jpg
 :width: 100%
 :align:  center
-name: demo63_fig2
+:name: demo63_fig2
 ---
 *a.* The surface of the paper on which water has condensed is clearly visible. At the edge of the paper, you see two water droplets where the water evaporates and causes a lower temperature.\
 *b.* Cooling of the paper due to evaporation.

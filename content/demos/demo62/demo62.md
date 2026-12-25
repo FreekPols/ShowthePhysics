@@ -15,20 +15,14 @@ jupyter:
 (demo62)=
 # Speed of light in a liquid
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">20-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-18</td>
-    </tr>
-</table>
+|  |  |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 20-30 minutes |
+| Age group | 15 - 18 |
+| Concepts | Speed of light; LiDar  |
+
+
 
 (demo62_subsec_introduction)=
 ## Introduction
@@ -37,8 +31,8 @@ Modern smartphones have a LiDAR sensor. This sensor allows you to measure the di
 ```{figure} demo62_figure1.png
 :width: 90%
 :align:  center
-name: demo62_fig1
----
+:name: demo62_fig1
+
 The LiDar used in this experiment.\
 *left:* LiDAR sensor on the phone.\
  *right:* Screenshot of LiDAR app.
@@ -60,7 +54,7 @@ The LiDar used in this experiment.\
 
 (demo62_subsec_procedure)=
 ## Procedure
-1. Provide some explanation about the operation of echo and sonar. Explain that this also works with invisible laser light, such as used in <a href="https://en.wikipedia.org/wiki/Lidar_traffic_enforcement[speed limit enforcement].
+1. Provide some explanation about the operation of echo and sonar. Explain that this also works with invisible laser light, such as used in [speed limit enforcement](https://en.wikipedia.org/wiki/Lidar_traffic_enforcement).
 2. Explain the demonstration. Indicate that you will perform a distance measurement with a phone with and without water.
 3. Draw a diagram on the board, such as the drawing in @demo62_fig2.
 4. Explain how the LiDAR sensor provides a distance measurement.
@@ -79,7 +73,7 @@ The LiDar used in this experiment.\
 :width: 50%
 :align: center
 :name: demo62_fig2
----
+
 S1 is the actual distance between the phone and the bottom of the pan, S2 is the distance between the phone and the water surface. S3 is the water depth. S4 is the distance measured by the app.
 ```
 
@@ -106,8 +100,8 @@ Depending on the measurements, we find deviations from the literature value for 
 ```{figure} demo62_figure3.jpg
 :width: 90%
 :align:  center
-name: demo62_fig3
----
+:name: demo62_fig3
+
 The experimental setup
 ```
 
@@ -117,7 +111,8 @@ The experimental setup
 ```
 
 
-```python tags=["init"]
+```{code-cell} python 
+:tags:["init"]
 import numpy as np
 
 #determining the speed of light in water with a single measurement
@@ -142,7 +137,8 @@ print("The speed of light in water is:", c_water*1e-8, "*10^8 m/s")
 ## Python data-analysis example
 The code cell below shows a full data-analysis with some of the measurements as collected by Norbert van Veen. We introduced a systematic error as it could easily be that one of the measurements (for instance the distance determined without water) has a small measurement error.
 
-```python tags=["init"]
+```{code-cell} python 
+:tags:["init"]
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import curve_fit
@@ -195,6 +191,6 @@ plt.show()
 print('The speed of light in water is:',round(var[0]*1e-8,1),'+/-',round(np.sqrt(cov[0,0])*1e-8,1),'*10^8 m/s')
 ```
 
-```python
+```{code-cell} python 
 
 ```

@@ -8,14 +8,12 @@ subtitle: Visualization of heat flow
 # Shadow of a flame 2
 
 
-
 |  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 5 minutes |
 | Age group | 13-15y |
 | Concepts | Density, heat, convection |
-
 
 
 (demo74_subsec_introduction)=
@@ -25,7 +23,8 @@ This is a demonstration that must be seen by everyone because it showcases such 
 ```{figure} demo74_fig1.jpg
 :width: 70%
 :align:  center
----
+:name: demo74_fig1
+
 The density current is visible
 ```
 
@@ -42,7 +41,7 @@ None
 
 (demo74_subsec_procedure)=
 ## Procedure
-Start this demo with the rotating spiral (<a href="https://www.nvon.nl/leswerk/proevenboek-51a-de-draaiende-spiraal[https://www.nvon.nl/leswerk/proevenboek-51a-de-draaiende-spiraal]) and let the students explain what is happening. You can also feel the heat flow yourself. Just keep your hand at various places, always the same distance from the flame. You will naturally notice where you feel the heat the most. Then, make the flow visible by darkening the room and holding a bright lamp close to the flame, projecting the flow onto the wall.
+Start this demo with the rotating spiral ([https://www.nvon.nl/leswerk/proevenboek-51a-de-draaiende-spiraal](https://www.nvon.nl/leswerk/proevenboek-51a-de-draaiende-spiraal)) and let the students explain what is happening. You can also feel the heat flow yourself. Just keep your hand at various places, always the same distance from the flame. You will naturally notice where you feel the heat the most. Then, make the flow visible by darkening the room and holding a bright lamp close to the flame, projecting the flow onto the wall.
 
 ***Provide an explanation for why the flow is visible.***
 
@@ -53,7 +52,8 @@ It's nice to attach an ice cream to a stand. It also creates an airflow that you
 ```{figure} demo74_fig2.jpg
 :width: 60%
 :align:  center
----
+:name: demo74_fig2
+
 The shadow of a flame
 ```
 

@@ -28,7 +28,7 @@ You can demonstrate the important concept of a curve ball in sports using simple
 ```{figure} demo57_figure1whole.jpg
 :width: 100%
 :align:  center
-name: demo57_fig1
+:name: demo57_fig1
 ---
 A paper tube rolls down a slope.
 ```
@@ -76,7 +76,7 @@ The observed phenomena can be explained by the Coandă effect {cite}`Veld2009`. 
 ```{figure} demo57_figure23_together.jpg
 :width: 100%
 :align:  center
-name: demo57_fig2
+:name: demo57_fig2
 ---
 The Coandă effect explained using a wat jet.\
 *Left:* The water jet bends towards the convex surface.\

@@ -35,7 +35,7 @@ These steps are further elaborated on in the table below We use the trivial exam
 
 ``` {figure} Figures/POE.PNG
 ---
-name: fig_poe
+:name: fig_poe
 width: 70%
 :alt: left a hand with a rock, right a hand with a book and on top a paper.
 ---
@@ -46,7 +46,7 @@ The steps of PEOE are explain using this simple demonstration.
 | Step | PEOE | Example |
 |------|---------------|---------|
 | 1    | Show how you will perform the experiment or ask "how can I investigate whether...?". Then come up with a plan for the demonstration with the students and make sure it is clear to all students before they start predicting. | I (teacher) have two stones, a large and a small one. How can I investigate which one falls faster? |
-| 2    | **Predict - Explain:** Let students individually write down their expectation (predict what will happen) and the reason for it. This can be done in their notebooks or on a special worksheet. Alternatively ask multiple-choice questions in e.g. <a href="https://www.Socrative.com[Socrative] or <a href="https://get.plickers.com/[Plickers]. | I will let the stones fall simultaneously by pulling my hand downward (see @fig_poe). Write down which stone will hit the ground first. Explain why you think so. |
+| 2    | **Predict - Explain:** Let students individually write down their expectation (predict what will happen) and the reason for it. This can be done in their notebooks or on a special worksheet. Alternatively ask multiple-choice questions in e.g. [Socrative](https://www.Socrative.com) or [Plickers](https://get.plickers.com/). | I will let the stones fall simultaneously by pulling my hand downward (see @fig_poe). Write down which stone will hit the ground first. Explain why you think so. |
 | 3    | A short inventory of expectations. It is most important that students realize there are different predictions, usually all with 'reasonable' arguments. Because everyone has written down a prediction with a reason (or has voted on Socrative), any student can be randomly asked to contribute to the discussion instead of only volunteers. | Inventory of reasons for the three possible predictions (large or small stone or equal). Results of the vote and possibly arguments noted on the board. |
 | 4    | **Observe:** Have each student write down their own observation before discussion begins. If this part is skipped, students will 'adjust' their observations as soon as the discussion starts, and differences in observation will become vague. It is usually possible to repeat the experiment until there is consensus about the observation or measurement. | The teacher stands on the table with the two stones and lets them fall onto the table surface or onto a plank on the ground that makes a clear noise. Everyone listens to the result. Repeat until everyone agrees on the result. |
 | 5    | **Explain:** Ask students to discuss (think-pair-share) the explanation for the observation or measurement. In the subsequent class discussion (step 6), each student can again be asked to contribute. | Think-share-exchange ideas about whether size has anything to do with fall speed. |

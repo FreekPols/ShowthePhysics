@@ -53,9 +53,9 @@ During the debriefing, you can ask probing questions so that  students have to t
 ```{figure} demo80_figure2.png
 :width: 90%
 :align:  center
-name: demo80BBD
+:name: demo80BBD
 ---
-Black body spectrum, figure taken from <a href="https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg[https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg] (public domain).
+Black body spectrum, figure taken from [https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg](https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg) (public domain).
 ```
 
 (demo80_subsec_physics-background)=
@@ -72,5 +72,5 @@ Having students work together in groups can reduce the problem.
 
 You can share students' photos using a project. In any case, make sure to have two usable photos available yourself!
 
-<a href="https://en.wikipedia.org/wiki/Color_index[Wikipedia] provides information about the relationship between color index and temperature. 
+[Wikipedia](https://en.wikipedia.org/wiki/Color_index) provides information about the relationship between color index and temperature. 
 ```

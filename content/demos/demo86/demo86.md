@@ -19,7 +19,7 @@ authors:
 ```{figure} demo86_figure4.jpg
 :width: 70%
 :align:  center
-name: demo86_fig4
+:name: demo86_fig4
 ---
 Measurement of the induced voltage using an oscilloscope.
 ```
@@ -61,7 +61,7 @@ Move a magnet through a coil and demonstrate that it generates a voltage. (Sketc
 ```{figure} demo86_figure2.jpg
 :width: 100%
 :align:  center
-name: demo86_fig2
+:name: demo86_fig2
 ---
 Each of the six coils of the plastic tube produces a signal as the falling magnet passes. The differences between the graphs per coil allow for discussion.
 ```
@@ -72,7 +72,7 @@ Each of the six coils of the plastic tube produces a signal as the falling magne
 ```{figure} demo86_figure3.png
 :width: 560%
 :align:  center
-name: demo86_fig3
+:name: demo86_fig3
 ---
 Most measurement software allow you to determine the value of the area in $V_s$.
 ```

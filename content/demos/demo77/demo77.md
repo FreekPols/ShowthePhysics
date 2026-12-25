@@ -33,8 +33,8 @@ When a vibration is applied to the end of a taut cord, under certain conditions,
 ```{figure} demo77_figure1.JPG
 :width: 80%
 :align:  center
-name: demo77_fig1
----
+:name: demo77_fig1
+
 The setup with the toothbrush as frequency generator.
 ```
 
@@ -87,7 +87,7 @@ By plotting the square of the wavelength against the tension in the cord in a di
 :width: 50%
 :align: center
 :name: demo77_fig2
----
+
 The square of the wavelength plotted against the tension in the cord.
 ```
 
@@ -96,7 +96,7 @@ The square of the wavelength plotted against the tension in the cord.
 *	The best results of the standing wave occur when the setup is on a stable surface, such as a demonstration table.
 *  Searching for a proportional relationship is a method common in physics. However, for students, this is not easy. Let them first experience that directly plotting the variables against each other does not result in a proportional relationship. This clarifies the relevance of the coordinate transformation. Let the students first think about the necessary coordinate transformation themselves.
 *  It is important for the students to actively follow the experiment and process the obtained measurement results themselves. This way, a certain level of skill is developed. Processing measurement results, drawing graphs, and arriving at a set of data for a proportional relationship are then the learning objectives.
-* This context has been used in a <a href="https://www.examenblad.nl/system/files/2018/ex2018/VW-1023-a-18-1-o.pdf[national Dutch physics exam].
+* This context has been used in a [national Dutch physics exam](https://www.examenblad.nl/system/files/2018/ex2018/VW-1023-a-18-1-o.pdf).
 ```
 
 (demo77_subsec_follow-up)=
@@ -104,7 +104,7 @@ The square of the wavelength plotted against the tension in the cord.
 Using a different elastic band (with a different linear mass density) or a different model or brand of electric toothbrush can inspire further research.
 
 
-```python
+```{code-cell} python 
 # importing the required libraries
 import numpy as np
 import matplotlib.pyplot as plt
@@ -127,7 +127,7 @@ plt.grid()
 plt.show()
 ```
 
-```python
+```{code-cell} python 
 # fitting the data
 def function(mass,a):
     return a*np.sqrt(mass*9.81)

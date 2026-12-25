@@ -64,7 +64,8 @@ Especially take measurements at smaller volumes (higher pressures) since this is
 4.	After a short discussion you collectively arrive at something like: set different volumes and measure the pressure to see if it matches the formula.
 5.	Perform the measurements. 
 
-```python tags=["init"]
+```{code-cell} python 
+:tags:["init"]
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import curve_fit
@@ -76,14 +77,15 @@ p = np.array([59.7, 68.3, 79.7, 95.9, 108.1, 119.8, 136.2, 154.9, 186.5, 222.4, 
 
 6.  How would we know whether our results have verified Boyle's law? 
 
-```python tags=["init"]
+```{code-cell} python 
+:tags:["init"]
 # calculate p*V, which should be constant according to Boyle's law
 print(p*V)
 ```
 
 7.  *The product $p\cdot V$ is not constant, let's explore further and take a look at the graph:*
 
-```python
+```{code-cell} python 
 plt.figure()
 plt.plot(V, p, '+')
 plt.xlabel('$V$ (cm$^3$)')
@@ -118,7 +120,7 @@ plt.show()
 12. Show again the graph of $\frac{1}{p}$ against $V$. Ask the students whether it goes through the origin. Have them read the residual volume from the graph.
 13. Another way to find the residual volume is to adapt our model a bit: $p_1 \cdot (V_1+\Delta V)=constant.$
 
-```python
+```{code-cell} python 
 # Fit a linear function to the data
 def fitfunction2(V,a,dV):
     return a*(V+dV)
@@ -153,7 +155,8 @@ plt.show()
 There is a more advanced method to compare the correctness of the fit, that is with an analysis of the residuals (data-fit). That method is shown (but hided) below. 
 ```
 
-```python tags=["hide-input"]
+```{code-cell} python 
+:tags:["hide-input"]
 plt.figure()
 plt.plot(V, 1/p-fitfunction(V,*val), 'r+', label='First model')
 plt.plot(V, 1/p-fitfunction2(V,*val2), 'b+', label='Extended model')
@@ -188,7 +191,8 @@ The pressure is corrected for attraction between molecules and also the volume o
 
 We fit our data using this model below.
 
-```python tags=["hide-input"]
+```{code-cell} python 
+:tags:["hide-input"]
 # Fit a linear function to the data
 def fitfunction3(V,a,dV,b,c):
     return a*(V+dV)+b/(V+dV)+c/(V+dV)**2

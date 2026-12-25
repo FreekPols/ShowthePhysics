@@ -5,8 +5,6 @@ authors:
 (demo68)=
 # Colliding with Newton's third law 
 
-
-
 |  |  |
 | --- | --- |
 | Author | Freek Pols |
@@ -19,8 +17,8 @@ authors:
 ```{figure} demo68_figure1.jpg
 :width: 70%
 :align:  center
-name: demo68_fig1
----
+:name: demo68_fig1
+
 Two carts colliding. Forces acted upon by each of the carts is measured.
 ```
 
@@ -31,7 +29,8 @@ Students find Newton's third law difficult to grasp, as it is counterintuitive. 
 ```{figure} demo68_figure2.JPG
 :width: 100%
 :align:  center
----
+:name: demo68_fig2
+
 The forces on the IOlabs are equal in magnitude but opposite in direction. These forces also act for the same duration.
 ```
 
@@ -44,7 +43,7 @@ Three Dutch physics teachers have reported on this demonstration in the Dutch Ma
 - Double-sided tape
 - Computer
 
-Information about using the IOLab can be found here: <a href="https://www.iolab.science/getting_started.html[https://www.iolab.science/getting_started.html] and an introductory video below (use automated translation):
+Information about using the IOLab can be found here: [https://www.iolab.science/getting_started.html](https://www.iolab.science/getting_started.html) and an introductory video below (use automated translation):
 
 ```{iframe} https://www.youtube.com/embed/PwPCHZAv_gs
 ```
@@ -79,7 +78,8 @@ For the second part of demo, attach a weight to one of the IOlabs. Affix it with
 ```{figure} demo68_figure3.jpg
 :width: 70%
 :align:  center
----
+:name: demo68_fig3
+
 The car pushes the truck to the nearest garage.
 ```
 

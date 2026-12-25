@@ -5,16 +5,12 @@ authors:
 (demo72)=
 # Roll and Stop
 
-
-
 |  |  |
 | --- | --- |
 | Author | Freek Pols |
 | Time | 15 - 20 minutes |
 | Age group | 14 - 18 |
 | Concepts | Nature of Science |
-
-
 
 (demo72_subsec_introduction)=
 ## Introduction
@@ -36,7 +32,7 @@ Fill the cylinder completely with the liquid and add the lead weight (wash your 
 
 (demo72_subsec_procedure)=
 ## Procedure
-1. Show that you will place the cilinder at the top of the ramp and ask: What kind of motion will the cylinder perform when you let it roll off the plank? Sketch a graph. Students are not meant to know what is inside the cylinder at this stage. Then perform the demonstration.
+1. Show that you will place the cylinder at the top of the ramp and ask: What kind of motion will the cylinder perform when you let it roll off the plank? Sketch a graph. Students are not meant to know what is inside the cylinder at this stage. Then perform the demonstration.
 2. Probably to everyone's surprise, the cylinder will (without being touched) start to roll, stop, start again, and stop again. Students can be asked to discuss in pairs what might be happening here. The could make a sketch of what they think the inside of the cylinder looks like.
 3. Discuss the different ideas centrally and write them on the board.
 4. Have students come up with an experiment for each of the ideas (hypotheses) to test them. But remember, opening the cylinder is not allowed.
@@ -45,7 +41,7 @@ Fill the cylinder completely with the liquid and add the lead weight (wash your 
 7. Discuss and write up with the class what you have learned about science and about how science works. Together forward categorize and consolidate the answers: this is what they should remember from this lesson.
 
 
-Depending on the desired outcome, one or more aspects of NoS can be discussed, see <a href="https://www.nsta.org/nstas-official-positions/nature-science[https://www.nsta.org/nstas-official-positions/nature-science] and our [introduction](../../Pedagogy/Nos.md).
+Depending on the desired outcome, one or more aspects of NoS can be discussed, see [https://www.nsta.org/nstas-official-positions/nature-science](https://www.nsta.org/nstas-official-positions/nature-science) and our [introduction](#NoS).
 
 (demo72_subsec_physics-background)=
 ## Physics background
@@ -55,6 +51,6 @@ Due to the viscous liquid, the piece of lead will not remain at the bottom of th
 :width: 50%
 :align: center
 :name: demo72_figure1
----
+
 The setup consists of a cylinder filled with a viscous liquid containing a piece of (fish) lead.
 ```

@@ -72,7 +72,7 @@ That the flame in the coil can turn blue is surprising to many because we know f
 ```{figure} demo60_figure2.jpg
 :width: 80%
 :align:  center
-name: demo60_fig2
+:name: demo60_fig2
 ---
 A measurement of the temperature in (a) the invisible part and (b) the visible part of the flame.
 ```

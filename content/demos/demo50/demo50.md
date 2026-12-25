@@ -38,9 +38,9 @@ When introducing students to the concepts of light, you can conduct increasingly
 Connect three lamps in parallel. For convenience, you can use a switch to turn each lamp on/off individually. Ensure there is a 5 to 10 cm space between the lamps.
 
 ```{figure} demo50_figure5.png
----:align: center
-name: demo50_fig5
----
+:align: center
+:name: demo50_fig5
+
 A schematic of the setup clearly showing the similar triangle.
 ```
 
@@ -53,8 +53,8 @@ Then, ask what determines the size of the illuminated rectangle. The students wi
 ```{figure} demo50_figure1.jpg
 :width: 70%
 :align:  center
-name: demo50_fig1
----
+:name: demo50_fig1
+
 Core and penumbra of three lamps. Made visible by three lamps, one cardboard with a rectangular hole, and displayed at the classroom's ceiling.
 ```
 
@@ -67,7 +67,7 @@ Then turn on a second lamp, creating multiple areas on the ceiling, each with a 
 :width: 50%
 :align: center
 :name: demo50_fig2
----
+
 A schematic of the setup. 
 ```
 
@@ -81,8 +81,8 @@ The demonstration should be conducted in a well-darkened room. The better the ro
 
 ```{figure} demo50_figure3.jpg
 :width: 70%
-:align:  center
-name: demo50_fig3
+:align: center
+:name: demo50_fig3
 ---
 The setup.
 ```
@@ -98,9 +98,9 @@ In the lower right, blue is blocked, allowing only green and red to reach that s
 
 
 ```{figure} demo50_figure4.jpg
----:align: center
-name: demo50_fig4
----
+:align: center
+:name: demo50_fig4
+
 An example to make students think about the additive qualities of light. 
 ```
 
@@ -147,21 +147,18 @@ Table 2 shows the results of combining different light sources.
 
 Various masks are shown in @demo50_fig6, with their image on the screen for a nearby screen and a far away screen.
 
-```{tip}
-There are lovely simulations availble on mixing with light, for instance this <a href="https://phet.colorado.edu/en/simulations/color-vision/about[one from PHET].
+````{tip}
+There are lovely simulations availble on mixing with light, for instance this [one from PHET](https://phet.colorado.edu/en/simulations/color-vision/about).
 
-<iframe src="https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_en.html"
-        width="800"
-        height="600"
-        allowfullscreen>
-</iframe>
+```{iframe} https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_en.html
 ```
+````
 
-In {numref}`Figure {number} 1a <demo50_fig6, the upper half of the cutout is blocked with a piece of black cardboard. The light from the three lamps can only pass through the lower half of the mask, so the lower half of the screen is illuminated by the three lamps, making it white, while the upper half is black. However, because the red lamp is positioned lower, there is an area on the screen where only red light reaches, creating a red strip on the screen.
+In @demo50_fig6, the upper half of the cutout is blocked with a piece of black cardboard. The light from the three lamps can only pass through the lower half of the mask, so the lower half of the screen is illuminated by the three lamps, making it white, while the upper half is black. However, because the red lamp is positioned lower, there is an area on the screen where only red light reaches, creating a red strip on the screen.
 
-In {numref}`Figure {number} 2a <demo50_fig6, the lower half of the cutout is blocked. The light from the three lamps can now only pass through the upper half of the mask, illuminating the upper part of the screen white, while the lower part remains black. Since the green and blue lamps are positioned higher, there is an area on the screen where no red light reaches, but green and blue do, creating cyan.
+In @demo50_fig6, the lower half of the cutout is blocked. The light from the three lamps can now only pass through the upper half of the mask, illuminating the upper part of the screen white, while the lower part remains black. Since the green and blue lamps are positioned higher, there is an area on the screen where no red light reaches, but green and blue do, creating cyan.
 
-The masks in {numref}`Figures {number} 1a and 2a<demo50_fig6 are complementary. If you combine the transparent parts of both, the entire screen becomes white. Similarly, figures 1b and 2b are also complementary. If you combine their illumination, you get a fully white screen. (Since Red and Cyan are complementary.)
+The masks in @demo50_fig6 are complementary. If you combine the transparent parts of both, the entire screen becomes white. Similarly, figures 1b and 2b are also complementary. If you combine their illumination, you get a fully white screen. (Since Red and Cyan are complementary.)
 
 In the same way, figures 3a and 4a are complementary, as are figures 3b and 4b.
 And also figures 5a and 6a, and their corresponding figures 5b and 6b.
@@ -172,12 +169,12 @@ The mask in figure 8a is the complement of figure 7a. Hence, its color effects a
 
 ```{figure} demo50_figure6.jpg
 :width: 100%
-name: demo50_fig6
----
+:name: demo50_fig6
+
 In this series of figures, various masks are shown.
 ```
 
 (demo50_subsec_follow-up)=
 ## Follow-up
-The demo [Optics with LEDs](../demo89/demo89.md) provides plenty of follow ups.
+The demo [Optics with LEDs](#demo89) provides plenty of follow ups.
 

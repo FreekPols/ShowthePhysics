@@ -122,7 +122,7 @@ To enhance your story you can emphasize that the voltage supply compares to the 
 
 ```{figure} demo94_figure5.jpg
 :width: 90%
-name: demo94_fig5
+:name: demo94_fig5
 :alt: powerlines and transformer house as seen near cities.
 ---
 In the Netherlands you often can see the power lines and the transformers near a city (left). There are smaller transformers in each district (right).

@@ -91,7 +91,8 @@ The frequency is how often the cone vibrates and determines the pitch of the sou
 
 <!-- #endregion -->
 
-```python tags=["hide-input"]
+```{code-cell} python 
+:tags:["hide-input"]
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import curve_fit

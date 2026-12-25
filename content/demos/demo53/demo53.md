@@ -21,7 +21,7 @@ subtitle: Total internal reflection in a water jet
 ```{figure} demo53_figure4.png
 :width: 70%
 :align:  center
-name: demo32_fig4
+:name: demo32_fig4
 ---
 This demonstration shows how fibers allow even sharp corners
 ```
@@ -69,7 +69,7 @@ As an introduction, this demo is well suited to explain internal reflection. Do 
 ```{figure} demo53_figure3.png
 :width: 90%
 :align:  center
-name: demo32_fig3
+:name: demo32_fig3
 ---
 Using an aquarium with chalk dissolved in it to investigate internal reflection.
 ```

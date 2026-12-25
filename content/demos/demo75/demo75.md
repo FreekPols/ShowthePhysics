@@ -24,7 +24,7 @@ To let students experience the process of cooling solid objects, we observe the 
 :width: 50%
 :align: center
 :name: fig:demo75_setup1
----
+
 The setup with a plastic test tube rack to place the spheres on.
 ```
 
@@ -42,13 +42,13 @@ This description uses [Coach 7](https://cma-science.nl/coach7_desktop_downloads_
 
 (demo75_subsec_preparation)=
 ## Preparation
-1. Set up a measurement setup as shown in Figures {numref}`{number}<fig:demo75_setup1 and {numref}`{number}<fig:demo75_setup2.
+1. Set up a measurement setup as shown in @<fig:demo75_setup1 and @fig:demo75_setup2.
 
 ```{figure} demo75_figure3.jpeg
 :width: 50%
 :align: center
 :name: fig:demo75_setup2
----
+
 Another view of the setup looking at the test tube rack to place the balls on and an IR camera filming.
 ```
 2. Set the IR camera to the correct IR distance and visual distance. Set up a measurement with a measuring spot or, if desired, a measurement with a 'hottest spot rectangle' (drag it to the desired size on the touchscreen). Set the emissivity to around 0.95 (for iron), look up the value of this emissivity for other metals if spheres of other materials are used.
@@ -71,12 +71,12 @@ Another view of the setup looking at the test tube rack to place the balls on an
 :width: 50%
 :align: center
 :name: fig:FLIR_C5_measurement
----
+
 Screenshot of the FLIR C5 measurement. The temperature range is set manually.
 ```
 
 7. Discuss the results. *Which explanation fits best?*
-8. Optionally tell the <a href="https://www.sciencedirect.com/science/article/pii/S1631071317300731[tale of George-Louis Leclerc] and his determination of the age of the Earth.
+8. Optionally tell the [tale of George-Louis Leclerc](https://www.sciencedirect.com/science/article/pii/S1631071317300731) and his determination of the age of the Earth.
 
 9. A question to check students' understanding: *Can you determine the age of the Earth with this method?*
 

@@ -85,9 +85,9 @@ Where $\Delta l$ is a systematic deviation. It is because of this deviation that
 
 ```{tip}
 * When blowing hard on the tube, you clearly hear one of the overtones. 
-* A <a href="https://newsroom.nvon.nl/files/default/nah172vb.pdf[Dutch national exam question] also addresses this demonstration and can be used for further practice. 
-* Instead of using tubes of different lengths, you can also submerge one end in a tall measuring cylinder. The effective length of the tube is then easily adjustable. An interesting variant of this demonstration can be seen here: <a href="https://youtu.be/eaeyIJAYsvo[https://youtu.be/eaeyIJAYsvo].
-* {cite:t}`kok2021acoustic` have described this experiment in <a href="https://doi.org/10.1119/10.0003659[The Physics Teacher].
+* A [Dutch national exam question](https://newsroom.nvon.nl/files/default/nah172vb.pdf) also addresses this demonstration and can be used for further practice. 
+* Instead of using tubes of different lengths, you can also submerge one end in a tall measuring cylinder. The effective length of the tube is then easily adjustable. An interesting variant of this demonstration can be seen [here](https://youtu.be/eaeyIJAYsvo).
+* {cite:t}`kok2021acoustic` have described this experiment in @doi.org/10.1119/10.0003659.
 ```
 
 
@@ -95,7 +95,7 @@ Where $\Delta l$ is a systematic deviation. It is because of this deviation that
 (code-cell-79)=
 ## Code-cells
 
-```python
+```{code-cell} python 
 #Loading libraries
 from pyodide_js import loadPackage
 
@@ -116,7 +116,7 @@ u_lambda_f_0 = 4*u_L
 print("Successfully loaded the data")
 ```
 
-```python
+```{code-cell} python 
 #Plotting the data
 plt.figure()
 plt.errorbar(L,f_0,xerr=u_L,yerr=u_f_0,linestyle='none')
@@ -126,7 +126,7 @@ plt.ylabel('$f$ (Hz)')
 plt.show()
 ```
 
-```python
+```{code-cell} python 
 #functionfit
 def funcfit(x,v,dL):
     return v/(x+dL)
@@ -137,7 +137,7 @@ print()
 print('The velocity of sound in air is:', round(var[0],0),'+/-',round(np.sqrt(cov[0,0]),1),'m/s')
 ```
 
-```python
+```{code-cell} python 
 #plotting the data and the fitfunction
 x = np.linspace(0.9*min(lambda_f_0),1.1*max(lambda_f_0))
 y = funcfit(x,var[0],var[1])

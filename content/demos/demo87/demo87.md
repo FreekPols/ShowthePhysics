@@ -24,7 +24,7 @@ Extra virgin olive oil comes from the first pressing of olives and is more expen
 ```{figure} demo87_figure1.jpg
 :width: 70%
 :align:  center
-name: demo87_fig1
+:name: demo87_fig1
 :alt: three jars, straight laser beam going from green to red to green again.
 ---
 The green laser beam appears to turn orange in olive oil. 
@@ -47,7 +47,7 @@ Avoid shining laser light into eyes, beware of reflections on the olive oil bott
 ```{figure} demo87_figure3.jpg
 :width: 60%
 :align:  center
-name: demo87_fig3
+:name: demo87_fig3
 :alt: the setup with lights on.
 ---
 The materials used in this demonstration.
@@ -74,7 +74,7 @@ Explain to the students that you are going to do the same with a green laser poi
 ```{figure} demo87_figure4.jpg
 :width: 100%
 :align:  center
-name: demo87_fig4
+:name: demo87_fig4
 :alt: the same picture with lights of, showing the changing colors in the various jars.
 ---
 Additionally, you can include a fourth bottle filled with water, placing the bottles in different order. Does that change what you see?
@@ -87,7 +87,7 @@ Discuss with the (qualitative) energy level diagram of chlorophyll (@demo87_fig2
 ```{figure} demo87_figure2.png
 :width: 40%
 :align:  center
-name: demo87_fig2
+:name: demo87_fig2
 ---
 Energy level diagram for fluorescence in olive oil
 ```

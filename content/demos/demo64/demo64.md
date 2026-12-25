@@ -23,7 +23,7 @@ You usually boil water by heating it. However, with this demonstration, you will
 ```{figure} demo64_figure2.jpg
 :width: 40%
 :align:  center
-name: demo64_figure2
+:name: demo64_figure2
 ---
 The setup after flipping the flask upside down and pouring cold water on it.
 ```
@@ -53,7 +53,7 @@ Set up the apparatus as shown in @demo64_figure1.
 ```{figure} demo64_figure1.JPG
 :width: 90%
 figclass: margin
-name: demo64_figure1
+:name: demo64_figure1
 ---
 The setup for this demonstration
 ```

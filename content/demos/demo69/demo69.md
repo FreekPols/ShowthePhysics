@@ -43,7 +43,7 @@ Position, velocity, and acceleration
 - Slope ~15 cm wide, 50 cm long
 - Computer and projection.
 
-Information about using the IOLab can be found <a href="https://www.iolab.science/getting_started.html[here], and an introductory video below (use automated translation):
+Information about using the IOLab can be found [here](https://www.iolab.science/getting_started.html), and an introductory video below (use automated translation):
 
 ```{iframe} https://www.youtube.com/embed/PwPCHZAv_gs
 ```
@@ -78,7 +78,7 @@ The kink in the ($v,t$)-graph at $v$=0m/s (see @demo69_fig4 occurs because the f
 ```{figure} demo69_figure4.jpg
 :width: 80%
 :align:  center
-name: demo69_fig4
+:name: demo69_fig4
 ---
 The ($v,t$)-graph shows a kink at $v$=0m/s.
 ```

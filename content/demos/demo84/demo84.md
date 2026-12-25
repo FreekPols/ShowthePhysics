@@ -39,7 +39,7 @@ Set up the arrangement without the dye (see @demo84_fig1) and let it rest for ov
 ```{figure} demo84_figure1.jpg
 :width: 80%
 :align:  center 
-name: demo84_fig1
+:name: demo84_fig1
 ---
 Setup with a salt solution in an aquarium tank with two electrodes connected to a DC power source. Two disk magnets are placed under the aquarium. The dye is located directly above the magnets. No current is flowing yet.
 ```
@@ -55,7 +55,7 @@ Answering this question requires a lot of thinking-back-and-forth. You perceive 
 ```{figure} demo84_figure2.jpg
 :width: 50%
 :align: center 
-name: demo84_fig2
+:name: demo84_fig2
 ---
 The situation immediately after the current has been switched on for about one second. A force perpendicular to the direction of the current is generated above the magnets, causing a vortex. The magnets have become visible.
 ```

@@ -50,7 +50,7 @@ Practice the demonstration several times (see Procedure 1). After some practice,
 2. *Why doesn't the ball fall out of the glass?*
 3. Create a force diagram of the situation.
 4. A question to assess students' understanding: *Would the demonstration still work if the glass wall were perfectly smooth?*
-5. A second question to assess students' understanding: *How come motorcyclists can ride on the <a href="https://www.youtube.com/watch?v=P5ZtnIi7W0g[Wall of Death] when they have the right speed?*
+5. A second question to assess students' understanding: *How come motorcyclists can ride on the [Wall of Death](https://www.youtube.com/watch?v=P5ZtnIi7W0g) when they have the right speed?*
 
 (demo90_subsec_physics-background)=
 ## Physics background

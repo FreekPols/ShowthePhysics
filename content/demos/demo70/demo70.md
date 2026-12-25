@@ -36,7 +36,7 @@ This demonstration is described earlier in {cite:t}`lederman1998avoiding`.
 ```{figure} demo70_figure1.jpg
 :width: 40%
 :align:  center
-name: fig:cylinder_puzzle1
+:name: fig:cylinder_puzzle1
 ---
 The cylinder puzzle - A model of the universe
 ```
@@ -47,7 +47,7 @@ Make four holes in the cylinder. Use two pieces of cord, thread them through the
 ```{figure} demo70_figure2.png
 :width: 80%
 :align:  center
-name: demo70_figure2
+:name: demo70_figure2
 ---
 All these models of the contents of the cylinder are consistent with all observations.
 ```

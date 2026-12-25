@@ -59,7 +59,7 @@ For the second part: mark the middle and a quarter length from the top of the ro
 ```{figure} demo81_2_figure1.jpg
 :width: 70%
 :align:  center 
-name: fig:demo81_2_figure1
+:name: fig:demo81_2_figure1
 ---
 The frequency produced depends on the point where you hold the rod.\ 
 *Left*: Holding the rod in the middle and tapping it against a table or striking it in another way produces a nice sound.\
@@ -113,7 +113,7 @@ $$ (eq:demo81_1)
 ```{figure} demo81_1_figure3.jpg
 :width: 50%
 :align: center 
-name: fig:tone_drawings
+:name: fig:tone_drawings
 ---
 The transversely drawn fundamental tone and the first overtone.
 ```
@@ -129,7 +129,7 @@ When 'playing' the overtone, the nodes are at a quarter and three-quarter length
 ```{figure} demo81_1_figure4a.jpg
 :width: 85%
 :align:  center 
-name: fig_demo81_result
+:name: fig_demo81_result
 ---
 Results of audio spectrum measurement with phyphox and Fourier analysis in Coach 7 
 ```
@@ -148,7 +148,7 @@ Freek Pols is using this experiment in his firstyear physics lab course. Rather 
 
 He uses five brass and aluminium rods to determine Young's modulus. The Python code is shown below, including his measurements for the aluminium rods. You can change these values.
 
-```python
+```{code-cell} python 
 # Loading the various libraries
 import numpy as np
 import matplotlib.pyplot as plt
