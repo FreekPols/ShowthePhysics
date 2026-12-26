@@ -12,7 +12,7 @@ subtitle: A surprisingly revealing measurement
 | Author | Norbert van Veen |
 | Time | 5-10 minutes |
 | Age group | 14-18  |
-| Concepts | |
+| Concepts | Pressure; Thermodynamics |
 
 
 (demo65_subsec_introduction)=

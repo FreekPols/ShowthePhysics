@@ -19,6 +19,7 @@ project:
 
   plugins:
     - https://github.com/myst-contrib/myst-iconify/releases/latest/download/index.mjs
+    - https://github.com/myst-contrib/myst-listing/releases/download/v0.1.17/plugin.mjs
     - plugins/lightbox.mjs
     - plugins/live/plugin.mjs
   # downloads:

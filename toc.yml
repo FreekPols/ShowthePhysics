@@ -3,6 +3,8 @@ project:
   toc:
     - file: intro.md 
 
+    - file: content/gallery.md
+    
     - title: Introduction
       children:
       - file: content/Introduction/About.md

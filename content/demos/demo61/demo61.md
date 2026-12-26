@@ -10,7 +10,7 @@ authors:
 | Author | Norbert van Veen |
 | Time | 5-10 minutes |
 | Age group | 12-14 |
-| Concepts |  |
+| Concepts | Inquiry; Heat |
 
 
 (demo61_subsec_introduction)=

@@ -11,7 +11,7 @@ authors:
 | Author | Kirsten Stadermann |
 | Time | 5-10 minutes  |
 | Age group | from grade 8, extension available for grade 11 and above |
-| Concepts |  |
+| Concepts | Inquiry; Heat; Conduction |
 
 
 ```{iframe} https://www.youtube.com/embed/_B-6FgQ3EUY?si=pTQrlHRDux4NxuPb

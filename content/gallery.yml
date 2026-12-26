@@ -1,0 +1,699 @@
+# Paths in url are relative to gallery.md. MyST resolves them to the published pages.
+
+- title: "Introducing a particle model to explain the coloring of eggs"
+  url: content/demos/demo01/demo01.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo01/demo01_figure3.JPG
+  topics: ["Particle model", "membranes"]
+  age: "12-14"
+  duration: "30 + 30 + 30 min"
+
+- title: "Making a perfect cappuccino"
+  url: content/demos/demo02/demo02.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo02/demo02_figure2.JPG
+  topics: ["Heat of vaporization and condensation", "specific heat"]
+  age: "14 - 18"
+  duration: "10 - 15 minutes, more if student computation work is integrated in the demo"
+
+- title: "Light in darkness"
+  url: content/demos/demo03/demo03.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo03/demo03_figure2.jpg
+  topics: ["Light", "light matter interaction"]
+  age: "12 - 18"
+  duration: "15-20 minutes"
+
+- title: "Making a slanting tower stacking blocks"
+  url: content/demos/demo04/demo04.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo04/demo04_figure6.jpg
+  topics: ["Center of mass", "stable equilibrium"]
+  age: "12 and up"
+  duration: "20 minutes"
+
+- title: "Newton's First Law"
+  url: content/demos/demo05/demo05.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo05/demo05_figure2.jpg
+  topics: ["Force", "speed", "acceleration", "Newton’s first laws"]
+  # The source table says "25 - 16". Check the intended age range with the author.
+  age: "25 - 16"
+  duration: "15-45 minutes"
+
+- title: "Spectacular spectrum"
+  url: content/demos/demo06/demo06.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo06/demo06_figure3.png
+  topics: ["Refraction", "dispersion", "spectrum", "rainbow", "prism", "lens"]
+  age: "14-18 and special events"
+  duration: "15 minutes"
+
+- title: "Magic with pendulums"
+  url: content/demos/demo07/demo07.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo07/demo07_figure2.jpg
+  topics: ["Period", "frequency", "resonance"]
+  age: "12 and up"
+  duration: "20 minutes"
+
+- title: "Magic Memory Balls"
+  url: content/demos/demo08/demo08.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo08/demo08_figure1.jpg
+  topics: ["Density", "floating", "sinking", "buoyant force (Archimedes Law)"]
+  age: "11-18"
+  duration: "10 minutes"
+
+- title: "Can it be air?"
+  url: content/demos/demo09/demo09.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo09/demo09_figure1.jpg
+  topics: ["Phases of water", "evaporation", "condensation", "combustion", "air", "oxygen"]
+  age: "12 - 14"
+  duration: "5-10 minutes"
+
+- title: "Does Van de Graaff not like a shower?"
+  url: content/demos/demo10/demo10.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo10/demo10_figure1.jpg
+  topics: ["Charge", "electrostatic induction", "Coulomb force"]
+  age: "15 - 18"
+  duration: "15 minutes"
+
+- title: "Falling faster than g"
+  url: content/demos/demo11/demo11.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo11/demo11_figure1.jpg
+  topics: ["Acceleration of gravity g (=9.81 m/s²)", "free fall", "rotation"]
+  age: "15 and up"
+  duration: "5 minutes"
+
+- title: "Rotational inertia"
+  url: content/demos/demo12/demo12.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo12/demo12_figure2.jpg
+  topics: ["Acceleration", "mass", "inertia", "rotational acceleration", "rotational inertia (= moment of inertia)", "center of gravity", "mass distribution"]
+  age: "15 and up in physics lessons but also at 'open house' or other 'events' for all ages"
+  duration: "10 minutes"
+
+- title: "Tug-of-War"
+  url: content/demos/demo13/demo13.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo13/demo13_figure1.jpg
+  topics: ["Forces", "components of forces", "analyzing forces"]
+  age: "15 - 18"
+  duration: "5 minutes"
+
+- title: "Stick-slip motion"
+  url: content/demos/demo14/demo14.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo14/demo14_figure2.jpg
+  topics: ["Kinetic and static friction"]
+  age: "16 - 18"
+  duration: "15 minutes"
+
+- title: "Self-propelling car"
+  url: content/demos/demo15/demo15.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo15/demo15_figure1.jpg
+  topics: ["(conservation of) linear momentum", "Newtons third law", "rolling resistance"]
+  age: "15 - 18"
+  duration: "15 minutes"
+
+- title: "Does the magnet challenge gravity?"
+  url: content/demos/demo16/demo16.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo16/demo16_figure1.jpg
+  topics: ["Newton's first, second and third law", "constant velocity", "Lenz"]
+  age: "16+"
+  duration: "10-15 minutes, extendable"
+
+- title: "Who dares?"
+  url: content/demos/demo17/demo17.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo17/demo17_figure1.jpg
+  topics: ["(Stable) equilibrium", "gravity", "normal force", "line of force"]
+  age: "14+"
+  duration: "5 minutes"
+
+- title: "Dropping balls and bottles"
+  url: content/demos/demo18/demo18.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo18/demo18_figure1.JPG
+  topics: ["gravity and elastic force", "acceleration of gravity"]
+  age: "15 - 18"
+  duration: "10 minutes"
+
+- title: "Merry-go-around of floating candles"
+  url: content/demos/demo19/demo19.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo19/demo19_figure2.jpg
+  topics: ["electromagnetism", "Lorentz force", "ions", "current", "magnetic field"]
+  age: "15 - 18"
+  duration: "10 minutes"
+
+- title: "Reflection"
+  url: content/demos/demo20/demo20.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo20/demo20_figure2.png
+  topics: ["laws of reflection", "Snell’s law", "reversibility of light rays"]
+  age: "12 - 15"
+  duration: "10 minutes"
+
+- title: "Making Einstein young again"
+  url: content/demos/demo21/demo21.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo21/demo21_figure1.png
+  topics: ["object distance", "image distance", "focal length", "thin lens formula"]
+  age: "14 and up"
+  duration: "15 minutes"
+
+- title: "Surprising infra-red investigations"
+  url: content/demos/demo22/demo22.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo22/demo22_figure1.jpg
+  topics: ["infrared", "visible light", "absorption", "transparency"]
+  age: "12 - 18"
+  duration: "10 minutes"
+
+- title: "LEDs and photons"
+  url: content/demos/demo23/demo23.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo23/demo23_figure1.jpg
+  topics: ["particle-wave duality of light", "quantization", "threshold frequency", "photons"]
+  age: "15 - 18"
+  duration: "10 minutes"
+
+- title: "Writing with a laser using phosphorescence"
+  url: content/demos/demo24/demo24.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo24/demo24_figure2.JPG
+  topics: ["Phosphorescence", "laser", "photon energy", "excitation", "emission"]
+  age: "14 - 18"
+  duration: "10 minutes"
+
+- title: "Feeling physics with your own body!"
+  url: content/demos/demo25/demo25.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo25/demo25_figure3.png
+  topics: ["center of mass", "distribution of mass", "stability"]
+  age: "6 and up (elementary and secondary)"
+  duration: "10 minutes"
+
+- title: "Upward and downward force"
+  url: content/demos/demo26/demo26.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo26/demo26_figure2.png
+  topics: ["weight", "buoyant force", "action/reaction", "pressure"]
+  age: "Grade 10"
+  duration: "15 minutes"
+
+- title: "Why does the water rise?"
+  url: content/demos/demo27/demo27.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo27/demo27_figure2.JPG
+  topics: ["Heating and expansion of air", "pressure", "combustion"]
+  age: "Grade 10 and up"
+  duration: "15-30 minutes"
+
+- title: "Ocean currents"
+  url: content/demos/demo28/demo28.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo28/demo28_figure5.jpg
+  topics: ["temperature", "density", "convection", "salt concentration"]
+  age: "14 - 18"
+  duration: "15 minutes"
+
+- title: "Extinguishing without water"
+  url: content/demos/demo29/demo29.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo29/demo29_figure2.jpg
+  topics: ["gas", "density", "fire"]
+  age: "14"
+  duration: "5 minutes"
+
+- title: "Air is not nothing: weighing air"
+  url: content/demos/demo30/demo30.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo30/demo30_figure2.JPG
+  topics: ["properties of matter", "weight", "buoyant force", "gravity"]
+  age: "10-12"
+  duration: "15-30 minutes"
+
+- title: "Blowing out a light bulb"
+  url: content/demos/demo31/demo31.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo31/demo31_figure1.jpg
+  topics: ["NTC (Negative Temperature Coefficient)", "series circuit", "power", "heat generation"]
+  age: "13+"
+  duration: "15 minutes"
+
+- title: "Two springs, series or parallel?"
+  url: content/demos/demo32/demo32.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo32/demo32_figure2.jpg
+  topics: ["elongation", "spring constant", "series", "parallel"]
+  age: "15+"
+  duration: "20 minutes"
+
+- title: "Shadow of a flame 1"
+  url: content/demos/demo33/demo33.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo33/demo33_figure1.jpg
+  topics: ["absorption spectra", "emission spectra", "formation of Fraunhofer lines", "stellar atmospheres"]
+  age: "16-18"
+  duration: "5 - 15 minutes"
+
+- title: "Playing with density"
+  url: content/demos/demo34/demo34.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo34/demo34_figure2.jpg
+  topics: ["density", "floating", "sinking", "suspension"]
+  age: "13"
+  duration: "10 - 15 minutes"
+
+- title: "Falling candle"
+  url: content/demos/demo35/demo35.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo35/demo35_figure1.jpg
+  topics: ["heat transfer by convection", "buoyancy", "weightlessness", "combustion"]
+  age: "15 - 18"
+  duration: "5 - 10 minutes"
+
+- title: "Rich boiling phenomena"
+  url: content/demos/demo36/demo36.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo36/demo36_figure1.jpg
+  topics: ["Heating", "expansion", "boiling", "condensation", "pressure"]
+  age: "14 - 18"
+  duration: "15 minutes"
+
+- title: "Boyle's law"
+  url: content/demos/demo37/demo37.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo37/demo37_figure1.jpg
+  topics: ["Boyle's Law", "volume", "pressure"]
+  age: "14+"
+  duration: "10-20 minutes"
+
+- title: "Miscommunicating vessels"
+  url: content/demos/demo38/demo38.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo38/demo38_figure2.jpg
+  topics: ["density", "pressure"]
+  age: "14-16"
+  duration: "5-15 minutes"
+
+- title: "Investigating a devastating Flame"
+  url: content/demos/demo39/demo39.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo39/demo39_figure1.jpg
+  topics: ["Combustion", "angular momentum", "testing explanations", "designing experiments", "drawing conclusions"]
+  age: "14 - 18"
+  duration: "15+ minutes"
+
+- title: "The returning can"
+  url: content/demos/demo40/demo40.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo40/demo40_figure1.JPG
+  topics: ["Torque", "spring energy", "kinetic energy", "equilibrium"]
+  age: "14 - 18"
+  duration: "5-15 minutes"
+
+- title: "A battle between two bottles"
+  url: content/demos/demo41/demo41.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo41/demo41_figure1.png
+  topics: ["Bernoulli", "fluid pressure"]
+  age: "14 - 18"
+  duration: "10 minutes"
+
+- title: "Cool cans"
+  url: content/demos/demo42/demo42.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo42/demo42_figure1.JPG
+  topics: ["Heat flow", "insulation", "evaporation", "thermodynamics", "Newton's cooling law"]
+  age: "13+"
+  duration: "10-20 minutes"
+
+- title: "Force and motion with a bowling ball"
+  url: content/demos/demo43/demo43.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo43/demo43_fig2.PNG
+  topics: ["Force", "motion", "Newton's laws"]
+  age: "Grade 10 and up"
+  duration: "15-20 minutes"
+
+- title: "Upward dripping"
+  url: content/demos/demo44/demo44.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo44/demo44_figure1.JPG
+  topics: ["Frequency", "sampling", "NyQuist"]
+  age: "Grade 11"
+  duration: "15 minutes"
+
+- title: "Twice as much isn't twice as big"
+  url: content/demos/demo45/demo45.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo45/demo45_figure1.JPG
+  topics: ["Force", "Newton's third law"]
+  age: "Grade 10"
+  duration: "5 minutes"
+
+- title: "Floating pearls"
+  url: content/demos/demo46/demo46.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo46/demo46_figure2.jpg
+  topics: ["Free fall", "projectile motion", "horizontal launch"]
+  age: "Grade 10"
+  duration: "30 minutes"
+
+- title: "Measuring charge"
+  url: content/demos/demo47/demo47.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo47/demo47_figure2.jpg
+  topics: ["Charge"]
+  age: "Grade 8 and up"
+  duration: "10 minutes"
+
+- title: "Alternating voltage across a lamp"
+  url: content/demos/demo48/demo48.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo48/demo48_figure1.JPG
+  topics: ["Alternating voltage", "direction of electric current", "power", "luminosity", "frequency"]
+  age: "Grade 9 and up"
+  duration: "10-20 minutes"
+
+- title: "Hot spots in the microwave"
+  url: content/demos/demo49/demo49.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo49/demo49_figure1.jpg
+  topics: ["Standing waves", "nodes", "antinodes", "microwaves", "electromagnetic radiation"]
+  age: "Grades 10-12"
+  duration: "5 minutes"
+
+- title: "Strange shadows"
+  url: content/demos/demo50/demo50.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo50/demo50_figure1.jpg
+  topics: ["straight-line propagation", "shadow", "similar triangles", "light", "additive mixing of light", "primary color", "complementary color"]
+  age: "Grade 8"
+  duration: "30 minutes"
+
+- title: "Cold radiation"
+  url: content/demos/demo51/demo51.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo51/B44_LtB03_foto1.jpg
+  topics: ["Thermal radiation", "reflection and absorption", "parabolic mirror", "focal point"]
+  age: "10+"
+  duration: "15-30 minutes"
+
+- title: "A light bulb as hot as the sun?"
+  url: content/demos/demo52/demo52.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo52/demo52_figure1.JPG
+  topics: ["Inverse square law", "radiation power", "solar constant"]
+  age: "From grade 10"
+  duration: "15-30 minutes"
+
+- title: "Captured laser beam"
+  url: content/demos/demo53/demo53.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo53/demo53_figure1.jpg
+  topics: ["Total internal reflection", "fiber optics"]
+  age: "From grade 8"
+  duration: "5 minutes"
+
+- title: "Boiling without heating in a vacuum"
+  url: content/demos/demo54/demo54.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo54/demo54_figure2.JPG
+  topics: ["Air pressure", "pressure-volume relationship", "air pressure-boiling point relationship"]
+  age: "Grade 8-12"
+  duration: "15 minutes"
+
+- title: "Stick on wine glass"
+  url: content/demos/demo55/demo55.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo55/demo55_figure1.jpg
+  topics: ["Forces", "inertia"]
+  age: "12-18"
+  duration: "10 minutes"
+
+- title: "Pulling a spool"
+  url: content/demos/demo56/demo56.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo56/demo56_figure2.jpg
+  topics: ["Mechanics", "pivot point", "torque", "rolling"]
+  age: "Grade 10"
+  duration: "10 minutes"
+
+- title: "Curve ball"
+  url: content/demos/demo57/demo57.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo57/demo57_figure1whole.jpg
+  topics: ["Rolling", "velocity", "Coandă effect", "Newton's third law of motion"]
+  age: "12+"
+  duration: "10 minutes"
+
+- title: "Rotating cubes"
+  url: content/demos/demo58/demo58.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo58/demo58_figure1.JPG
+  topics: ["Angular velocity", "orbital velocity", "centripetal force"]
+  age: "Grade 10 and higher"
+  duration: "10-30 minutes"
+
+- title: "Crookes' radiometer"
+  url: content/demos/demo59/demo59.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo59/demo59_figure1.jpg
+  # The Concepts cell is empty. Topics are taken from the explanation.
+  topics: ["Thermal transpiration", "gas molecules", "temperature differences"]
+  age: "from grade 11"
+  duration: "15-30 minutes"
+
+- title: "Flamecooler"
+  url: content/demos/demo60/demo60.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo60/demo60_figure1.jpg
+  # The Concepts cell is empty. Topics are taken from the explanation.
+  topics: ["Combustion", "heat conduction", "ignition temperature"]
+  age: "from grade 8, extension available for grade 11 and above"
+  duration: "5-10 minutes"
+
+- title: "Trapped candles"
+  url: content/demos/demo61/demo61.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo61/NV14_figuur_1_300dpi.jpg
+  # The Concepts cell is empty. Topics are taken from the explanation.
+  topics: ["Combustion", "oxygen", "density", "convection"]
+  age: "12-14"
+  duration: "5-10 minutes"
+
+- title: "Speed of light in a liquid"
+  url: content/demos/demo62/demo62.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo62/demo62_figure3.jpg
+  topics: ["Speed of light", "LiDar"]
+  age: "15 - 18"
+  duration: "20-30 minutes"
+
+- title: "Condensation heat in infrared"
+  url: content/demos/demo63/demo63.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo63/demo63_figure_2.jpg
+  topics: ["Condensation", "evaporation"]
+  age: "14-18"
+  duration: "10-30 minutes"
+
+- title: "Boiling by cooling"
+  url: content/demos/demo64/demo64.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo64/demo64_figure2.jpg
+  topics: ["Boiling"]
+  age: "Grade 8 and above"
+  duration: "15 minutes"
+
+- title: "Powerful Balloon"
+  url: content/demos/demo65/demo65.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo65/demo65_figure1.jpg
+  # The Concepts cell is empty. Topics are taken from the explanation.
+  topics: ["Buoyancy", "temperature", "pressure", "volume"]
+  age: "14-18"
+  duration: "5-10 minutes"
+
+- title: "Tension in a pendulum"
+  url: content/demos/demo66/demo66.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo66/demo66_figure1.jpg
+  topics: ["Tension", "centripetal force"]
+  age: "14 - 18"
+  duration: "20-30 minutes"
+
+- title: "Colliding balls"
+  url: content/demos/demo67/demo67.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo67/demo67_figure1.jpg
+  topics: ["Heat", "kinetic energy", "energy conversion", "shockwave"]
+  age: "12-14"
+  duration: "5 minutes"
+
+- title: "Colliding with Newton's third law"
+  url: content/demos/demo68/demo68.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo68/demo68_figure1.jpg
+  topics: ["Force", "Newton's third law", "IOLab"]
+  age: "16 - 18"
+  duration: "15-20 minutes"
+
+- title: "Up and down the hill"
+  url: content/demos/demo69/demo69.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo69/demo69_figure1.jpg
+  topics: ["Newton's first law", "acceleration", "IOLab", "mechanics"]
+  age: "16 - 18"
+  duration: "20-30 minutes"
+
+- title: "Cylinder Puzzle"
+  url: content/demos/demo70/demo70.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo70/demo70_figure1.jpg
+  topics: ["Nature of Science"]
+  age: "14 - 18"
+  duration: "15-30 minutes"
+
+- title: "Magic, trick or physics?"
+  url: content/demos/demo71/demo71.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo71/demo71_figure3.jpg
+  topics: ["Nature of Science", "siphon"]
+  age: "14 - 18"
+  duration: "30 minutes"
+
+- title: "Roll and Stop"
+  url: content/demos/demo72/demo72.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo72/demo72_figure1.jpg
+  topics: ["Nature of Science"]
+  age: "14 - 18"
+  duration: "15 - 20 minutes"
+
+- title: "Determination of g"
+  url: content/demos/demo73/demo73.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo73/demo73_figure1.jpg
+  topics: ["Measurement", "accuracy", "gravitational acceleration", "uncertainty"]
+  age: "14 - 18"
+  duration: "20 minutes"
+
+- title: "Shadow of a flame 2"
+  url: content/demos/demo74/demo74.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo74/demo74_fig2.jpg
+  topics: ["Density", "heat", "convection"]
+  age: "13-15y"
+  duration: "5 minutes"
+
+- title: "Cooling metal spheres"
+  url: content/demos/demo75/demo75.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo75/demo75_figure1.jpeg
+  topics: ["Cooling", "specific heat", "FLIR", "IR"]
+  age: "15 - 18"
+  duration: "20-30 minutes"
+
+- title: "A balloon that can do everything"
+  url: content/demos/demo76/demo76.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo76/demo76_figure1.jpg
+  topics: ["Sinking", "hovering", "floating"]
+  age: "Grade 8"
+  duration: "10 min"
+
+- title: "Standing wave with an electric toothbrush"
+  url: content/demos/demo77/demo77.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo77/demo77_figure1.JPG
+  topics: ["Frequency", "standing waves"]
+  age: "17 - 18"
+  duration: "20-40 minutes"
+
+- title: "Rotating balloon"
+  url: content/demos/demo78/demo78.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo78/demo78_figure1.JPG
+  topics: ["Rotation", "centrifugal force"]
+  age: "16 - 18"
+  duration: "10-20 minutes"
+
+- title: "Physics of the panflute"
+  url: content/demos/demo79/demo79.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo79/demo79_figure1.jpg
+  topics: ["Standing waves", "sound", "frequency"]
+  age: "16 - 18"
+  duration: "15-20 minutes"
+
+- title: "Ranking the 'stars'"
+  url: content/demos/demo80/demo80.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo80/demo80_figure1.jpg
+  topics: ["Observing", "luminosity", "stars", "measurement"]
+  age: "15 - 18"
+  duration: "30-40 minutes"
+
+- title: "Singing rod"
+  url: content/demos/demo81/demo81.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo81/demo81_2_figure1.jpg
+  topics: ["Sound", "fundamental frequency", "overtones", "Young's modulus"]
+  age: "14 - 18"
+  duration: "10 minutes"
+
+- title: "Transit of a planet"
+  url: content/demos/demo82/demo82.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo82/demo82_figure1.jpeg
+  topics: ["Transits", "planets", "observation", "exoplanet"]
+  age: "14 - 18"
+  duration: "10 minutes"
+
+- title: "Bouncing ball in a tube"
+  url: content/demos/demo83/demo83.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo83/demo83_figure1.png
+  topics: ["Frequency", "amplitude"]
+  age: "all"
+  duration: "30 minutes"
+
+- title: "Lorentz force on charged particles"
+  url: content/demos/demo84/demo84.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo84/demo84_figure2.jpg
+  topics: ["Lorentz", "Force", "Magnetic field", "charge"]
+  age: "12 - 18"
+  duration: "10 - 15 minutes"
+
+- title: "Slow bulbs"
+  url: content/demos/demo85/demo85.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo85/demo85_figure1.JPG
+  topics: ["Electricity", "PTC", "series circuit", "IR", "FLIR"]
+  age: "12 - 18"
+  duration: "10 - 20 minutes"
+
+- title: "Induction tubes"
+  url: content/demos/demo86/demo86.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo86/demo86_figure1.png
+  topics: ["Induction", "magnets", "Lenz"]
+  age: "14 - 18"
+  duration: "10-20 minutes"
+
+- title: "Fluorescent olive oil"
+  url: content/demos/demo87/demo87.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo87/demo87_figure1.jpg
+  topics: ["Quantum", "luminescence", "fluorescence"]
+  age: "12 - 18"
+  duration: "15 minutes"
+
+- title: "Cloud formation"
+  url: content/demos/demo88/demo88.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo88/demo88_figure1.jpg
+  topics: ["Clouds", "evaporation", "condensation"]
+  age: "12 - 18"
+  duration: "10 minutes"
+
+- title: "Optics with LEDs"
+  url: content/demos/demo89/demo89.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo89/demo89_figure3.jpg
+  topics: ["LEDs", "Optics"]
+  age: "14 - 18"
+  duration: "10 to 15 minutes"
+
+- title: "Spinning circles in a wine glass"
+  url: content/demos/demo90/demo90.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo90/demo90_figure1.jpg
+  topics: ["Normal force", "centripetal force"]
+  age: "14 - 18"
+  duration: "10 minutes"
+
+- title: "Mysterious fountain"
+  url: content/demos/demo91/demo91.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo91/demo91_figure1.jpg
+  topics: ["Siphon", "gravitational energy", "conservation of energy"]
+  age: "12+"
+  duration: "10-15 minutes"
+
+- title: "On a roll"
+  url: content/demos/demo92/demo92.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo92/demo92_figure1.jpg
+  topics: ["potential and kinetic energy", "moment of inertia", "translational energy"]
+  age: "Grade 10"
+  duration: "30-50 minutes"
+
+- title: "DNA"
+  url: content/demos/demo93/demo93.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo93/demo93_figure4.jpg
+  topics: ["Diffraction", "interference", "DNA-structure"]
+  age: "Grade 11 & 12"
+  duration: "10 minutes"
+
+- title: "High voltage"
+  url: content/demos/demo94/demo94.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo94/demo94_figure2.jpg
+  topics: ["Transformer", "electrical power", "voltage division", "replacement resistance"]
+  age: "Grade 10 and up"
+  duration: "30-50 minutes"
+
+- title: "Gauss' rifle"
+  url: content/demos/demo95/demo95.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo95/demo95_figure1.jpg
+  topics: ["magnetic field", "potential well", "energy conservation", "Lenz's law"]
+  age: "Grade 9"
+  duration: "10 minutes"
+
+- title: "Falling spring"
+  url: content/demos/demo96/demo96.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo96/demo96_figure4.jpg
+  topics: ["Force", "gravity", "acceleration"]
+  age: "Grade 11"
+  duration: "15 minutes"
+
+- title: "Radioactive decay - A simulation"
+  url: content/demos/demo97/demo97.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo97/demo97_figure1.jpg
+  topics: ["radiation", "radioactive decay", "half-life"]
+  age: "Grade 11 and above"
+  duration: "one hour"
+
+- title: "Implosion"
+  url: content/demos/demo98/demo98.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo98/demo98_figure2.JPG
+  topics: ["Pressure", "vapour pressure", "forces"]
+  age: "From grade 8 onwards"
+  duration: "15 minutes"
+
+- title: "Black and white"
+  url: content/demos/demo99/demo99.md
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo99/demo99_figure1.jpeg
+  topics: ["Heat", "radiation", "absorption"]
+  age: "Lower & Upper secondary"
+  duration: "15 - 30 minutes"

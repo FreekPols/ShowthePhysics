@@ -13,7 +13,7 @@ subtitle: "Sustain constant speed with Newton’s first law"
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 15-45 minutes |
-| Age group | 25 - 16 |
+| Age group | 12 - 16 |
 | Concepts | Force, speed, acceleration, Newton’s first laws |
 
 

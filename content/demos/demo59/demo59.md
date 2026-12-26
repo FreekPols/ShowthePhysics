@@ -12,7 +12,7 @@ subtitle: "Not colliding photons but ... crawling gas molecules"
 | Author | Kirsten Stadermann |
 | Time |15-30 minutes  |
 | Age group | from grade 11 |
-| Concepts |  |
+| Concepts | NOS; Radiometry |
 
 
 

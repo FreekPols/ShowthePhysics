@@ -72,7 +72,7 @@ function session() {
     busy=true; refresh();
     try {
       for (const cell of one?[one]:[...cells].sort((a,b)=>a.index-b.index)) {
-        cell.status.textContent=worker?'Bezig…':'Python laden…';
+        cell.status.textContent=worker?'Bezig…':'Loading Python…';
         let result;
         try { result=await execute(cell.input.value); }
         catch(e) { result={error:String(e)}; }
