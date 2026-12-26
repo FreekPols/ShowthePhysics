@@ -1,5 +1,5 @@
 # Use this workflow to make use of the central workflows from https://freekpols.github.io/JB-workflows/.github/workflows/
-:name: Deploy
+name: Deploy
 
 on:
   push:
