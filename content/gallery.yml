@@ -2,7 +2,7 @@
 
 - title: "Introducing a particle model to explain the coloring of eggs"
   url: ./demos/demo01/demo01.md
-  thumbnail: ./demos/demo01/demo01_figure3.JPG
+  thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo01/demo01_figure3.JPG
   topics: ["Particle model", "membranes"]
   age: "12-14"
   duration: "30 + 30 + 30 min"
@@ -12,7 +12,7 @@
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo02/demo02_figure2.JPG
   topics: ["Heat of vaporization and condensation", "specific heat"]
   age: "14 - 18"
-  duration: "10 - 15 minutes, more if student computation work is integrated in the demo"
+  duration: "10 - 15 minutes"
 
 - title: "Light in darkness"
   url: ./demos/demo03/demo03.md
@@ -110,7 +110,7 @@
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo16/demo16_figure1.jpg
   topics: ["Newton's first, second and third law", "constant velocity", "Lenz"]
   age: "16+"
-  duration: "10-15 minutes, extendable"
+  duration: "10-15 minutes"
 
 - title: "Who dares?"
   url: ./demos/demo17/demo17.md
