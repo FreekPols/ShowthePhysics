@@ -11,8 +11,8 @@ subtitle: A surprisingly revealing measurement
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 5-10 minutes |
-| Age group |  |
-| Concepts | 14-18 |
+| Age group | 14-18  |
+| Concepts | |
 
 
 (demo65_subsec_introduction)=

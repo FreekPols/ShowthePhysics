@@ -6,14 +6,14 @@ authors:
 # Introduction
 Physics demonstrations are fascinating, inspiring, and educational - they truly deserve to be spotlighted in our classrooms. However, they also require a significant investment of time. Gathering and coordinating materials, setting up components in such a way that the focus is on the key aspects, preparing the presentation—these are just the starting point. Engaging students and involving them deeply, sparking curiosity, building suspense, to ultimately unveil the phenomenon. All this effort is meant to ensure that your audience will never forget your demonstration! And, finally, all the cleaning up... _Should you even bother doing demonstrations?_ **ABSOLUTELY!!!** But when you do, do it right! Make it memorable and impactful, turning a simple lesson into an unforgettable learning experience. 
 
+````{margin}
 ```{figure} ../demos/demo12/demo12_figure2.jpg
----
-width: 100%
-figclass: margin
+:width: 100%
 :alt: a teacher balancing a stick on his finger
----
+
 A teacher demonstrating [stability](#demo12)
 ```
+````
 
 Where most books on physics demonstrations describe the experiments only, we provide thoughtful approaches and elaborate what is known about the pedagogy of demonstrations.
 

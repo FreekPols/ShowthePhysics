@@ -46,13 +46,14 @@ Set up the apparatus as shown in @demo64_figure1.
 3. Secure the clamp. Turn off the burner. Seal the flask with the stopper and thermometer. Have a student read the temperature, which will be around 98 to 100°C.
 4. Invert the flask and hold it under a cold water tap or pour cold water over it from a beaker as shown in @demo64_figure2
 
+````{margin}
 ```{figure} demo64_figure1.JPG
 :width: 90%
-figclass: margin
 :name: demo64_figure1
----
+
 The setup for this demonstration
 ```
+````
 
 5. Emphasize the surprise of boiling after cooling it by pouring cold water over the flask. *What is happening here?* Bubbles throughout the liquid, looks like the water is boiling! *How can that be when we just cooled the flask with cold water! And what temperature do we measure?*
 6. Observe and have a student read the temperature again. 

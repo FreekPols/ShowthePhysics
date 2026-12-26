@@ -12,6 +12,7 @@ jupyter:
     name: python3
 authors:
   - Freek Pols
+title: Determination of g
 subtitle: But with precision!
 ---
 

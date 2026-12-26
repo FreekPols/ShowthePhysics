@@ -9,14 +9,14 @@ This book presents a selection of the 99 best, most beautiful physics demonstrat
 
 Where most physics demonstration books cover a large range of demonstrations, we included  strategies to make the most of these - making the demonstrations both magical and educational! Moreover, we included videos and opportunities to live code and use python simulations without the need for any software installation. For the second edition of this book, we switched to Jupyter Book 2, included a set of 200+ _pocketdemos_, updated references, included new videos, pictures and tools.
 
+````{margin}
 ```{figure} Figures/olivelaser.jpg
----
-figclass: margin
-width: 100%
+:width: 100%
 :alt: three cans with olive oil and a green laser that turns red in the middle can.
----
+
 One of the updated demonstrations: [Fluorescent olive oil](../demos/demo87/demo87.md)
 ```
+````
 
 The demonstrations are structured using the four categories:
 * Demonstrations on nature of science
