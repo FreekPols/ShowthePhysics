@@ -1,6 +1,7 @@
 ---
 authors:
-  - Paul Hupkens and Ed van den Berg
+  - Paul Hupkens 
+  - Ed van den Berg
 ---
 (demo54)=
 # Boiling without heating in a vacuum

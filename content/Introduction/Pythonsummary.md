@@ -24,7 +24,7 @@ We use some libraries with inbuilt functions which makes our script easier to co
 ## Save and process data
 We can 'store' data in an array. Each of the values in that array can be processed, plotted, printed and so on. In the example below we have an array named $a$. Some values are stored. We print these values, change one of them and print again the values.
 
-```{pyodide}
+```{code-cell} python
 import numpy as np
 
 a = np.array([0.0, 1.0, 1.2, 0.8, 0.5]) #making an array with some values.
@@ -38,7 +38,7 @@ As shown above, to print values, we use the `print` command.
 
 With an array filled with data, we can do some statistic calculations:
 
-```{pyodide}
+```{code-cell} python
 #Calculating:
 a_mean = np.mean(a)                                    #the mean value of  a
 a_std = np.std(a,ddof=1)                               #the standard deviation of a 
@@ -56,7 +56,7 @@ print("Standard error of $a$ is: ", round(a_unc,1))      #printing the standard 
 ## Functions
 You often use a piece of code several times. Sometimes with different values. If that happens, it is useful to write a function yourself. You must define a **function** and it is given a specific name. After the function name you specify the input variables. The variables inside the function are only temporarily stored inside the function temp_var and therefore cannot be used outside the function. This is called a local variable.
 
-```{pyodide}
+```{code-cell} python
 def sum_function(i1, i2):    #this sum_function requires two input variables
     temp_var = i1 + i2       #these input variables are added together and stored in a temporary variable
     return  temp_var         #that stored value is returned.
@@ -68,7 +68,7 @@ print(x)                     #and prints 8
 
 Now try it yourselves using a product function...
 
-```{pyodide}
+```{code-cell} python
 def prod_function(i1, i2): #this prod_function requires two input variables and returns the product of the two values
 ```
 
@@ -82,7 +82,7 @@ Often we want a visual representation of our data. In Python we can easily plot 
 
 A histogram shows how often a value or a certain range occurs in a data set.
 
-```{pyodide}
+```{code-cell} python
 import matplotlib.pyplot as plt #Importing the matplotlib library
 
 # Making a data set with a normal distribution
@@ -101,7 +101,7 @@ plt.show()                                                 #Showing the plot
 
 Measurements in a dataset can be displayed in a scatter plot. Only the points are plotted (black in color here `k.`) and no line is drawn between the points. Below is an example of how a scatter plot can be made. 
 
-```{pyodide}
+```{code-cell} python
 import matplotlib.pyplot as plt
 x = [1, 2, 3, 4, 5]
 y = [1.1, 4.3, 9.2, 16.1, 25.1]
@@ -129,7 +129,7 @@ The `curve_fit` returns two variables, the values and covariance. The variable v
 
 covariance is a 2d array containing the covariance of the fitted parameters. The values ​​on the diagonal indicate the variation of the fitted parameters. The standard error of the function with fitted parameters can be calculated as follows: `np.sqrt(np.diag(covariance))`. (Note! This is only a crash course Python. More information on data-analysis, measurement uncertainties and Python can be easily found on the web).
 
-```{pyodide}
+```{code-cell} python
 from pyodide_js import loadPackage
 
 await loadPackage("scipy")
@@ -142,7 +142,7 @@ def fit_function(x,a,b):
 values, covariance = curve_fit(fit_function, x, y)
 ```
 
-```{pyodide}
+```{code-cell} python
 x_test = np.linspace(0.8*min(x),1.2*max(x),1000) #creating a test array for the x-values
 y_fit = fit_function(x_test,values[0],values[1]) #calculating the y-values for the test array
 

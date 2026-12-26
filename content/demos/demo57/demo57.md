@@ -7,16 +7,12 @@ subtitle: "Coandă Effect"
 (demo57)=
 # Curve ball
 
-
-
 |  |  |
 | --- | --- |
 | Author | Ineke Frederik |
 | Time | 10 minutes |
 | Age group | 12+ |
 | Concepts | Rolling, velocity, Coandă effect, Newton's third law of motion |
-
-
 
 ```{iframe} https://www.youtube.com/embed/X1OT1r2HBnk?si=_eyVipInriH2_2q9
 ```
@@ -29,22 +25,28 @@ You can demonstrate the important concept of a curve ball in sports using simple
 :width: 100%
 :align:  center
 :name: demo57_fig1
----
+
 A paper tube rolls down a slope.
 ```
 
 (demo57_subsec_equipment)=
 ## Equipment
+````{grid} 2
+```{grid-item}
 * A small plank
 * A ball or marble
 * A rolled-up sheet of A4 paper
 * A cardboard tube pierced at 2/3 of its length with some skewers
 * A light ball that fits loosely inside the tube
+```
+```{grid-item}
 * A large space (a gym or hallway works well)
 * For the Coandă effect demonstration: 
     * A faucet
     * A table tennis ball on a string
     * A spoon
+```
+```` 
 
 (demo57_subsec_preparation)=
 ## Preparation
@@ -77,7 +79,7 @@ The observed phenomena can be explained by the Coandă effect {cite}`Veld2009`. 
 :width: 100%
 :align:  center
 :name: demo57_fig2
----
+
 The Coandă effect explained using a wat jet.\
 *Left:* The water jet bends towards the convex surface.\
 *Right:* A ping pong ball is pulled into the water jet.
@@ -89,7 +91,7 @@ The rolled-up A4 paper tube rolls down the plank. It leaves the plank with both 
 :width: 50%
 :align: center
 :name: demo57_fig3
----
+
 The paper rotates counterclockwise in its fall, causing the effect to move downwards and to the right.
 ```
 

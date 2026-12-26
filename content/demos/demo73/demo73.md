@@ -10,15 +10,14 @@ jupyter:
     display_name: Python 3 (ipykernel)
     language: python
     name: python3
+authors:
+  - Freek Pols
+subtitle: But with precision!
 ---
 
-<!-- #region -->
+
 (demo73)=
 # Determination of g
-<span style="font-size: 25px; color: gray;">But with precision!</span>
-
-
-
 
 |  |  |
 | --- | --- |
@@ -28,14 +27,14 @@ jupyter:
 | Concepts | Measurement, accuracy, gravitational acceleration, uncertainty |
 
 
-
+````{margin}
 ```{figure} demo73_figure1.jpg
 :width: 40%
 :align:  center
-figclass: margin
----
+
 The hammer is suspended at a great height with a string attached to a balloon.
 ```
+```` 
 
 (demo73_subsec_introduction)=
 ## Introduction
@@ -44,14 +43,20 @@ In many ways you can experimentally determine the acceleration due to gravity. B
 
 (demo73_subsec_equipment)=
 ## Equipment
+````{grid} 2
+```{grid-item}
 * Fully inflated balloon
 * Hammer
 * Phone with phyphox app
 * String
 * Wooden plank
+```
+```{grid-item}
 * Framework for the setup
 * Needle
 * Measuring tape
+```
+```` 
 
 (demo73_subsec_preparation)=
 ## Preparation
@@ -93,7 +98,6 @@ The uncertainty is always given with only one significant figure. The final answ
 ## Follow-up
 A nice follow-up is to have students work with one of the various methods to determine g (e.g. with a pendulum, ball with magnetic switch, Ehrlig's drop method, acceleration along a slope with an air-cushioned track) and present the method (with its pros and cons). The University of Aachen has a [video demonstrating this experiment](https://youtu.be/zRGh9_a1J7s).
 
-<!-- #endregion -->
 
 ```{code-cell} python 
 # Import libraries

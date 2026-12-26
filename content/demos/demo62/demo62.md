@@ -10,6 +10,8 @@ jupyter:
     display_name: Python 3 (ipykernel)
     language: python
     name: python3
+authors:
+  - Norbert van Veen
 ---
 
 (demo62)=
@@ -191,6 +193,3 @@ plt.show()
 print('The speed of light in water is:',round(var[0]*1e-8,1),'+/-',round(np.sqrt(cov[0,0])*1e-8,1),'*10^8 m/s')
 ```
 
-```{code-cell} python 
-
-```

@@ -10,13 +10,14 @@ jupyter:
     display_name: Python 3 (ipykernel)
     language: python
     name: python3
+
+authors:
+  - Freek Pols
+subtitle: Determination of the speed of sound
 ---
 
 (demo79)=
 # Physics of the panflute
-<span style="font-size: 25px; color: gray;">Determination of the speed of sound</span>
-
-
 
 |  |  |
 | --- | --- |

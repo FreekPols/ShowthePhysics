@@ -10,12 +10,12 @@ jupyter:
     display_name: Python 3 (ipykernel)
     language: python
     name: python3
+authors:
+  - Karel Langendonck
 ---
 
 (demo77)=
 # Standing wave with an electric toothbrush
-
-
 
 |  |  |
 | --- | --- |

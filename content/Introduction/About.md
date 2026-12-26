@@ -79,13 +79,13 @@ In this online book you will find Python coding cells that you can run in your b
 
 Even on this page we have made a code-cell that you can run and play with. 
 
-```{pyodide}
+```{code-cell} python
 print('Hello World')
 ```
 
 Some contain more advanced code, we try to keep it as simple as possible. Below we have executable code. Its output is a plot. You can run the cell, see the output, and alter anything inside to see how it functions...
 
-```{pyodide}
+```{code-cell} python
 # import libraries
 import numpy as np
 import matplotlib.pyplot as plt

@@ -5,16 +5,12 @@ authors:
 (demo63)=
 # Condensation heat in infrared
 
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10-30 minutes |
 | Age group | 14-18 |
 | Concepts | Condensation, evaporation |
-
-
 
 (demo63_subsec_introduction)=
 ## Introduction
@@ -23,7 +19,8 @@ In this demonstration, you make a nanoscale process visible in a simple way. Due
 ```{figure} demo63_figure1.png
 :width: 70%
 :align:  center
----
+:name: demo63_fig1
+
 Setup for this experiment: FLIR C5 camera connected to a computer. Clamped in a stand clamp perpendicular to the dish under the paper.
 ```
 (demo63_subsec_materials-needed)=
@@ -45,7 +42,7 @@ Setup for this experiment: FLIR C5 camera connected to a computer. Clamped in a 
 :width: 100%
 :align:  center
 :name: demo63_fig2
----
+
 *a.* The surface of the paper on which water has condensed is clearly visible. At the edge of the paper, you see two water droplets where the water evaporates and causes a lower temperature.\
 *b.* Cooling of the paper due to evaporation.
 ```

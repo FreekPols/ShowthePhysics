@@ -5,15 +5,12 @@ authors:
 (demo51)=
 # Cold radiation
 
-
-
 |  |  |
 | --- | --- |
 | Author | Leo te Brinke |
 | Time | 15-30 minutes |
 | Age group | 10+ |
 | Concepts | Thermal radiation, reflection and absorption, parabolic mirror, focal point |
-
 
 
 (demo51_subsec_introduction)=

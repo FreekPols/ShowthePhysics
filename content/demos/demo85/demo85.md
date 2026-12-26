@@ -11,6 +11,8 @@ jupyter:
     language: python
     name: python3
 
+authors:
+  - Wouter Spaan
 subtitle: PTC behavior of filament made visible
 ---
 

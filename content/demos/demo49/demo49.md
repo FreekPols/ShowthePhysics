@@ -5,16 +5,12 @@ authors:
 (demo49)=
 # Hot spots in the microwave
 
-
-
 |  |  |
 | --- | --- |
 | Author | Wouter Spaan |
 | Time | 5 minutes |
 | Age group | Grades 10-12 |
 | Concepts | Standing waves, nodes, antinodes, microwaves, electromagnetic radiation |
-
-
 
 (demo49_subsec_introduction)=
 ## Introduction

@@ -7,17 +7,12 @@ subtitle: Conversion of kinetic energy to heat
 (demo67)=
 # Colliding balls
 
-
-
-
 |  |  |
 | --- | --- |
 | Author | Jelmer van Diepen |
 | Time | 5 minutes |
 | Age group | 12-14 |
 | Concepts | Heat, kinetic energy, energy conversion, shockwave |
-
-
 
 (demo67_subsec_introduction)=
 ## Introduction

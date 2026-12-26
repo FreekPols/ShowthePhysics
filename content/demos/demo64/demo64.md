@@ -5,16 +5,12 @@ authors:
 (demo64)=
 # Boiling by cooling
 
-
-
 |  |  |
 | --- | --- |
 | Author | Ed van den Berg |
 | Time | 15 minutes |
 | Age group | Grade 8 and above |
 | Concepts | Boiling |
-
-
 
 (demo64_subsec_introduction)=
 ## Introduction
@@ -24,7 +20,7 @@ You usually boil water by heating it. However, with this demonstration, you will
 :width: 40%
 :align:  center
 :name: demo64_figure2
----
+
 The setup after flipping the flask upside down and pouring cold water on it.
 ```
 

@@ -1,11 +1,10 @@
 ---
 authors:
-  - Freek Pols & Maarten van Woerkom
+  - Freek Pols 
+  - Maarten van Woerkom
 ---
 (demo50)=
 # Strange shadows
-
-
 
 |  |  |
 | --- | --- |

@@ -79,7 +79,7 @@ $$\Rightarrow  F_{\mathrm{boys on rope}} = \frac{-F_{\mathrm{lady on rope}}}{2·
 Angle $\theta$ is the angle between rope and the horizontal and is very small, thus the vertical component of the force of the boys is very small. Therefore, minimal force is needed to bend the rope downwards. 
 
 
-```{pyodide}
+```{code-cell} python
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle

@@ -5,15 +5,12 @@ authors:
 (demo56)=
 # Pulling a spool
 
-
-
 |  |  |
 | --- | --- |
 | Author | Ineke Frederik |
 | Time | 10 minutes |
 | Age group | Grade 10 |
 | Concepts | Mechanics, pivot point, torque, rolling |
-
 
 
 ```{figure} demo56_figure5.png
@@ -28,7 +25,7 @@ Wires are wound on a spool, cables on a reel. If you need a small piece of cable
 ```{figure} demo56_figure1.JPG
 :width: 50%
 :align: center
----
+
 Cables on a reel.
 ```
 
@@ -42,24 +39,27 @@ Cables on a reel.
 ## Preparation
 None
 
+````{margin}
 ```{figure} demo56_figure2.jpg
 :width: 50%
 :align: center
-class: margin
----
+
 Large wire spool. Which way will it roll?   
 ```
+```` 
 
 (demo56_subsec_procedure)=
 ## Procedure
 1. If the wire spool is on a rod, it simply rotates when you pull the wire. But now place the spool on the ground. Which way does it move when you pull the wire?
 2. Hold one end of the wire in your fingers; keep the wire horizontal. 
-    <iframe src="https://tudelft.h5p.com/content/1292318675152841697/embed" width="1088" height="350" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay *; geolocation *; microphone *; camera *; midi *; encrypted-media *" aria-label="Demo 56 Q1"></iframe><script src="https://tudelft.h5p.com/js/h5p-resizer.js" charset="UTF-8"></script>
+    ```{iframe} https://tudelft.h5p.com/content/1292318675152841697/embed
+    ```
 3. Ask the students to discuss with their neighbor. They explain their choice to each other and why they chose their answer (*Explain*). Do they agree? Collect the answers.
 4. Perform the demonstration (*Observe*).
 5. Did the predictions come true? Why or why not? (*Explain*)
 6. Hold one end of the wire in your fingers and ensure the wire is now vertical. 
-    <iframe src="https://tudelft.h5p.com/content/1292318679332342557/embed" aria-label="Clone of Demo 56 Q2" width="1088" height="637" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay *; geolocation *; microphone *; camera *; midi *; encrypted-media *"></iframe><script src="https://tudelft.h5p.com/js/h5p-resizer.js" charset="UTF-8"></script>
+    ```{iframe} https://tudelft.h5p.com/content/1292318679332342557/embed
+    ```
 7. Ask the students to discuss with their neighbor again. They explain their choice to each other (*Explain*). Collect the answers again.
 8. Perform the demonstration again (*Observe*).
 9. Did the predictions come true? Why or why not? (*Explain*)
@@ -69,7 +69,7 @@ Large wire spool. Which way will it roll?
 :width: 80%
 :align:  center
 :name: demo56_cc
----
+
 A concept cartoon may help students to make their thoughts explicit.
 ```
 
@@ -83,7 +83,7 @@ For a simple explanation of the movement direction, look at the torque that the 
 :width: 70%
 :align:  center
 :name: fig:schematic
----
+
 Schematic of the wire spool. The critical angle can be found when the line of the pulling force coincides with point P where the spool makes contact with the table.
 ```
 

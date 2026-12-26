@@ -5,8 +5,6 @@ authors:
 (demo66)=
 # Tension in a pendulum
 
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
@@ -15,12 +13,11 @@ authors:
 | Concepts | Tension, centripetal force |
 
 
-
 ```{figure} demo66_figure1.jpg
 :width: 50%
 :align: center
 :name: demo66_fig1
----
+
 The setup with a ball attached to the force sensor.
 ```
 

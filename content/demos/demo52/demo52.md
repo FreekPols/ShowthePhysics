@@ -5,16 +5,12 @@ authors:
 (demo52)=
 # A light bulb as hot as the sun?
 
-
-
 |  |  |
 | --- | --- |
 | Author | Wim Sonneveld |
 | Time | 15-30 minutes |
 | Age group | From grade 10 |
 | Concepts | Inverse square law, radiation power, solar constant |
-
-
 
 (demo52_subsec_introduction)=
 ## Introduction
@@ -23,7 +19,7 @@ The power emitted by the sun can be reasonably well determined using a regular 1
 ```{figure} demo52_figure1.JPG
 :width: 70%
 :align:  center
----
+
 Feel with your hand at what distance the 100W lamp appears as hot as the sun.
 ```
 

@@ -225,7 +225,7 @@ One option is to show graphs 1-4 and present the following questions to the clas
 * Choose a graph yourself and determine the relationship between period $T$ and length $L$ from it.
 * If you have chosen your graph wisely in question 2, how did you make your choice?
 
-```{pyodide} 
+```{code-cell} python 
 :tags: [hide-input, thebe-init]
 
 import numpy as np
