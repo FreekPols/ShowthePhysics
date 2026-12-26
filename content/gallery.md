@@ -13,4 +13,5 @@ Search 99 demonstrations by title, topic, age group or duration.
 :tag-fields: topics, age, duration
 :search:
 :limit: 0
+:grid-columns: 3
 :::

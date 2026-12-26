@@ -32,8 +32,7 @@
   url: content/demos/demo05/demo05.md
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo05/demo05_figure2.jpg
   topics: ["Force", "speed", "acceleration", "Newton’s first laws"]
-  # The source table says "25 - 16". Check the intended age range with the author.
-  age: "25 - 16"
+  age: "12 - 16"
   duration: "15-45 minutes"
 
 - title: "Spectacular spectrum"
@@ -410,24 +409,21 @@
 - title: "Crookes' radiometer"
   url: content/demos/demo59/demo59.md
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo59/demo59_figure1.jpg
-  # The Concepts cell is empty. Topics are taken from the explanation.
-  topics: ["Thermal transpiration", "gas molecules", "temperature differences"]
+  topics: ["NOS", "Radiometry"]
   age: "from grade 11"
   duration: "15-30 minutes"
 
 - title: "Flamecooler"
   url: content/demos/demo60/demo60.md
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo60/demo60_figure1.jpg
-  # The Concepts cell is empty. Topics are taken from the explanation.
-  topics: ["Combustion", "heat conduction", "ignition temperature"]
+  topics: ["Inquiry", "Heat", "Conduction"]
   age: "from grade 8, extension available for grade 11 and above"
   duration: "5-10 minutes"
 
 - title: "Trapped candles"
   url: content/demos/demo61/demo61.md
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo61/NV14_figuur_1_300dpi.jpg
-  # The Concepts cell is empty. Topics are taken from the explanation.
-  topics: ["Combustion", "oxygen", "density", "convection"]
+  topics: ["Inquiry", "Heat"]
   age: "12-14"
   duration: "5-10 minutes"
 
@@ -455,8 +451,7 @@
 - title: "Powerful Balloon"
   url: content/demos/demo65/demo65.md
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo65/demo65_figure1.jpg
-  # The Concepts cell is empty. Topics are taken from the explanation.
-  topics: ["Buoyancy", "temperature", "pressure", "volume"]
+  topics: ["Pressure", "Thermodynamics"]
   age: "14-18"
   duration: "5-10 minutes"
 
