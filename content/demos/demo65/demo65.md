@@ -7,20 +7,12 @@ subtitle: A surprisingly revealing measurement
 (demo65)=
 # Powerful Balloon 
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5-10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">14-18</td>
-    </tr>
-</table>
+|  |  |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 5-10 minutes |
+| Age group |  |
+| Concepts | 14-18 |
 
 
 (demo65_subsec_introduction)=
@@ -30,7 +22,7 @@ All students have blown up a balloon at some point in their lives, but they usua
 ```{figure} demo65_figure1.jpg
 :width: 75%
 :align:  center
----
+
 The balloon on the electronic scale connected to the computer. This way, you can display a graph with the value indicated by the scale.
 ```
 
@@ -58,7 +50,7 @@ Turn the scale on with the stand for the balloon on it. Set the scale to 0.00 g 
 ```{figure} demo65_figure2.jpg
 :width: 100%
 :align:  center
----
+
 Change in mass due to cooling of the balloon.
 ```
 
@@ -81,11 +73,11 @@ The effect is most noticeable just after inflating. After a few minutes, the equ
 
 (demo65_subsec_follow-up)=
 ## Follow-up
-There are more demonstrations available, for instance [Rotating Balloon](../demo78/demo78.md), [A Balloon that Can Do Everything](../demo76/demo76.md) and [Air is not nothing: weighing air](../demo30/demo30.md).
+There are more demonstrations available, for instance [Rotating Balloon](#demo78), [A Balloon that Can Do Everything](#demo76) and [Air is not nothing: weighing air](#demo30).
 
-```{tip}
+````{tip}
 It is interesting to know (and show) when the pressure inside the balloon is maximal. Surprisingly it is when the balloon is very small. This can be observed by filling the balloon which is hardest when it is empty, or by releasing it with sound. The pitch is highest at the last part, when the balloon is almost empty.
 
 ```{iframe} https://www.youtube.com/embed/McMa_XNx0fw?si=jCvbaPsF5YjwDFCN
 ```
-```
+````

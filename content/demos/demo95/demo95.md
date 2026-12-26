@@ -1,11 +1,10 @@
 ---
 authors:
-  - Ineke Frederik & Maarten van Woerkom
+  - Ineke Frederik 
+  - Maarten van Woerkom
 ---
 (demo95)=
 # Gauss' rifle
-
-
 
 |  |  |
 | --- | --- |
@@ -13,8 +12,6 @@ authors:
 | Time | 10 minutes |
 | Age group | Grade 9 |
 | Concepts | magnetic field, potential well, energy conservation, Lenz's law |
-
-
 
 ```{iframe} https://www.youtube.com/embed/eDrtZ4TBE9k?si=MK_jp_gyosU5suBc
 ```
@@ -39,7 +36,8 @@ Place three steel balls on the gutter.
 :width: 80%
 :align:  center
 :alt: three balls aligned, one rolling towards the row of balls.
----
+:name: demo95_fig1
+
 A steel ball rolls down a row of balls; one of them is a magnetic ball
 ```
 
@@ -67,7 +65,9 @@ Ball **A** rolls against **B**, **A** comes to a halt, **B** takes over speed an
 :width: 50%
 :align: center
 :alt: a schematic of the energy of the balls
----
+:name: demo95_fig2
+
+A schematic of the energy of the balls
 ```
 
 On a rail, there are three balls and a magnet M. That magnet attracts the blue ball firmly, because the blue ball is close to the magnet. Ball **B** is less strongly attracted, because it lies further away from the magnet.
@@ -82,7 +82,9 @@ If you give ball **A** a push, it rolls towards M. It is attracted considerably,
 :width: 50%
 :align: center
 :alt: a schematic of the energy
----
+:name: demo95_fig3
+
+Some caption
 ```
 
 (demo95_subsec_follow-up)=

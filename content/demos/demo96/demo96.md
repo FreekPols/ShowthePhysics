@@ -5,15 +5,12 @@ authors:
 (demo96)=
 # Falling spring
 
-
-
 |  |  |
 | --- | --- |
 | Author | Maarten van Woerkom |
 | Time | 15 minutes |
 | Age group | Grade 11 |
 | Concepts | Force, gravity, acceleration |
-
 
 
 ```{iframe} https://www.youtube.com/embed/vo9KLge8HAE?si=rjTc7p98o1h6ittM
@@ -46,7 +43,7 @@ After discussing, offer the following four possibilities.
 ```
 +++
 
-+++{"raw-typst"}
++++{"raw:typst"}
 ```{admonition} Question
 After releasing the spring, the bottom of the spring will:<br>
 A.	immediately fall down as well.<br>
@@ -60,6 +57,7 @@ D.	do something different than the above.
 :width: 50%
 :align: center
 :alt: time lapse of the spring where one can see that the bottom of the spring stays at rest
+:name: demo96_fig4
 
 Time-lapse of the drop of a slinky.
 ```

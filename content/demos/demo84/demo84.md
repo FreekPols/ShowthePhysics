@@ -5,8 +5,6 @@ authors:
 (demo84)=
 # Lorentz force on charged particles
 
-
-
 |  |  |
 | --- | --- |
 | Author | Wouter Spaan |
@@ -14,14 +12,12 @@ authors:
 | Age group | 12 - 18 |
 | Concepts | Lorentz, Force, Magnetic field, charge |
 
-
-
 ```{iframe} https://www.youtube.com/embed/QgCxSk_qRM4?si=CUNkOnCx0E6snkVy
 ```
 
 (demo84_subsec_introduction)=
 ## Introduction
-The Lorentz force on charged particles is more abstract and difficult to visualize than the Lorentz force on a current-carrying wire. In this demonstration, the Lorentz force on ions in a solution is made visible. The Lorentz force is already known, so students can engage in robust [thinking-back-and-forth](../../Pedagogy/BackAndForthThinking.md) in this situation.
+The Lorentz force on charged particles is more abstract and difficult to visualize than the Lorentz force on a current-carrying wire. In this demonstration, the Lorentz force on ions in a solution is made visible. The Lorentz force is already known, so students can engage in robust [thinking-back-and-forth](#backandforththinking.md) in this situation.
 
 (demo84_subsec_equipment)=
 ## Equipment
@@ -40,7 +36,7 @@ Set up the arrangement without the dye (see @demo84_fig1) and let it rest for ov
 :width: 80%
 :align:  center 
 :name: demo84_fig1
----
+
 Setup with a salt solution in an aquarium tank with two electrodes connected to a DC power source. Two disk magnets are placed under the aquarium. The dye is located directly above the magnets. No current is flowing yet.
 ```
 
@@ -56,7 +52,7 @@ Answering this question requires a lot of thinking-back-and-forth. You perceive 
 :width: 50%
 :align: center 
 :name: demo84_fig2
----
+
 The situation immediately after the current has been switched on for about one second. A force perpendicular to the direction of the current is generated above the magnets, causing a vortex. The magnets have become visible.
 ```
 
@@ -72,6 +68,7 @@ To assess students' understanding you can provide a sketch of the result and ask
 ```{figure} demo84_figure3.png
 :width: 50%
 :align: center 
----
-Force diagram for a positive and a negative ion for the upper magnet from @demo84_fig1 and {numref}`{number} <demo84_fig1. The sequence of reasoning is: direction of $F_L$ is observed, direction of $v$ follows from potential direction, direction of $I$ follows from $v$ and particle charge, combining and applying left hand rule gives direction of $B$ (upward out of the water).
+:name: demo84_fig3
+
+Force diagram for a positive and a negative ion for the upper magnet from @demo84_fig1. The sequence of reasoning is: direction of $F_L$ is observed, direction of $v$ follows from potential direction, direction of $I$ follows from $v$ and particle charge, combining and applying left hand rule gives direction of $B$ (upward out of the water).
 ```

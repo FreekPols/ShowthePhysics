@@ -5,8 +5,6 @@ authors:
 (demo94)=
 # High voltage
 
-
-
 |  |  |
 | --- | --- |
 | Author | Leo te Brinke |
@@ -15,12 +13,12 @@ authors:
 | Concepts | Transformer, electrical power, voltage division, replacement resistance |
 
 
-
 ```{figure} demo94_figure1.jpg
 :width: 80%
 :align:  center
 :alt: the setup with a voltage source. Light bulb is off.
----
+:name: demo94_fig1
+
 No light without transformer
 ```
 
@@ -40,7 +38,7 @@ Know that this demonstration is carried out in the Netherlands (230V, DC)!
 * AC power supply (0-30 V)
 * AC current meter(s) (range at least 0.5 A)
 * AC voltage meter(s), preferably digital with not too small digits (range depends on the transformers, maybe 500 V)
-* Bulb (e.g. 6 V;0.5 A) in socket
+* Bulb (e.g. 6 V; 0.5 A) in socket
 * Long thin wires with a resistance preferably a bit larger than that of the burning bulb (constantan wire 0.20 mm will do)
 * Plug pins and switching or tripod material to build the 'high-voltage line'
 * Various cords, including some very long ones
@@ -59,7 +57,8 @@ Know that this demonstration is carried out in the Netherlands (230V, DC)!
 :width: 70%
 :align:  center
 :alt: same setup but with transformer, light bulb is on.
----
+:name: demo94_fig2
+
 There is light with transformer
 ```
 
@@ -67,7 +66,8 @@ There is light with transformer
 :width: 70%
 :align:  center
 :alt: the same setup but with power lines
----
+:name: demo94_fig3
+
 Possible in this way as well
 ```
 
@@ -102,7 +102,8 @@ Turn this demonstration into a story (a detailed example below); .
 ```{figure} demo94_figure4ab.jpg
 :width: 100%
 :align:  center
----
+:name: demo94_fig4
+
 Schematics of both circuits. Top: without the transformers. Bottom: with the transformers.
 ```
 
@@ -124,7 +125,8 @@ To enhance your story you can emphasize that the voltage supply compares to the 
 :width: 90%
 :name: demo94_fig5
 :alt: powerlines and transformer house as seen near cities.
----
+:name: demo94_fig5
+
 In the Netherlands you often can see the power lines and the transformers near a city (left). There are smaller transformers in each district (right).
 ```
 
@@ -137,8 +139,8 @@ Obviously, the operation of the transformer must be known here, but almost all t
 - Some colleagues have a 'model high voltage' for this demonstration; see photo 3. 
 - If you only want to do the test qualitatively, for example in an undergraduate classroom, you can start by connecting the light directly to the power station and setting it so that the light burns properly. Then the transmission line in between and then the transformers.
 Then you don't have to measure anything at all to still show the principle.
-
 ```
+
 (demo94_subsec_follow-up)=
 ## Follow-up
 There can be plenty of further experimentation, e.g. with different loads, different transformation ratios, different lines. Test this prior to the demonstration.

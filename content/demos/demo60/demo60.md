@@ -5,20 +5,14 @@ authors:
 (demo60)=
 # Flamecooler
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Kirsten Stadermann</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5-10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">from grade 8, extension available for grade 11 and above</td>
-    </tr>
-</table>
+
+|  |  |
+| --- | --- |
+| Author | Kirsten Stadermann |
+| Time | 5-10 minutes  |
+| Age group | from grade 8, extension available for grade 11 and above |
+| Concepts |  |
+
 
 ```{iframe} https://www.youtube.com/embed/_B-6FgQ3EUY?si=pTQrlHRDux4NxuPb
 ```
@@ -40,7 +34,7 @@ Make a 1-2 cm long spiral from the copper wire by wrapping it around a pencil. T
 ```{figure} demo60_figure1.jpg
 :width: 100%
 :align:  center
----
+
 The visible flame of a candle disappears near a copper spiral.
 ```
 
@@ -73,7 +67,7 @@ That the flame in the coil can turn blue is surprising to many because we know f
 :width: 80%
 :align:  center
 :name: demo60_fig2
----
+
 A measurement of the temperature in (a) the invisible part and (b) the visible part of the flame.
 ```
 

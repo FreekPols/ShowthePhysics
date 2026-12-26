@@ -7,9 +7,6 @@ subtitle: LEDs Provide Fun and Insight
 (demo89)=
 # Optics with LEDs
 
-
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
@@ -17,13 +14,12 @@ subtitle: LEDs Provide Fun and Insight
 | Age group | 14 - 18 |
 | Concepts | LEDs, Optics |
 
-
-
 ```{figure} demo89_figure1.jpg
 :width: 50%
 :align: center
 :alt: various led lights
----
+:name: demo89_fig1
+
 The monochromatic LEDs used.
 ```
 
@@ -63,7 +59,8 @@ Determine which demonstration you want to do and prepare these materials.
 :width: 100%
 :align:  center
 :alt: a diagram showing blue green and red graph.
----
+:name: demo89_fig2
+
 Spectra of the monochromatic RGB LEDs determined with a spectrometer.
 ```
 
@@ -75,7 +72,7 @@ Spectra of the monochromatic RGB LEDs determined with a spectrometer.
 :align: center
 :name: demo89_fig3
 :alt: colored shadows
----
+
 Color Shadow: the LED lamps are placed next to each other, but in what order?
 ```
 3. Shine the red LED on a TV in a darkened room. Discuss the diffraction spectrum you see. Ask the students to predict how the spectrum of green and blue differs from the displayed spectrum (@demo89_fig4). 
@@ -83,7 +80,7 @@ Color Shadow: the LED lamps are placed next to each other, but in what order?
 :width: 50%
 :align: center
 :name: demo89_fig4
----
+
 Diffraction spectra of three colors on the surface of a TV screen caused by the pixel pattern of the LED TV.
 ```
 4. Demonstrate the diffusion scattering on the white ball by placing it in front of the LED lamp. The ball will have the same color as the LED lamp (see @demo89_fig5). You could even obtain a mixed color if you use two lamps. Try the experiment with a different colored ball (for example, a red ball). What happens to the color of the ball? Did you expect that color?
@@ -92,7 +89,7 @@ Diffraction spectra of three colors on the surface of a TV screen caused by the 
 :width: 50%
 :align: center
 :name: demo89_fig5
----
+
 Scattering on a ball.
 ```
 5. Determine the strength of the lens by magnifying, for example, a 1 cm square and then measuring the magnification and the distance from the lens to the paper. Use this to calculate the focal point of the lens (see @demo89_fig6).
@@ -100,7 +97,7 @@ Scattering on a ball.
 :width: 50%
 :align: center
 :name: demo89_fig6
----
+
 Determination of the strength of a lens. The lens is placed in a holder. This holds the lens at a fixed distance from the paper. On the paper, a measurement of 0.5 cm is marked. When looking through the lens, it is now enlarged to 1.0 cm. The magnification here is therefore -2.0.
 ```
 

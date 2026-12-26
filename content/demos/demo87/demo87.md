@@ -5,16 +5,12 @@ authors:
 (demo87)=
 # Fluorescent olive oil
 
-
-
 |  |  |
 | --- | --- |
 | Author | Rutger Ockhorst |
 | Time | 15 minutes |
 | Age group | 12 - 18 |
 | Concepts | Quantum, luminescence, fluorescence |
-
-
 
 (demo87_subsec_introduction)=
 ## Introduction
@@ -26,7 +22,7 @@ Extra virgin olive oil comes from the first pressing of olives and is more expen
 :align:  center
 :name: demo87_fig1
 :alt: three jars, straight laser beam going from green to red to green again.
----
+
 The green laser beam appears to turn orange in olive oil. 
 ```
 
@@ -49,7 +45,7 @@ Avoid shining laser light into eyes, beware of reflections on the olive oil bott
 :align:  center
 :name: demo87_fig3
 :alt: the setup with lights on.
----
+
 The materials used in this demonstration.
 ```
 
@@ -61,7 +57,7 @@ A darkened room is not required but works better, and a digital camera is also h
 (demo87_subsec_procedure)=
 ## Procedure
 
-Related to the demonstration [Light in darkness](../demo03/demo03.md), you start the demonstration whether you can see light when not directly looking at its source. After an inventory of students' thoughts, you shine the red laser pointer on the wall. You'll only see a spot until you spray water mist into the light beam. What you actually see is the scattering of light on the water droplets. 
+Related to the demonstration [Light in darkness](#demo03), you start the demonstration whether you can see light when not directly looking at its source. After an inventory of students' thoughts, you shine the red laser pointer on the wall. You'll only see a spot until you spray water mist into the light beam. What you actually see is the scattering of light on the water droplets. 
 
 ```{warning}
 Directly shining laser light into your eye is harmful.
@@ -76,7 +72,7 @@ Explain to the students that you are going to do the same with a green laser poi
 :align:  center
 :name: demo87_fig4
 :alt: the same picture with lights of, showing the changing colors in the various jars.
----
+
 Additionally, you can include a fourth bottle filled with water, placing the bottles in different order. Does that change what you see?
 ```
 
@@ -88,7 +84,7 @@ Discuss with the (qualitative) energy level diagram of chlorophyll (@demo87_fig2
 :width: 40%
 :align:  center
 :name: demo87_fig2
----
+
 Energy level diagram for fluorescence in olive oil
 ```
 

@@ -12,11 +12,9 @@ jupyter:
     name: python3
 ---
 
-<!-- #region -->
+
 (demo83)=
 # Bouncing ball in a tube
-
-
 
 |  |  |
 | --- | --- |
@@ -26,14 +24,15 @@ jupyter:
 | Concepts | Frequency, amplitude |
 
 
-
+````{margin}
 ```{figure} demo83_figure1.png
 :width: 100%
 :align:  center 
-figclass: margin
----
+:name: demo83_fig1
+
 Bouncing ball in a tube above a JBL speaker.
 ```
+````
 
 (demo83_subsec_introduction)=
 ## Introduction
@@ -67,7 +66,7 @@ To make the analogy with the photoelectric effect, you need to use multiple freq
 (demo83_subsec_high-school---photoelectric-effect-analogy)=
 ### High School - Photoelectric effect analogy
 1. Choose several frequencies (at a constant volume) and mark the maximum height the ball reaches.
-2. Record the measurements in a table and plot the graph in a diagram with height on the vertical axis and frequency on the horizontal axis. You can use the code cell that is provided below, adding your measurements by clicking the {icon}`rocket` at the top right corner of your screen.
+2. Record the measurements in a table and plot the graph in a diagram with height on the vertical axis and frequency on the horizontal axis. You can use the code cell that is provided below, adding your measurements.
 3. Discuss the analogy with the photoelectric effect. See the physics background.
 4. A question to assess students' understanding: *Why doesn't the analogy hold if the sound intensity is not constant per frequency?*
 
@@ -88,8 +87,6 @@ The frequency is how often the cone vibrates and determines the pitch of the sou
 - Pay attention to the ratio of bead/ball to tube diameter. The tube should be reasonably narrow so that the bead or ball jumps as vertically as possible.
 - It's an analogy with the photoelectric effect, but note where the analogy deviates from the concept.
 ```
-
-<!-- #endregion -->
 
 ```{code-cell} python 
 :tags:["hide-input"]

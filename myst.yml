@@ -4,11 +4,11 @@ project:
   id: a2c52b9f-0d19-4a3f-adee-2af21cc99dc7
   title: Showing the Physics
   # description:
-  # keywords: []
+  keywords: [Physics; Physics Education; Nature of Science; Physics demonstrations; Scientific Inquiry; Scientific Literacy; Science Communication; Science Education]
   authors: 
     - Freek Pols
   github: https://github.com/FreekPols/ShowthePhysics
-  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  
   date: 2026-12-09
 
   copyright: Delft University of Technology & NVON, CC BY NC 4.0
@@ -19,8 +19,8 @@ project:
 
   plugins:
     - https://github.com/myst-contrib/myst-iconify/releases/latest/download/index.mjs
-    - plugins/pyodide.mjs
     - plugins/lightbox.mjs
+    - plugins/live/plugin.mjs
   # downloads:
 
   # export:

@@ -15,8 +15,6 @@ jupyter:
 (demo97)=
 # Radioactive decay - A simulation
 
-
-
 |  |  |
 | --- | --- |
 | Author | Maarten van Woerkom |
@@ -35,7 +33,8 @@ You have at your disposal a large number of cubes, cubes, with a rib of about 1.
 ```{figure} demo97_figure1.jpg
 :width: 100%
 :align:  center
----
+:name: demo97_fig1
+
 *(a)* All cubes after the first roll. *(b)* The cubes whose blue side ended up on top after this first roll are set aside.
 ```
 
@@ -152,6 +151,3 @@ plt.show()
 
 
 
-```{code-cell} python 
-
-```

@@ -10,13 +10,12 @@ jupyter:
     display_name: Python 3 (ipykernel)
     language: python
     name: python3
+
+subtitle: PTC behavior of filament made visible
 ---
 
 (demo85)=
 # Slow bulbs
-<span style="font-size: 25px; color: gray;">PTC behavior of filament made visible</span>
-
-
 
 |  |  |
 | --- | --- |
@@ -25,14 +24,12 @@ jupyter:
 | Age group | 12 - 18 |
 | Concepts | Electricity, PTC, series circuit, IR, FLIR |
 
-
-
 ```{iframe} https://www.youtube.com/embed/uR8OAaPxcOc?si=9oiqfgcw83XOB3O3
 ```
 
 (demo85_subsec_introduction)=
 ## Introduction
-This surprising demonstration makes the PTC (Positive Temperature Coefficient) behavior of light bulbs visible. Explaining the observations requires a lot of [thinking-back-and-forth](../../Pedagogy/BackAndForthThinking.md). The demonstration can be inspire students at various levels. It is especially suitable for checking students' understanding of resistance, current and voltage in series circuits.
+This surprising demonstration makes the PTC (Positive Temperature Coefficient) behavior of light bulbs visible. Explaining the observations requires a lot of [thinking-back-and-forth](#backandforththinking). The demonstration can be inspire students at various levels. It is especially suitable for checking students' understanding of resistance, current and voltage in series circuits.
 
 (demo85_subsec_equipment)=
 ## Equipment
@@ -47,7 +44,8 @@ Set up and already connect the links between the light bulbs, showing clearly th
 ```{figure} demo85_figure1.JPG
 :width: 100%
 :align:  center
----
+:name: demo85_fig1
+
 During the demonstration, you continuously move the connection of the negative terminal from left to right, so that the first time only one bulb is switched on and the last time all bulbs are connected. An alternative approach is shown at the right.
 ```
 
@@ -67,7 +65,7 @@ To start, perform the demo by step-by-step connecting more light bulbs to the po
 :width: 90%
 :align:  center
 :name: demo85_2
----
+
 The situation just after moving the connection. The third bulb is barely visible and needs some time to become as bright as the other two.
 ```
 
@@ -89,11 +87,12 @@ The following video shows how the temperature changes. You might want to play th
 
 (demo85_subsec_follow-up)=
 ## Follow-up
-The demonstration is suitable for further investigations, especially when senors (or an oscilloscope) are available. In the picture below one can observe [hysteresis](https://en.wikipedia.org/wiki/Hysteresis) when applying a AC signal to a series circuit with an Ohmic resistor and a light bulb. Using the description by {cite:t}`mooldijk2005`, we made a simulation of this below. Click the {icon}`rocket` at the top right corner. 
+The demonstration is suitable for further investigations, especially when senors (or an oscilloscope) are available. In the picture below one can observe [hysteresis](https://en.wikipedia.org/wiki/Hysteresis) when applying a AC signal to a series circuit with an Ohmic resistor and a light bulb. Using the description by {cite:t}`mooldijk2005`, we made a simulation of this below. 
 
 ``` {figure} demo85_figure3.png
 :width: 50%
----
+:name: demo85_fig3
+
 Hysteresis shown with an oscilloscope, signal 1 from the function generator set to 5 Hz, signal 2 from the measurement over the resistor (which is in series with the light bulb). Oscilloscope set to (X-Y)-mode.
 ```
 
@@ -183,6 +182,3 @@ def run_simulation(f):
 interact(run_simulation, f=FloatSlider(value=10, min=1, max=50, step=1, description='f in (Hz)'));
 ```
 
-```{code-cell} python 
-
-```

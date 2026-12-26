@@ -5,8 +5,6 @@ authors:
 (demo80)=
 # Ranking the 'stars'
 
-
-
 |  |  |
 | --- | --- |
 | Author | Wouter Spaan |
@@ -14,16 +12,15 @@ authors:
 | Age group | 15 - 18 |
 | Concepts | Observing, luminosity, stars, measurement |
 
-
-
 (demo80_subsec_introduction)=
 ## Introduction
-In this activity, astronomical observations are simulated in the classroom. By observing light bulbs using various methods, the goal is to make students understand how to obtain temperature information from stars. This method can also lead to information about the luminosity of a star and therefore to information about their distance to the observer. Using [thinking-back-and-forth](../../Pedagogy/BackAndForthThinking.md) student can infer such 'conclusions' themselves.
+In this activity, astronomical observations are simulated in the classroom. By observing light bulbs using various methods, the goal is to make students understand how to obtain temperature information from stars. This method can also lead to information about the luminosity of a star and therefore to information about their distance to the observer. Using [thinking-back-and-forth](#backandforththinking.md) student can infer such 'conclusions' themselves.
 
 ```{figure} demo80_figure1.jpg
 :width: 90%
 :align:  center
----
+:name: demo80_fig1
+
 The demonstration investigates 'distance' stars by comparing the brightness of light bulbs through filters.\
 *left:* The two light bulbs photographed through a red filter held in front of the camera. The inset shows the original color image.\
 *right:* The same two light bulbs now photographed through a blue filter held in front of the camera. 
@@ -54,7 +51,7 @@ During the debriefing, you can ask probing questions so that  students have to t
 :width: 90%
 :align:  center
 :name: demo80BBD
----
+
 Black body spectrum, figure taken from [https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg](https://commons.wikimedia.org/wiki/File:BlackbodySpectrum_loglog_en.svg) (public domain).
 ```
 

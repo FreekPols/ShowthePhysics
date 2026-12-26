@@ -7,16 +7,12 @@ subtitle: Simulating planet transits
 (demo82)=
 # Transit of a planet
 
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 minutes |
 | Age group | 14 - 18 |
 | Concepts | Transits, planets, observation, exoplanet |
-
-
 
 (demo82_subsec_introduction)=
 ## Introduction
@@ -25,7 +21,8 @@ Most students will not be familiar with the transit of an exoplanet, though exop
 ```{figure} demo82_figure1.jpeg
 :width: 80%
 :align:  center 
----
+:name: demo82_fig1
+
 Setup to measure a transit.
 ```
 
@@ -65,7 +62,7 @@ There are great [simulations](https://astro.unl.edu/naap/esp/animations/transitS
 :width: 70%
 :align:  center 
 :name: demo82transit
----
+
 The light dip of the transit, measurements taken using the software Coach.
 ```
 

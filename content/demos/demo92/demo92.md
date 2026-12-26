@@ -5,16 +5,12 @@ authors:
 (demo92)=
 # On a roll
 
-
-
 |  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 30-50 minutes |
 | Age group | Grade 10 |
 | Concepts | potential and kinetic energy, moment of inertia, translational energy |
-
-
 
 ```{iframe} https://www.youtube.com/embed/gkH8Ex7yCb0?si=U9-DhuiCTP_jFPt3
 ```
@@ -27,7 +23,8 @@ If you let a bunch of different round objects roll down a slope, some will be fa
 :width: 80%
 :align:  center
 :alt: several objects that can roll lined up
----
+:name: demo92_fig1
+
 Which rolling object reaches the bottom first?
 ```
 
@@ -41,15 +38,13 @@ This demonstration has been published in the Dutch magazine for science teachers
 * Block and cushion of the same width as the board
 * Scales
 * Stopwatch
-* Ruler\
+* Ruler
 Ideally: include among the objects solid and hollow cylinders and spheres of equal size but different mass, and of the same material but different size (e.g. practical sets for density measurements).
 
 (demo92_subsec_preparation)=
 ## Preparation
 Turn the board and tripods into a slope, make it easily visible for all, place the block at the top and the cushion at the bottom. Place round objects of varying mass, size and shape at the top of the slope, against the block, side by side. 
 Practice pulling away from the block so that all objects start rolling at the same time.
-
-
 
 ```{iframe} https://www.youtube.com/embed/PY2blUzvXvQ?si=PzcmCcQzGvPmgHVM
 ```
@@ -61,7 +56,7 @@ Practice pulling away from the block so that all objects start rolling at the sa
 :align:  center
 :name: demo92_figure3
 :alt: three cilinders, one without center core
----
+
 The materials as used in the video.
 ```
 
@@ -75,7 +70,8 @@ The materials as used in the video.
 :width: 70%
 :align:  center
 :alt: various objects rolling down a hill
----
+:name: demo92_fig2
+
 Can we create order?
 ```
 

@@ -5,16 +5,12 @@ authors:
 (demo91)=
 # Mysterious fountain
 
-
-
 |  |  |
 | --- | --- |
 | Author | Peter Dekkers |
 | Time | 10-15 minutes |
 | Age group | 12+ |
 | Concepts | Siphon, gravitational energy, conservation of energy |
-
-
 
 ```{iframe} https://www.youtube.com/embed/fu660TdR4Q8?si=b1SrAnQxQOw56oZW
 ```
@@ -39,7 +35,8 @@ The delicate tube that acts as the 'tap' can also be made of rubber. Use a trans
 :width: 50%
 :align: center
 :alt: A laboratory setup featuring two large cylindrical containers wrapped in colored paper—one yellow (left) and one red (right)—connected by a transparent plastic tube. A glass funnel is inserted into the yellow container, with the tube extending from the funnel to the red container. The red container is elevated on a metallic lab jack with a scissor-lift mechanism.
----
+:name: demo91_fig1
+
 The mysterious fountain.
 ```
 
@@ -52,7 +49,7 @@ Construct the setup according to @demo91_fig2. Place the bottles in the large pa
 :align: center
 :name: demo91_fig2
 :alt: the schematic of the setup showing how the cilinders are connected with a tube.
----
+
 Sketch of the setup
 ```
 
@@ -61,11 +58,11 @@ Sketch of the setup
 ## Procedure
 Pour the liquid from the cup into the funnel. Then, liquid will rise in the tap tube on the right: as soon as it 'rounds the corner,' the tap starts to run and keeps running (as long as the liquid flows into the funnel and the liquid level in the container on the left is high enough). Yet, 'nothing' (visible) goes through the connecting hose between the bottles.
 
-The discussion during the experiment is more interesting than the execution and the events. Some questions to ask and tasks to be performed (see a possible 'scenario' in the {ref}`worksheet<worksheet):
+The discussion during the experiment is more interesting than the execution and the events. Some questions to ask and tasks to be performed (see a possible 'scenario' in the @worksheet):
 * *How do you think it works?* (Add a sketch to your explanation, compare with your neighbor.)
 * *Will the tap keep on running forever? Why or why not?*
 * *Nothing seems to be happening in the connecting tube. Will it still work if we remove it?*
-* *What do you think will happen if...* (see the {ref}`worksheet<worksheet for possibilities)
+* *What do you think will happen if...* (see the @worksheet for possibilities)
 If food coloring is used the experiment becomes more visible and more interesting. *Could the explanation involve chemical processes?*
 
 
@@ -86,7 +83,6 @@ Once the column of liquid below the funnel is built up, and the flow is stable, 
 ```{tip}
 If it does not 'work,' check if the stoppers are securely fastened and the long tubes reach the liquid level in both bottles. Afterward, you can pull out the stoppers from the bottles, refill one, and start over. Be careful of overflow as some liquid has been added.
 ```
-
 
 
 ```{admonition} Worksheet

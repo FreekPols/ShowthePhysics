@@ -62,7 +62,7 @@ A can with a hole.
 5.	After all students decided on one of these alternatives you drop the balls. 
 6.	You will have to repeat the process several times, because it happens so fast. You or your students might film this with a high-speed camera of iPhone (120 or 240 frames/second). 
 
-+++{"no-pdf:" true}
++++{"no-pdf": true}
 ```{iframe} https://tudelft.h5p.com/content/1292319738939214407/embed
 ```
 +++

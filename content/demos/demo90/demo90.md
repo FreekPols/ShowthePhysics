@@ -5,16 +5,12 @@ authors:
 (demo90)=
 # Spinning circles in a wine glass
 
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 minutes |
 | Age group | 14 - 18 |
 | Concepts | Normal force, centripetal force |
-
-
 
 ```{iframe} https://www.youtube.com/embed/pENy-iNx1u4
 ```
@@ -27,7 +23,8 @@ A wine glass and a small ball are easy to find in any school. With some practice
 :width: 50%
 :align: center
 :alt: A wine glass, bottom up, with a ball inside.
----
+:name: demo90_fig1
+
 A wine glass with a ball describing circles.
 ```
 

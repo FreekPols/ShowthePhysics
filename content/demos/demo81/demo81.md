@@ -10,13 +10,14 @@ jupyter:
     display_name: Python 3 (ipykernel)
     language: python
     name: python3
+subtitle: Tones, overtones, waves and vibrations
+authors:
+  - Norbert van Veen
+  - Ad Mooldijk
 ---
 
 (demo81)=
 # Singing rod
-<span style="font-size: 25px; color: gray;">Tones, overtones, waves and vibrations</span>
-
-
 
 |  |  |
 | --- | --- |
@@ -26,7 +27,6 @@ jupyter:
 | Concepts | Sound, fundamental frequency, overtones, Young's modulus |
 
 
-	
 ```{iframe} https://www.youtube.com/embed/ni2hIB_J7vQ?si=P3MzNVL-vzd1Y5q5
 ```
 
@@ -60,7 +60,7 @@ For the second part: mark the middle and a quarter length from the top of the ro
 :width: 70%
 :align:  center 
 :name: fig:demo81_2_figure1
----
+
 The frequency produced depends on the point where you hold the rod.\ 
 *Left*: Holding the rod in the middle and tapping it against a table or striking it in another way produces a nice sound.\
 *Right*: If you hold the rod at the end, you only hear a dull thud. The rod does not resonate.
@@ -82,7 +82,8 @@ Turn the rod around, pointing its tip towards students, and ask them where the s
 ```{figure} demo81_1_figure1.jpg
 :width: 70%
 :align:  center 
----
+:name: demo81_fig1
+
 Again, the frequency produced depends on the point where you hold the rod.\ 
 *Left*: Hold the rod in the middle for the fundamental tone. \
 *Right*: Hold the rod a quarter length from the top for the first overtone.
@@ -130,7 +131,7 @@ When 'playing' the overtone, the nodes are at a quarter and three-quarter length
 :width: 85%
 :align:  center 
 :name: fig_demo81_result
----
+
 Results of audio spectrum measurement with phyphox and Fourier analysis in Coach 7 
 ```
 
@@ -146,7 +147,7 @@ Results of audio spectrum measurement with phyphox and Fourier analysis in Coach
 ## Python
 Freek Pols is using this experiment in his firstyear physics lab course. Rather than gently rubbing the rod, he uses a hammer to knock at one end of the rods.
 
-He uses five brass and aluminium rods to determine Young's modulus. The Python code is shown below, including his measurements for the aluminium rods. You can change these values.
+He uses five brass and aluminum rods to determine Young's modulus. The Python code is shown below, including his measurements for the aluminum rods. You can change these values.
 
 ```{code-cell} python 
 # Loading the various libraries

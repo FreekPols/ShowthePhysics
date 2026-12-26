@@ -5,16 +5,12 @@ authors:
 (demo88)=
 # Cloud formation
 
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
 | Time | 10 minutes |
 | Age group | 12 - 18 |
 | Concepts | Clouds, evaporation, condensation |
-
-
 
 ```{iframe} https://www.youtube.com/embed/ZdEByRSKYNw?si=Z0RYTCK39rAsKiF_
 ```
@@ -37,7 +33,8 @@ Set the bell jar and vacuum pump on a table clearly visible to all students. Hea
 ```{figure} demo88_figure1.jpg
 :width: 50%
 :align: center
----
+:name: demo88_fig1
+
 Vacuum bell jar, pump, match, and beaker with hot water
 ```
 
@@ -64,5 +61,5 @@ There are variations of this experiment, where a soda bottle with some alcohol o
 ```{tip}
 Search for 'Cloud Bottle' for a student version of this experiment.
 
-See as well our demo [Boiling Without Heating in a Vacuum](../demo54/demo54.md) and [Light in darkness.](../demo03/demo03.md)
+See as well our demo [Boiling Without Heating in a Vacuum](#demo54) and [Light in darkness.](#demo03)
 ```

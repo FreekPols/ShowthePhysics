@@ -5,8 +5,6 @@ authors:
 (demo86)=
 # Induction tubes
 
-
-
 |  |  |
 | --- | --- |
 | Author | Norbert van Veen |
@@ -14,13 +12,11 @@ authors:
 | Age group | 14 - 18 |
 | Concepts | Induction, magnets, Lenz |
 
-
-
 ```{figure} demo86_figure4.jpg
 :width: 70%
 :align:  center
 :name: demo86_fig4
----
+
 Measurement of the induced voltage using an oscilloscope.
 ```
 
@@ -28,26 +24,28 @@ Measurement of the induced voltage using an oscilloscope.
 ## Introduction
 A magnet falling through a coil generates an induced voltage. In this demonstration, we observe a magnet falling through a plastic tube and an aluminum tube. Both tubes have the same number of identical coils arranged at equal intervals along the tube. We examine the measured induced voltage over time.
 
+````{margin}
 ```{figure} demo86_figure1.png
 :width: 90%
 :align:  center
-figclass: margin
----
+:name: demo86_fig1
+
 Setup with the aluminum tube on the left and the plastic tube on the right
 ```
+````
 
 (demo86_subsec_equipment)=
 ## Equipment
 - Plastic tube and aluminum tube each with at least three identical coils evenly spaced around them 
 - Measurement device and software, or oscilloscope
-- Voltage sensor ($\pm$ 500 mV and $\pm$ 10 V)
+- Voltage sensor ($\pm 500 \; \mathrm{mV}$ and $\pm 10 \; \mathrm{V}$)
 - Stands
 - Bar magnet
 - Soft surface beneath the tube.
 
 (demo86_subsec_preparation)=
 ## Preparation
-Secure the tubes in the stands. Position the tubes perfectly vertically. Connect a voltage sensor ($\pm$ 10 V) to the coils around the plastic tube. Connect the sensor to your measurement device or oscilloscope. Set a trigger so that the measurement start when the magnet passes the first coil. For the aluminum tube, a voltage sensor ($\pm$ 500 mV) is more suitable. Set the voltage sensor to 0 V. 
+Secure the tubes in the stands. Position the tubes perfectly vertically. Connect a voltage sensor ($\pm 10 \; \mathrm{V}$) to the coils around the plastic tube. Connect the sensor to your measurement device or oscilloscope. Set a trigger so that the measurement start when the magnet passes the first coil. For the aluminum tube, a voltage sensor ($\pm 500 \; \mathrm{mV}$) is more suitable. Set the voltage sensor to 0 V. 
 
 For the measurements of @demo86_fig2, we used a sample rate of 1000 measurements per second, a trigger time of 0.1 s (trigger on the voltage sensor at 100 mV) and ran the measurement for a maximum of 1 s.
 
@@ -62,7 +60,7 @@ Move a magnet through a coil and demonstrate that it generates a voltage. (Sketc
 :width: 100%
 :align:  center
 :name: demo86_fig2
----
+
 Each of the six coils of the plastic tube produces a signal as the falling magnet passes. The differences between the graphs per coil allow for discussion.
 ```
 
@@ -73,7 +71,7 @@ Each of the six coils of the plastic tube produces a signal as the falling magne
 :width: 560%
 :align:  center
 :name: demo86_fig3
----
+
 Most measurement software allow you to determine the value of the area in $V_s$.
 ```
 
@@ -98,4 +96,4 @@ Because the product of $N·ΔΦ$ is constant (the number of turns per coil is eq
 
 (demo86_subsec_follow-up)=
 ## Follow-up
-The demonstration [Does the magnet challenge gravity?](../demo16/demo16.md) provides a suitable follow up. 
+The demonstration [Does the magnet challenge gravity?](#demo16) provides a suitable follow up. 

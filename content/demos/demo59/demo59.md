@@ -7,20 +7,14 @@ subtitle: "Not colliding photons but ... crawling gas molecules"
 (demo59)=
 # Crookes' radiometer
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Kirsten Stadermann</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">15-30 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">from grade 11</td>
-    </tr>
-</table>
+|  |  |
+| --- | --- |
+| Author | Kirsten Stadermann |
+| Time |15-30 minutes  |
+| Age group | from grade 11 |
+| Concepts |  |
+
+
 
 ```{iframe} https://www.youtube.com/embed/6q4MZDgPy8I?si=A--qq_CQlIKZzKwg
 ```
@@ -41,7 +35,7 @@ A Crookes radiometer, or light mill, can be found in many physics cabinets. If y
 ```{figure} demo59_figure1.jpg
 :width: 50%
 :align: center
----
+
 A radiometer from Crookes
 ```
 
@@ -55,7 +49,7 @@ Have all materials in reach.
 2.	In pairs, write what a reasoned explanation (= hypothesis) for this phenomenon is. 
 3.	Collect all the ideas and then ask, again in pairs, to devise an experiment to test the hypothesis. For this, all the objects that are ready may be used. Other proposals are also fine, as long as the student can explain how it may answer the question.
 4.	To address students' inquiry skills you can scaffold their investigation by:
-    -	Systematically applying [PEOE](../../Pedagogy/PoE.md) at each step.
+    -	Systematically applying [PEOE](#PoE) at each step.
     -	Clearly distinguishing between  between observation and conclusion (or interpretation). A table with the headings "Experiment, Observation, Interpretation/Conclusion 
 (= next testable hypothesis)" may makes things even clearer.	
 5.	In case no one suggests it: predict what happens when you use ice cubes to cool the light mill. 

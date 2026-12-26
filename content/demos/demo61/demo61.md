@@ -5,20 +5,13 @@ authors:
 (demo61)=
 # Trapped candles
 
-<table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr style="background-color: var(--background-color);">  
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Author:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Norbert van Veen</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Time:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">5-10 minutes</td>
-    </tr>
-    <tr style="background-color: var(--background-color);"> 
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">Age group:</td>
-        <td style="text-align: left; padding: 3px; border: none; color: var(--text-color)">12-14</td>
-    </tr>
-</table>
+|  |  |
+| --- | --- |
+| Author | Norbert van Veen |
+| Time | 5-10 minutes |
+| Age group | 12-14 |
+| Concepts |  |
+
 
 (demo61_subsec_introduction)=
 ## Introduction
@@ -27,7 +20,7 @@ Everyone is familiar with the demonstration of a burning candle that goes out wh
 ```{figure} NV14_figuur_1_300dpi.jpg
 :width: 50%
 :align: center
----
+
 Two burning candles of different lengths inside a sealed glass jar.
 ```
 
