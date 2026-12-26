@@ -1,14 +1,14 @@
 # Paths in url are relative to gallery.md. MyST resolves them to the published pages.
 
 - title: "Introducing a particle model to explain the coloring of eggs"
-  url: content/demos/demo01/demo01.md
+  url: ./content/demos/demo01/demo01.md
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo01/demo01_figure3.JPG
   topics: ["Particle model", "membranes"]
   age: "12-14"
   duration: "30 + 30 + 30 min"
 
 - title: "Making a perfect cappuccino"
-  url: content/demos/demo02/demo02.md
+  url: ./demos/demo02/demo02.md
   thumbnail: https://raw.githubusercontent.com/FreekPols/ShowthePhysics/main/content/demos/demo02/demo02_figure2.JPG
   topics: ["Heat of vaporization and condensation", "specific heat"]
   age: "14 - 18"
